@@ -3,11 +3,397 @@
   "status": "complete",
   "type": "free_agent",
   "metadata": null,
+  "created": 1795925429841,
+  "settings": null,
+  "leg": 6,
+  "creator": "944885363049463808",
+  "draft_picks": [],
+  "transaction_id": "1432618723868409856",
+  "adds": {
+   "1691": 3
+  },
+  "drops": {
+   "2065": 3
+  },
+  "consenter_ids": [
+   3
+  ],
+  "roster_ids": [
+   3
+  ],
+  "status_updated": 1795925429841,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795922802356,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432607703401758720",
+  "adds": {
+   "2622": 6
+  },
+  "drops": null,
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795922802356,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795906751057,
+  "settings": null,
+  "leg": 6,
+  "creator": "976911337844420608",
+  "draft_picks": [],
+  "transaction_id": "1432540379369971712",
+  "adds": {
+   "1602": 4
+  },
+  "drops": null,
+  "consenter_ids": [
+   4
+  ],
+  "roster_ids": [
+   4
+  ],
+  "status_updated": 1795906751057,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795903180779,
+  "settings": null,
+  "leg": 6,
+  "creator": "1013619147659485184",
+  "draft_picks": [],
+  "transaction_id": "1432525404542877696",
+  "adds": {
+   "2749": 9
+  },
+  "drops": {
+   "1378": 9
+  },
+  "consenter_ids": [
+   9
+  ],
+  "roster_ids": [
+   9
+  ],
+  "status_updated": 1795903180779,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795903088006,
+  "settings": null,
+  "leg": 6,
+  "creator": "1013619147659485184",
+  "draft_picks": [],
+  "transaction_id": "1432525015424708608",
+  "adds": {
+   "1378": 9
+  },
+  "drops": null,
+  "consenter_ids": [
+   9
+  ],
+  "roster_ids": [
+   9
+  ],
+  "status_updated": 1795903088006,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795895102059,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432491519935270912",
+  "adds": {
+   "1983": 6
+  },
+  "drops": null,
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795895102059,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894692572,
+  "settings": null,
+  "leg": 6,
+  "creator": "979796017430237184",
+  "draft_picks": [],
+  "transaction_id": "1432489802422312960",
+  "adds": {
+   "2477": 7
+  },
+  "drops": null,
+  "consenter_ids": [
+   7
+  ],
+  "roster_ids": [
+   7
+  ],
+  "status_updated": 1795894692572,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894683083,
+  "settings": null,
+  "leg": 6,
+  "creator": "979796017430237184",
+  "draft_picks": [],
+  "transaction_id": "1432489762622537728",
+  "adds": null,
+  "drops": {
+   "2492": 7
+  },
+  "consenter_ids": [
+   7
+  ],
+  "roster_ids": [
+   7
+  ],
+  "status_updated": 1795894683083,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894373237,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432488463034241024",
+  "adds": {
+   "2120": 6
+  },
+  "drops": null,
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795894373237,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894367951,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432488440863145984",
+  "adds": null,
+  "drops": {
+   "2017": 6
+  },
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795894367951,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894348289,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432488358394740736",
+  "adds": null,
+  "drops": {
+   "1178": 6
+  },
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795894348289,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795894329682,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432488280351342592",
+  "adds": {
+   "1707": 6
+  },
+  "drops": {
+   "2749": 6
+  },
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795894329682,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795878610592,
+  "settings": null,
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432422349709250560",
+  "adds": {
+   "2749": 6
+  },
+  "drops": null,
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795878610592,
+  "waiver_budget": []
+ },
+ {
+  "status": "failed",
+  "type": "waiver",
+  "metadata": {
+   "notes": "This player was claimed by another owner."
+  },
+  "created": 1795866230194,
+  "settings": {
+   "seq": 1,
+   "waiver_bid": 0
+  },
+  "leg": 6,
+  "creator": "741014999002152960",
+  "draft_picks": [],
+  "transaction_id": "1432370422556413952",
+  "adds": {
+   "2492": 6
+  },
+  "drops": null,
+  "consenter_ids": [
+   6
+  ],
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1795878532680,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1795857383247,
+  "settings": null,
+  "leg": 6,
+  "creator": "1013619147659485184",
+  "draft_picks": [],
+  "transaction_id": "1432333315771203584",
+  "adds": null,
+  "drops": {
+   "2488": 9
+  },
+  "consenter_ids": [
+   9
+  ],
+  "roster_ids": [
+   9
+  ],
+  "status_updated": 1795857383247,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "waiver",
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "created": 1795853563811,
+  "settings": {
+   "seq": 0,
+   "waiver_bid": 2
+  },
+  "leg": 6,
+  "creator": "979796017430237184",
+  "draft_picks": [],
+  "transaction_id": "1432317295891349504",
+  "adds": {
+   "2492": 7
+  },
+  "drops": {
+   "1759": 7
+  },
+  "consenter_ids": [
+   7
+  ],
+  "roster_ids": [
+   7
+  ],
+  "status_updated": 1795878532680,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
   "created": 1795799543837,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "976911337844420608",
+  "draft_picks": [],
   "transaction_id": "1432090719698313216",
   "adds": {
    "1801": 4
@@ -31,8 +417,8 @@
   "created": 1795797305746,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1432081332468477952",
   "adds": null,
   "drops": {
@@ -54,8 +440,8 @@
   "created": 1795720249361,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431758134564651008",
   "adds": {
    "2017": 6
@@ -77,8 +463,8 @@
   "created": 1795718472451,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1431750681663913984",
   "adds": {
    "1801": 5
@@ -100,8 +486,8 @@
   "created": 1795714668782,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431734727915622400",
   "adds": null,
   "drops": {
@@ -123,8 +509,8 @@
   "created": 1795708183410,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "1013619147659485184",
+  "draft_picks": [],
   "transaction_id": "1431707526298075136",
   "adds": {
    "2488": 9
@@ -148,8 +534,8 @@
   "created": 1795693795942,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431647180883521536",
   "adds": null,
   "drops": {
@@ -171,8 +557,8 @@
   "created": 1795693720684,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431646865228587008",
   "adds": null,
   "drops": {
@@ -199,8 +585,8 @@
    "waiver_bid": 3
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "1013619147659485184",
+  "draft_picks": [],
   "transaction_id": "1431594644717707264",
   "adds": {
    "2836": 9
@@ -224,8 +610,8 @@
   "created": 1795651318813,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "1013619147659485184",
+  "draft_picks": [],
   "transaction_id": "1431469018891444224",
   "adds": {
    "1899": 9
@@ -247,8 +633,8 @@
   "created": 1795651283850,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "1013619147659485184",
+  "draft_picks": [],
   "transaction_id": "1431468872245972992",
   "adds": null,
   "drops": {
@@ -270,8 +656,8 @@
   "created": 1795631226304,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431384744800555008",
   "adds": {
    "2037": 6
@@ -293,8 +679,8 @@
   "created": 1795620983783,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "980153965616685056",
+  "draft_picks": [],
   "transaction_id": "1431341784553783296",
   "adds": {
    "2582": 12
@@ -323,8 +709,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431311971143155712",
   "adds": {
    "2037": 6
@@ -351,8 +737,8 @@
    "waiver_bid": 1
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431311906991243264",
   "adds": {
    "1972": 6
@@ -379,8 +765,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431311832252956672",
   "adds": {
    "2582": 6
@@ -407,8 +793,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431311799126347776",
   "adds": {
    "2587": 6
@@ -435,8 +821,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431311674815553536",
   "adds": {
    "2749": 6
@@ -458,8 +844,8 @@
   "created": 1795613251414,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431309352647561216",
   "adds": null,
   "drops": {
@@ -481,8 +867,8 @@
   "created": 1795575553727,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "979796017430237184",
+  "draft_picks": [],
   "transaction_id": "1431151237088153600",
   "adds": {
    "1759": 7
@@ -506,8 +892,8 @@
   "created": 1795565852910,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1431110548912607232",
   "adds": {
    "1946": 6
@@ -534,8 +920,8 @@
    "waiver_bid": 4
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1431060510693941248",
   "adds": {
    "2613": 5
@@ -559,8 +945,8 @@
   "created": 1795551270885,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "944885363049463808",
+  "draft_picks": [],
   "transaction_id": "1431049387466825728",
   "adds": {
    "2494": 3
@@ -582,8 +968,8 @@
   "created": 1795551193374,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "944885363049463808",
+  "draft_picks": [],
   "transaction_id": "1431049062357938176",
   "adds": {
    "2766": 3
@@ -605,8 +991,8 @@
   "created": 1795551187583,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "944885363049463808",
+  "draft_picks": [],
   "transaction_id": "1431049038072938496",
   "adds": null,
   "drops": {
@@ -628,8 +1014,8 @@
   "created": 1795551012141,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "944885363049463808",
+  "draft_picks": [],
   "transaction_id": "1431048302211645440",
   "adds": null,
   "drops": {
@@ -651,8 +1037,8 @@
   "created": 1795538207502,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "979796017430237184",
+  "draft_picks": [],
   "transaction_id": "1430994595663085568",
   "adds": {
    "1907": 7
@@ -674,8 +1060,8 @@
   "created": 1795537408184,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430991243084578816",
   "adds": {
    "2028": 6
@@ -697,8 +1083,8 @@
   "created": 1795537376654,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430991110838177792",
   "adds": {
    "1321": 6
@@ -720,8 +1106,8 @@
   "created": 1795537177053,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430990273646702592",
   "adds": null,
   "drops": {
@@ -743,8 +1129,8 @@
   "created": 1795537169256,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430990240947929088",
   "adds": null,
   "drops": {
@@ -766,8 +1152,8 @@
   "created": 1795537142160,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430990127299051520",
   "adds": null,
   "drops": {
@@ -789,8 +1175,8 @@
   "created": 1795537136383,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430990103068540928",
   "adds": null,
   "drops": {
@@ -812,8 +1198,8 @@
   "created": 1795537115167,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430990014082195456",
   "adds": null,
   "drops": {
@@ -835,8 +1221,8 @@
   "created": 1795475738831,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1430732583070597120",
   "adds": null,
   "drops": {
@@ -858,8 +1244,8 @@
   "created": 1795475146338,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430730097974845440",
   "adds": {
    "2159": 6
@@ -883,8 +1269,8 @@
   "created": 1795475129077,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "979796017430237184",
+  "draft_picks": [],
   "transaction_id": "1430730025576980480",
   "adds": null,
   "drops": {
@@ -906,8 +1292,8 @@
   "created": 1795474666296,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430728084532772864",
   "adds": null,
   "drops": {
@@ -929,8 +1315,8 @@
   "created": 1795474579735,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430727721469632512",
   "adds": {
    "2017": 6
@@ -952,8 +1338,8 @@
   "created": 1795463616604,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "862193547003187200",
+  "draft_picks": [],
   "transaction_id": "1430681738765402112",
   "adds": {
    "2617": 2
@@ -977,8 +1363,8 @@
   "created": 1795447842881,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "976911337844420608",
+  "draft_picks": [],
   "transaction_id": "1430615578975944705",
   "adds": null,
   "drops": {
@@ -1000,8 +1386,8 @@
   "created": 1795447689571,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1430614935947214848",
   "adds": {
    "2494": 5
@@ -1025,8 +1411,8 @@
   "created": 1795447557807,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "723039017997791232",
+  "draft_picks": [],
   "transaction_id": "1430614383288922112",
   "adds": null,
   "drops": {
@@ -1053,8 +1439,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "980153965616685056",
+  "draft_picks": [],
   "transaction_id": "1430604105641906176",
   "adds": {
    "2303": 12
@@ -1083,8 +1469,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430596434666754048",
   "adds": {
    "1736": 6
@@ -1111,8 +1497,8 @@
    "waiver_bid": 0
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430596354526150656",
   "adds": {
    "1707": 6
@@ -1134,8 +1520,8 @@
   "created": 1795443221670,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430596196212150272",
   "adds": null,
   "drops": {
@@ -1157,8 +1543,8 @@
   "created": 1795443218860,
   "settings": null,
   "leg": 6,
-  "draft_picks": [],
   "creator": "741014999002152960",
+  "draft_picks": [],
   "transaction_id": "1430596184426160128",
   "adds": null,
   "drops": {
@@ -1185,8 +1571,8 @@
    "waiver_bid": 31
   },
   "leg": 6,
-  "draft_picks": [],
   "creator": "979825730563469312",
+  "draft_picks": [],
   "transaction_id": "1430580580793212928",
   "adds": {
    "2265": 11

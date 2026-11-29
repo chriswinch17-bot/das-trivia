@@ -6653,6 +6653,187 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1019487664225525760",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "October 16, 2023",
+    "sides": [
+     [
+      "2023 14th-round pick",
+      "2023 16th-round pick"
+     ],
+     [
+      "2023 13th-round pick"
+     ]
+    ],
+    "recap": "October 16, 2023: 2023 14th-round pick and 2023 16th-round pick for 2023 13th-round pick",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Fidel’s Accumulators (Joey) got 2023 14th-round pick and 2023 16th-round pick. Los Chigüires (Libguel) got 2023 13th-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "joey",
+     "libguel"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1401678781776715776",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "September 4, 2026",
+    "sides": [
+     [
+      "Giannis Antetokounmpo"
+     ],
+     [
+      "Bam Adebayo",
+      "Donovan Mitchell"
+     ]
+    ],
+    "recap": "September 4, 2026: Giannis Antetokounmpo for Bam Adebayo and Donovan Mitchell",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "LeBong James (Melo) got Giannis Antetokounmpo. Antetokounmpers (Verdeja) got Bam Adebayo and Donovan Mitchell."
+     }
+    ],
+    "note": null,
+    "about": [
+     "melo",
+     "verdeja"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1056345210130673664",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "January 25, 2024",
+    "sides": [
+     [
+      "Bogdan Bogdanović",
+      "Caris LeVert",
+      "2024 3rd-round pick",
+      "2025 3rd-round pick"
+     ],
+     [
+      "Jakob Poeltl"
+     ]
+    ],
+    "recap": "January 25, 2024: Bogdan Bogdanović, Caris LeVert, 2024 3rd-round pick and 2025 3rd-round pick for Jakob Poeltl",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Luka Deez Nuts (Papo) got Bogdan Bogdanović, Caris LeVert, 2024 3rd-round pick and 2025 3rd-round pick. Rabbi BT69 (Blandon) got Jakob Poeltl."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1354491652416225280",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "April 27, 2026",
+    "sides": [
+     [
+      "Brandon Ingram",
+      "Zion Williamson"
+     ],
+     [
+      "Jaden McDaniels",
+      "OG Anunoby",
+      "RJ Barrett",
+      "2028 1st-round pick",
+      "2028 1st-round pick",
+      "2028 3rd-round pick"
+     ]
+    ],
+    "recap": "April 27, 2026: Brandon Ingram and Zion Williamson for Jaden McDaniels, OG Anunoby, RJ Barrett, 2028 1st-round pick, 2028 1st-round pick and 2028 3rd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo (Winch) got Brandon Ingram and Zion Williamson. Fear the Brow (Papo) got Jaden McDaniels, OG Anunoby, RJ Barrett, 2028 1st-round pick, 2028 1st-round pick and 2028 3rd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1147806847676772352",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "October 4, 2024",
+    "sides": [
+     [
+      "LaMelo Ball",
+      "Zach LaVine"
+     ],
+     [
+      "Fred VanVleet",
+      "James Harden",
+      "Jonas Valančiūnas",
+      "Stephen Curry",
+      "2026 2nd-round pick",
+      "2027 2nd-round pick"
+     ]
+    ],
+    "recap": "October 4, 2024: LaMelo Ball and Zach LaVine for Fred VanVleet, James Harden, Jonas Valančiūnas, Stephen Curry, 2026 2nd-round pick and 2027 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo 2X (Winch) got LaMelo Ball and Zach LaVine. The Edey and Matas Show (Papo) got Fred VanVleet, James Harden, Jonas Valančiūnas, Stephen Curry, 2026 2nd-round pick and 2027 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [

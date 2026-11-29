@@ -12926,6 +12926,398 @@
     "group": "drafts",
     "difficulty": "medium"
    }
+  ],
+  [
+   {
+    "id": "0445e023",
+    "text": "Who finished second in the 2023-2024 regular season?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Kareem Abdul-Jabong (Melo)",
+      "accept": [
+       "DasMelo",
+       "Francisco",
+       "Frank",
+       "Joel Embong? 😓",
+       "Kareem Abdul-Jabong",
+       "LeBong James",
+       "LeBong James 👑",
+       "Melo"
+      ],
+      "manager": "melo",
+      "detail": "Melo went 12-6 in the 2023-2024 regular season (2nd of 12) with 9,139 points, then finished fourth."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "7be4ed3e",
+    "text": "Name a player Equipo Winchenzo (Winch) has acquired in a trade.",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Bobby Portis Jr.",
+      "accept": [
+       "Bobby",
+       "Bobby Portis",
+       "Bobby Portis Jr.",
+       "Crazy Eyes",
+       "Portis"
+      ],
+      "detail": "Winch got Bobby Portis Jr. in a trade with Jacobo on July 27, 2024."
+     },
+     {
+      "display": "Brandon Ingram",
+      "accept": [
+       "BI",
+       "Brandon",
+       "Brandon Ingram",
+       "Ingram"
+      ],
+      "detail": "Winch got Brandon Ingram in a trade with Papo on April 27, 2026."
+     },
+     {
+      "display": "Chris Paul",
+      "accept": [
+       "CP3",
+       "Chris",
+       "Chris Paul",
+       "Paul",
+       "Point God"
+      ],
+      "detail": "Winch got Chris Paul in a trade with Chalela on January 23, 2024."
+     },
+     {
+      "display": "Clint Capela",
+      "accept": [
+       "Capela",
+       "Clint",
+       "Clint Capela"
+      ],
+      "detail": "Winch got Clint Capela in a trade with Jacobo on June 30, 2025."
+     },
+     {
+      "display": "GG Jackson",
+      "accept": [
+       "GG",
+       "GG Jackson",
+       "Jackson"
+      ],
+      "detail": "Winch got GG Jackson in a trade with Jacobo on October 10, 2025."
+     },
+     {
+      "display": "Ivica Zubac",
+      "accept": [
+       "Ivica",
+       "Ivica Zubac",
+       "Zubac"
+      ],
+      "detail": "Winch got Ivica Zubac in a trade with Papo on July 1, 2024."
+     },
+     {
+      "display": "Jaime Jaquez Jr.",
+      "accept": [
+       "Jaime",
+       "Jaime Jaquez",
+       "Jaime Jaquez Jr.",
+       "Jaquez"
+      ],
+      "detail": "Winch got Jaime Jaquez Jr. in a trade with Jacobo on May 29, 2024."
+     },
+     {
+      "display": "Jakob Poeltl",
+      "accept": [
+       "Jakob",
+       "Jakob Poeltl",
+       "Poeltl"
+      ],
+      "detail": "Winch got Jakob Poeltl in a trade with Jacobo on July 22, 2026."
+     },
+     {
+      "display": "Jarrett Allen",
+      "accept": [
+       "Allen",
+       "Jarrett",
+       "Jarrett Allen"
+      ],
+      "detail": "Winch got Jarrett Allen in a trade with Joey on November 29, 2023."
+     },
+     {
+      "display": "Jimmy Butler III",
+      "accept": [
+       "Butler",
+       "Jimmy",
+       "Jimmy Buckets",
+       "Jimmy Butler",
+       "Jimmy Butler III"
+      ],
+      "detail": "Winch got Jimmy Butler III in a trade with Melo on January 8, 2024."
+     },
+     {
+      "display": "Karlo Matković",
+      "accept": [
+       "Karlo",
+       "Karlo Matković",
+       "Matković"
+      ],
+      "detail": "Winch got Karlo Matković in a trade with Jacobo on June 30, 2025."
+     },
+     {
+      "display": "LaMelo Ball",
+      "accept": [
+       "Ball",
+       "LaMelo",
+       "LaMelo Ball",
+       "Melo Ball"
+      ],
+      "detail": "Winch got LaMelo Ball in a trade with Papo on October 4, 2024."
+     },
+     {
+      "display": "Marvin Bagley III",
+      "accept": [
+       "Bagley",
+       "Marvin",
+       "Marvin Bagley",
+       "Marvin Bagley III"
+      ],
+      "detail": "Winch got Marvin Bagley III in a trade with Jacobo on July 21, 2024."
+     },
+     {
+      "display": "Nikola Jović",
+      "accept": [
+       "Jović",
+       "Nikola",
+       "Nikola Jović"
+      ],
+      "detail": "Winch got Nikola Jović in a trade with Jacobo on November 1, 2024."
+     },
+     {
+      "display": "OG Anunoby",
+      "accept": [
+       "Anunoby",
+       "OG",
+       "OG Anunoby"
+      ],
+      "detail": "Winch got OG Anunoby in a trade with Blandon on July 22, 2024."
+     },
+     {
+      "display": "Pascal Siakam",
+      "accept": [
+       "Pascal",
+       "Pascal Siakam",
+       "Siakam",
+       "Spicy P"
+      ],
+      "detail": "Winch got Pascal Siakam in a trade with Papo on August 20, 2024."
+     },
+     {
+      "display": "Paul George",
+      "accept": [
+       "George",
+       "PG",
+       "PG13",
+       "Paul",
+       "Paul George",
+       "Playoff P"
+      ],
+      "detail": "Winch got Paul George in a trade with Papo on February 10, 2025."
+     },
+     {
+      "display": "Pelle Larsson",
+      "accept": [
+       "Larsson",
+       "Pelle",
+       "Pelle Larsson"
+      ],
+      "detail": "Winch got Pelle Larsson in a trade with Papo and Blandon on February 26, 2026."
+     },
+     {
+      "display": "RJ Barrett",
+      "accept": [
+       "Barrett",
+       "RJ",
+       "RJ Barrett"
+      ],
+      "detail": "Winch got RJ Barrett in a trade with Papo on November 14, 2023."
+     },
+     {
+      "display": "Rob Dillingham",
+      "accept": [
+       "Dillingham",
+       "Rob",
+       "Rob Dillingham"
+      ],
+      "detail": "Winch got Rob Dillingham in a trade with Jacobo on October 10, 2025."
+     },
+     {
+      "display": "Zach LaVine",
+      "accept": [
+       "LaVine",
+       "Zach",
+       "Zach LaVine"
+      ],
+      "detail": "Winch got Zach LaVine in a trade with Papo on October 4, 2024."
+     },
+     {
+      "display": "Zion Williamson",
+      "accept": [
+       "Williamson",
+       "Zion",
+       "Zion Williamson"
+      ],
+      "detail": "Winch got Zion Williamson in a trade with Papo on April 27, 2026."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "easy"
+   },
+   {
+    "id": "c4d016a9",
+    "text": "Who scored the fewest points in the 2024-2025 regular season?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "The Edey and Matas Show (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 5-12 in the 2024-2025 regular season (10th of 12) with 6,352 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "9657114b",
+    "text": "Who traded Donovan Clingan to hotrelish (Jacobo) on August 2, 2024?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "The Edey and Matas Show (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 5-12 in the 2024-2025 regular season (10th of 12) with 6,352 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "3f85358a",
+    "text": "How many trades did I Love Dragić (Victor) make during the 2024-2025 season?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "3",
+      "accept": [
+       "3"
+      ],
+      "manager": "victor",
+      "detail": "Through 2025-2026, Victor is 29-26 in the regular season with 2 playoff trips and 0 titles. Victor has made 6 trades in all."
+     }
+    ],
+    "note": null,
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "hard"
+   },
+   {
+    "id": "d358ea8c",
+    "text": "In which round of the 2023 startup draft was Lauri Markkanen taken?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "4",
+      "accept": [
+       "4"
+      ],
+      "detail": "Pick 37 overall, by Los Chigüires (Libguel)."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "eed48d30",
+    "text": "Which manager drafted James Harden in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Equipo Winchenzo (Winch)",
+      "accept": [
+       "Chris",
+       "ElWinchenzo",
+       "Equipo",
+       "Equipo Winchenzo",
+       "Equipo Winchenzo 2X",
+       "Winch",
+       "Winchenzo"
+      ],
+      "manager": "winch",
+      "detail": "Winch went 15-3 in the 2023-2024 regular season (1st of 12) with 9,197 points, then finished third."
+     }
+    ],
+    "note": "Round 4, pick 39 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   }
   ]
  ],
  "players": [

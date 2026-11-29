@@ -2823,6 +2823,81 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "5bfdd222",
+    "prompt": "Name a player LeBong James (Melo) has traded for.",
+    "answers": [
+     {
+      "display": "Derrick White",
+      "accept": [
+       "D White",
+       "Derrick",
+       "Derrick White",
+       "White"
+      ],
+      "detail": "Traded for 2 times by Melo (traded 11 times in all).",
+      "points": 40
+     },
+     {
+      "display": "Chris Paul",
+      "accept": [
+       "CP3",
+       "Chris",
+       "Chris Paul",
+       "Paul",
+       "Point God"
+      ],
+      "detail": "Traded for 2 times by Melo (traded 7 times in all).",
+      "points": 25
+     },
+     {
+      "display": "Lauri Markkanen",
+      "accept": [
+       "Lauri",
+       "Lauri Markkanen",
+       "Markkanen"
+      ],
+      "detail": "Traded for 1 time by Melo (traded 10 times in all).",
+      "points": 15
+     },
+     {
+      "display": "Julius Randle",
+      "accept": [
+       "Julius",
+       "Julius Randle",
+       "Randle"
+      ],
+      "detail": "Traded for 1 time by Melo (traded 6 times in all).",
+      "points": 10
+     },
+     {
+      "display": "Miles Bridges",
+      "accept": [
+       "Bridges",
+       "Miles",
+       "Miles Bridges"
+      ],
+      "detail": "Traded for 1 time by Melo (traded 6 times in all).",
+      "points": 6
+     },
+     {
+      "display": "Bam Adebayo",
+      "accept": [
+       "Adebayo",
+       "Bam",
+       "Bam Adebayo"
+      ],
+      "detail": "Traded for 1 time by Melo (traded 5 times in all).",
+      "points": 4
+     }
+    ],
+    "note": "Ranked by how often they traded for him, then how often he's been traded in the league.",
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ]
 }
