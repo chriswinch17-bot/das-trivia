@@ -3917,6 +3917,263 @@
      "data/raw/sleeper"
     ]
    }
+  ],
+  [
+   {
+    "id": "rw-2026-11-30-2281",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2281",
+     "name": "Santi Aldama",
+     "pos": "PF",
+     "nba": "DAL",
+     "gp": 10,
+     "fpg": 10.8,
+     "line": "5.8 pts · 2.7 reb · 0.7 ast",
+     "teams": 4,
+     "recent": 5.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Santi Aldama (PF, DAL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Equipo Winchenzo (Winch)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Equipo Winchenzo (Winch) has had him since before this season. He's averaging 10.8 fantasy points a game, the 2nd lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-2118",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2118",
+     "name": "Patrick Williams",
+     "pos": "PF",
+     "nba": "CHI",
+     "gp": 12,
+     "fpg": 17.7,
+     "line": "6.7 pts · 2.9 reb · 1.5 ast",
+     "teams": 6,
+     "recent": 13.2,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Patrick Williams (PF, CHI): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 6 Das League teams. Jacobo dropped him on Nov 17. He's averaging 17.7 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-2159",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2159",
+     "name": "Isaiah Stewart",
+     "pos": "C",
+     "nba": "MEM",
+     "gp": 14,
+     "fpg": 21.4,
+     "line": "10.6 pts · 3.3 reb · 0.9 ast",
+     "teams": 8,
+     "recent": 19.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Isaiah Stewart (C, MEM): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 8 Das League teams. Papo dropped him on Nov 24. He's averaging 21.4 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-1801",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "1801",
+     "name": "Alex Caruso",
+     "pos": "PF",
+     "nba": "OKC",
+     "gp": 14,
+     "fpg": 25.4,
+     "line": "8.1 pts · 3.5 reb · 2.9 ast",
+     "teams": 9,
+     "recent": 25.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Alex Caruso (PF, OKC): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by I Love Dragić (Victor)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "I Love Dragić (Victor) has had him since Nov 27. He's averaging 25.4 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-1691",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "1691",
+     "name": "Kris Dunn",
+     "pos": "SG",
+     "nba": "LAC",
+     "gp": 18,
+     "fpg": 27.1,
+     "line": "7.1 pts · 4.1 reb · 4.1 ast",
+     "teams": 9,
+     "recent": 26.4,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Kris Dunn (SG, LAC): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Equipo Winchenzo (Winch)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Equipo Winchenzo (Winch) has had him since Nov 28. He's averaging 27.1 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-2303",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2303",
+     "name": "Bones Hyland",
+     "pos": "PG",
+     "nba": "MIN",
+     "gp": 20,
+     "fpg": 21.6,
+     "line": "10.0 pts · 1.4 reb · 3.0 ast",
+     "teams": 6,
+     "recent": 24.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Bones Hyland (PG, MIN): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Rabbi BT69 (Blandon)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Rabbi BT69 (Blandon) has had him since Nov 23. He's averaging 21.6 fantasy points a game, the 24th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "blandon"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-11-30-2028",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2028",
+     "name": "Caleb Martin",
+     "pos": "PF",
+     "nba": "DAL",
+     "gp": 15,
+     "fpg": 22.5,
+     "line": "6.5 pts · 3.5 reb · 2.7 ast",
+     "teams": 7,
+     "recent": 30.0,
+     "recent_n": 5,
+     "injury": "DTD"
+    },
+    "recap": "Caleb Martin (PF, DAL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Fear the Brow (Papo)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Fear the Brow (Papo) has had him since Nov 24. He's averaging 22.5 fantasy points a game, the 30th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   }
   ]
  ],
  "as_of": [
@@ -3936,7 +4193,8 @@
   "Thu Nov 26, 12:59 AM EST",
   "Fri Nov 27, 12:00 AM EST",
   "Sat Nov 28, 12:56 AM EST",
-  "Sun Nov 29, 12:00 AM EST"
+  "Sun Nov 29, 12:00 AM EST",
+  "Mon Nov 30, 12:12 AM EST"
  ],
  "dates": [
   "2026-11-13",
@@ -3955,7 +4213,8 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "players": [
   {

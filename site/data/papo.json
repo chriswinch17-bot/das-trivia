@@ -6834,6 +6834,173 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1116123281142214656",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 8, 2024",
+    "sides": [
+     [],
+     [
+      "2027 2nd-round pick"
+     ]
+    ],
+    "recap": "July 8, 2024: nothing for 2027 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got nothing. hotrelish (Jacobo) got 2027 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1131761293196713984",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "August 20, 2024",
+    "sides": [
+     [
+      "Pascal Siakam"
+     ],
+     [
+      "Bobby Portis Jr.",
+      "Jimmy Butler III",
+      "2027 1st-round pick"
+     ]
+    ],
+    "recap": "August 20, 2024: Pascal Siakam for Bobby Portis Jr., Jimmy Butler III and 2027 1st-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo 2X (Winch) got Pascal Siakam. The Edey and Matas Show (Papo) got Bobby Portis Jr., Jimmy Butler III and 2027 1st-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1045943112079634432",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "December 28, 2023",
+    "sides": [
+     [
+      "2024 1st-round pick",
+      "2024 2nd-round pick"
+     ],
+     [
+      "Anthony Black"
+     ]
+    ],
+    "recap": "December 28, 2023: 2024 1st-round pick and 2024 2nd-round pick for Anthony Black",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Los Chigüires (Libguel) got 2024 1st-round pick and 2024 2nd-round pick. 2057 Champs (Shueiro) got Anthony Black."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel",
+     "shueiro"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1098820523615834112",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "May 22, 2024",
+    "sides": [
+     [
+      "2024 2nd-round pick"
+     ],
+     [
+      "2024 2nd-round pick",
+      "2025 2nd-round pick"
+     ]
+    ],
+    "recap": "May 22, 2024: 2024 2nd-round pick for 2024 2nd-round pick and 2025 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got 2024 2nd-round pick. hotrelish (Jacobo) got 2024 2nd-round pick and 2025 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1324055169326940160",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "February 2, 2026",
+    "sides": [
+     [
+      "Nickeil Alexander-Walker"
+     ],
+     [
+      "2027 1st-round pick",
+      "2028 1st-round pick"
+     ]
+    ],
+    "recap": "February 2, 2026: Nickeil Alexander-Walker for 2027 1st-round pick and 2028 1st-round pick",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Antetokounmpers (Verdeja) got Nickeil Alexander-Walker. hotrelish (Jacobo) got 2027 1st-round pick and 2028 1st-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja",
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [

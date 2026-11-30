@@ -13318,6 +13318,199 @@
     "group": "startup",
     "difficulty": "medium"
    }
+  ],
+  [
+   {
+    "id": "4c504fe4",
+    "text": "Which manager drafted Aday Mara in the 2026 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Fidel’s Accumulators (Joey)",
+      "accept": [
+       "Doctor",
+       "Fidel’s Accumulators",
+       "Joe",
+       "Joey",
+       "Joseph",
+       "hughjasnuts"
+      ],
+      "manager": "joey",
+      "detail": "Joey went 1-4 in the 2026-2027 regular season (11th of 12) with 2,016 points so far."
+     }
+    ],
+    "note": "Pick 8 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "3f2f1ead",
+    "text": "Which manager drafted Egor Dëmin in the 2025 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Rabbi BT69 (Blandon)",
+      "accept": [
+       "BT",
+       "BT69",
+       "Blandon",
+       "Brandon",
+       "Rabbi",
+       "Rabbi BT69",
+       "Rabbi Repeat BT69",
+       "RabbiBT69"
+      ],
+      "manager": "blandon",
+      "detail": "Blandon went 5-15 in the 2025-2026 regular season (11th of 12) with 7,866 points and missed the playoffs."
+     }
+    ],
+    "note": "Pick 8 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "c96332d0",
+    "text": "Which manager drafted Cade Cunningham in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "2057 Champs (Shueiro)",
+      "accept": [
+       "2057 Champs",
+       "Michael",
+       "Mike",
+       "Shueiro",
+       "Sueiro",
+       "Sway",
+       "msway21"
+      ],
+      "manager": "shueiro",
+      "detail": "Shueiro went 5-12-1 in the 2023-2024 regular season (10th of 12) with 7,905 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 2, pick 14 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "22b3f5da",
+    "text": "Which manager drafted Jaylen Brown in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "MoonUnit (Ricky)",
+      "accept": [
+       "De Aguiar",
+       "MoonUnit",
+       "MoonUnit 🦬",
+       "MoonUnit11",
+       "Rick",
+       "Ricky"
+      ],
+      "manager": "ricky",
+      "detail": "Ricky went 3-15 in the 2023-2024 regular season (12th of 12) with 7,577 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 2, pick 22 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "c168e1e2",
+    "text": "Who finished second in the 2024-2025 regular season?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Equipito PapoChullo (Chalela)",
+      "accept": [
+       "Achalela",
+       "Andres",
+       "Chab",
+       "Chalela",
+       "Equipito PapoChullo",
+       "Lochte & Associates"
+      ],
+      "manager": "chalela",
+      "detail": "Chalela went 13-4 in the 2024-2025 regular season (2nd of 12) with 8,653 points, then finished third."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "36eb5b66",
+    "text": "Which manager drafted Tyrese Maxey in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Saboners (Verdeja)",
+      "accept": [
+       "Antetokounmpers",
+       "Dan",
+       "Daniel",
+       "Saboners",
+       "Verd",
+       "Verdeja",
+       "Verdy",
+       "Verdy11"
+      ],
+      "manager": "verdeja",
+      "detail": "Verdeja went 8-10 in the 2023-2024 regular season (8th of 12) with 7,802 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 4, pick 41 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "56efd507",
+    "text": "How many trades did Luka Deez Nuts (Papo) make during the 2023-2024 season?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "23",
+      "accept": [
+       "23"
+      ],
+      "manager": "papo",
+      "detail": "Through 2025-2026, Papo is 31-24 in the regular season with 2 playoff trips and 0 titles. Papo has made 114 trades in all."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "hard"
+   }
   ]
  ],
  "players": [

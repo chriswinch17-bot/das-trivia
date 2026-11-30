@@ -2898,6 +2898,78 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "8afe767d",
+    "prompt": "Name one of the first six picks of the 2024 rookie draft.",
+    "answers": [
+     {
+      "display": "Alex Sarr",
+      "accept": [
+       "Alex",
+       "Alex Sarr",
+       "Sarr"
+      ],
+      "detail": "Pick 1, by Los Chigüires (Libguel).",
+      "points": 40
+     },
+     {
+      "display": "Ron Holland",
+      "accept": [
+       "Holland",
+       "Ron",
+       "Ron Holland"
+      ],
+      "detail": "Pick 2, by MoonUnit 🦬 (Ricky).",
+      "points": 25
+     },
+     {
+      "display": "Stephon Castle",
+      "accept": [
+       "Castle",
+       "Stephon",
+       "Stephon Castle"
+      ],
+      "detail": "Pick 3, by Fear the Brow (Papo).",
+      "points": 15
+     },
+     {
+      "display": "Zaccharie Risacher",
+      "accept": [
+       "Risacher",
+       "Zaccharie",
+       "Zaccharie Risacher"
+      ],
+      "detail": "Pick 4, by Fear the Brow (Papo).",
+      "points": 10
+     },
+     {
+      "display": "Donovan Clingan",
+      "accept": [
+       "Clingan",
+       "Donovan",
+       "Donovan Clingan"
+      ],
+      "detail": "Pick 5, by Fear the Brow (Papo).",
+      "points": 6
+     },
+     {
+      "display": "Matas Buzelis",
+      "accept": [
+       "Buzelis",
+       "Matas",
+       "Matas Buzelis"
+      ],
+      "detail": "Pick 6, by Fear the Brow (Papo).",
+      "points": 4
+     }
+    ],
+    "note": null,
+    "sources": [
+     "drafts.json"
+    ]
+   }
   ]
  ]
 }
