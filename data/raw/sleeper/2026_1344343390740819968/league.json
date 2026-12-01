@@ -56,6 +56,10 @@
  "avatar": "7ce9f97322fa539a3dff86b3a900c509",
  "company_id": null,
  "league_id": "1344343390740819968",
+ "shard": 358,
+ "season": "2026",
+ "season_type": "regular",
+ "sport": "nba",
  "scoring_settings": {
   "ast": 2.0,
   "blk": 4.0,
@@ -76,10 +80,6 @@
   "to": -2.0,
   "tpm": 1.0
  },
- "season": "2026",
- "season_type": "regular",
- "shard": 358,
- "sport": "nba",
  "last_message_id": "1433270290716049408",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
@@ -95,8 +95,6 @@
  "bracket_id": null,
  "bracket_overrides_id": null,
  "group_id": null,
- "loser_bracket_id": null,
- "loser_bracket_overrides_id": null,
  "roster_positions": [
   "PG",
   "SG",
@@ -114,5 +112,7 @@
   "BN",
   "BN"
  ],
+ "loser_bracket_id": null,
+ "loser_bracket_overrides_id": null,
  "total_rosters": 12
 }
