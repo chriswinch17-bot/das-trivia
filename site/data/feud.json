@@ -2970,6 +2970,108 @@
      "drafts.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "06927a4e",
+    "prompt": "Name one of the top-scoring teams of the 2025-2026 regular season.",
+    "answers": [
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "detail": "9,939 points.",
+      "manager": "libguel",
+      "points": 40
+     },
+     {
+      "display": "LeBong James (Melo)",
+      "accept": [
+       "DasMelo",
+       "Francisco",
+       "Frank",
+       "Joel Embong? 😓",
+       "Kareem Abdul-Jabong",
+       "LeBong James",
+       "LeBong James 👑",
+       "Melo"
+      ],
+      "detail": "9,857 points.",
+      "manager": "melo",
+      "points": 25
+     },
+     {
+      "display": "Fear the Brow (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "detail": "9,460 points.",
+      "manager": "papo",
+      "points": 15
+     },
+     {
+      "display": "2057 Champs (Shueiro)",
+      "accept": [
+       "2057 Champs",
+       "Michael",
+       "Mike",
+       "Shueiro",
+       "Sueiro",
+       "Sway",
+       "msway21"
+      ],
+      "detail": "9,303 points.",
+      "manager": "shueiro",
+      "points": 10
+     },
+     {
+      "display": "Equipo Winchenzo (Winch)",
+      "accept": [
+       "Chris",
+       "ElWinchenzo",
+       "Equipo",
+       "Equipo Winchenzo",
+       "Equipo Winchenzo 2X",
+       "Winch",
+       "Winchenzo"
+      ],
+      "detail": "9,276 points.",
+      "manager": "winch",
+      "points": 6
+     },
+     {
+      "display": "Lochte & Associates (Chalela)",
+      "accept": [
+       "Achalela",
+       "Andres",
+       "Chab",
+       "Chalela",
+       "Equipito PapoChullo",
+       "Lochte & Associates"
+      ],
+      "detail": "9,010 points.",
+      "manager": "chalela",
+      "points": 4
+     }
+    ],
+    "note": null,
+    "sources": [
+     "seasons.json"
+    ]
+   }
   ]
  ]
 }

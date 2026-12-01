@@ -2373,7 +2373,7 @@
        "RabbiBT69"
       ],
       "manager": "blandon",
-      "detail": "Blandon went 2-3 in the 2026-2027 regular season (7th of 12) with 2,200 points so far."
+      "detail": "Blandon went 3-3 in the 2026-2027 regular season (6th of 12) with 2,698 points so far."
      }
     ],
     "note": "The pick was Cameron Boozer.",
@@ -7057,7 +7057,7 @@
        "victorprieto"
       ],
       "manager": "victor",
-      "detail": "Victor went 3-2 in the 2026-2027 regular season (4th of 12) with 2,362 points so far."
+      "detail": "Victor went 3-3 in the 2026-2027 regular season (5th of 12) with 2,712 points so far."
      }
     ],
     "note": "Pick 6 overall.",
@@ -7986,7 +7986,7 @@
        "Melo"
       ],
       "manager": "melo",
-      "detail": "Melo went 1-4 in the 2026-2027 regular season (10th of 12) with 2,389 points so far."
+      "detail": "Melo went 1-5 in the 2026-2027 regular season (10th of 12) with 2,880 points so far."
      }
     ],
     "note": "Pick 11 overall.",
@@ -8904,7 +8904,7 @@
        "hughjasnuts"
       ],
       "manager": "joey",
-      "detail": "Joey went 1-4 in the 2026-2027 regular season (11th of 12) with 2,016 points so far."
+      "detail": "Joey went 1-5 in the 2026-2027 regular season (11th of 12) with 2,365 points so far."
      }
     ],
     "note": "Pick 10 overall.",
@@ -11434,7 +11434,7 @@
        "RabbiBT69"
       ],
       "manager": "blandon",
-      "detail": "Blandon went 2-3 in the 2026-2027 regular season (7th of 12) with 2,200 points so far."
+      "detail": "Blandon went 3-3 in the 2026-2027 regular season (6th of 12) with 2,698 points so far."
      }
     ],
     "note": "Pick 1 overall.",
@@ -11487,7 +11487,7 @@
        "hughjasnuts"
       ],
       "manager": "joey",
-      "detail": "Joey went 1-4 in the 2026-2027 regular season (11th of 12) with 2,016 points so far."
+      "detail": "Joey went 1-5 in the 2026-2027 regular season (11th of 12) with 2,365 points so far."
      }
     ],
     "note": "Pick 7 overall.",
@@ -11516,7 +11516,7 @@
        "Melo"
       ],
       "manager": "melo",
-      "detail": "Melo went 1-4 in the 2026-2027 regular season (10th of 12) with 2,389 points so far."
+      "detail": "Melo went 1-5 in the 2026-2027 regular season (10th of 12) with 2,880 points so far."
      }
     ],
     "note": null,
@@ -12317,7 +12317,7 @@
        "hotrelish"
       ],
       "manager": "jacobo",
-      "detail": "Jacobo went 5-0 in the 2026-2027 regular season (1st of 12) with 2,668 points so far."
+      "detail": "Jacobo went 6-0 in the 2026-2027 regular season (1st of 12) with 3,165 points so far."
      }
     ],
     "note": "Pick 3 overall.",
@@ -12647,7 +12647,7 @@
        "hotrelish"
       ],
       "manager": "jacobo",
-      "detail": "Jacobo went 5-0 in the 2026-2027 regular season (1st of 12) with 2,668 points so far."
+      "detail": "Jacobo went 6-0 in the 2026-2027 regular season (1st of 12) with 3,165 points so far."
      }
     ],
     "note": "Pick 5 overall.",
@@ -13336,7 +13336,7 @@
        "hughjasnuts"
       ],
       "manager": "joey",
-      "detail": "Joey went 1-4 in the 2026-2027 regular season (11th of 12) with 2,016 points so far."
+      "detail": "Joey went 1-5 in the 2026-2027 regular season (11th of 12) with 2,365 points so far."
      }
     ],
     "note": "Pick 8 overall.",
@@ -13510,6 +13510,195 @@
     ],
     "group": "trades",
     "difficulty": "hard"
+   }
+  ],
+  [
+   {
+    "id": "0e78cc18",
+    "text": "Who traded Kevin Durant to Joel Embong? 😓 (Melo) on May 6, 2024?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "The Edey and Matas Show (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 5-12 in the 2024-2025 regular season (10th of 12) with 6,352 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "melo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "f663a278",
+    "text": "How many trades did hotrelish (Jacobo) make during the 2023-2024 season?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "7",
+      "accept": [
+       "7"
+      ],
+      "manager": "jacobo",
+      "detail": "Through 2025-2026, Jacobo is 18-37 in the regular season with 0 playoff trips and 0 titles. Jacobo has made 60 trades in all."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "hard"
+   },
+   {
+    "id": "8fa67f62",
+    "text": "How many regular-season wins did Luka Deez Nuts (Papo) have in 2023-2024?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "11",
+      "accept": [
+       "11"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 11-7 in the 2023-2024 regular season (5th of 12) with 9,052 points, then lost in the final."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "997ac01c",
+    "text": "Which manager drafted Mikel Brown Jr. in the 2026 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "manager": "libguel",
+      "detail": "Libguel went 5-1 in the 2026-2027 regular season (2nd of 12) with 3,095 points so far."
+     }
+    ],
+    "note": "Pick 9 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "7476a26d",
+    "text": "Which manager drafted Anthony Edwards in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "manager": "libguel",
+      "detail": "Libguel went 4-14 in the 2023-2024 regular season (11th of 12) with 7,964 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 1, pick 8 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "9518a307",
+    "text": "Who was pick 6 of the 2026 rookie draft?",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Keaton Wagler",
+      "accept": [
+       "Keaton",
+       "Keaton Wagler",
+       "Wagler"
+      ],
+      "detail": "Taken 6th overall by I Love Dragić (Victor) in the 2026 rookie draft. Never traded in Das League."
+     }
+    ],
+    "note": "Taken by I Love Dragić (Victor).",
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "hard"
+   },
+   {
+    "id": "ad65606e",
+    "text": "Which manager drafted Kevin Durant in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Luka Deez Nuts (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 11-7 in the 2023-2024 regular season (5th of 12) with 9,052 points, then lost in the final."
+     }
+    ],
+    "note": "Round 3, pick 35 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
    }
   ]
  ],

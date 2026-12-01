@@ -7001,6 +7001,179 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1035417225915883520",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "November 29, 2023",
+    "sides": [
+     [
+      "CJ McCollum"
+     ],
+     [
+      "Jarrett Allen"
+     ]
+    ],
+    "recap": "November 29, 2023: CJ McCollum for Jarrett Allen",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Fidel’s Accumulators (Joey) got CJ McCollum. Equipo Winchenzo (Winch) got Jarrett Allen."
+     }
+    ],
+    "note": null,
+    "about": [
+     "joey",
+     "winch"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1281481695643598848",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "October 8, 2025",
+    "sides": [
+     [
+      "2026 2nd-round pick",
+      "2027 2nd-round pick",
+      "2028 1st-round pick"
+     ],
+     [
+      "Jalen Suggs"
+     ]
+    ],
+    "recap": "October 8, 2025: 2026 2nd-round pick, 2027 2nd-round pick and 2028 1st-round pick for Jalen Suggs",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "2057 Champs (Shueiro) got 2026 2nd-round pick, 2027 2nd-round pick and 2028 1st-round pick. Fear the Brow (Papo) got Jalen Suggs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1378396265129209856",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 2, 2026",
+    "sides": [
+     [
+      "2029 3rd-round pick"
+     ],
+     [
+      "$11 FAAB"
+     ]
+    ],
+    "recap": "July 2, 2026: 2029 3rd-round pick for $11 FAAB",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo (Winch) got 2029 3rd-round pick. Fear the Brow (Papo) got $11 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1324255008295747584",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "February 4, 2026",
+    "sides": [
+     [
+      "2027 1st-round pick",
+      "2027 2nd-round pick"
+     ],
+     [
+      "2028 1st-round pick"
+     ]
+    ],
+    "recap": "February 4, 2026: 2027 1st-round pick and 2027 2nd-round pick for 2028 1st-round pick",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Lochte & Associates (Chalela) got 2027 1st-round pick and 2027 2nd-round pick. Rabbi BT69 (Blandon) got 2028 1st-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "chalela",
+     "blandon"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1122637335209943040",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 26, 2024",
+    "sides": [
+     [
+      "Grant Williams",
+      "Max Strus",
+      "2025 2nd-round pick",
+      "2026 2nd-round pick"
+     ],
+     [
+      "Brook Lopez",
+      "Donte DiVincenzo",
+      "2027 3rd-round pick",
+      "$90 FAAB"
+     ]
+    ],
+    "recap": "July 26, 2024: Grant Williams, Max Strus, 2025 2nd-round pick and 2026 2nd-round pick for Brook Lopez, Donte DiVincenzo, 2027 3rd-round pick and $90 FAAB",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got Grant Williams, Max Strus, 2025 2nd-round pick and 2026 2nd-round pick. Saboners (Verdeja) got Brook Lopez, Donte DiVincenzo, 2027 3rd-round pick and $90 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [
