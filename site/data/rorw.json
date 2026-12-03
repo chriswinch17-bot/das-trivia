@@ -4429,6 +4429,264 @@
      "data/raw/sleeper"
     ]
    }
+  ],
+  null,
+  [
+   {
+    "id": "rw-2026-12-03-2582",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2582",
+     "name": "Taylor Hendricks",
+     "pos": "C",
+     "nba": "MEM",
+     "gp": 17,
+     "fpg": 17.3,
+     "line": "8.4 pts · 3.5 reb · 0.9 ast",
+     "teams": 4,
+     "recent": 17.0,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Taylor Hendricks (C, MEM): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Rabbi BT69 (Blandon)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Rabbi BT69 (Blandon) has had him since Nov 25. He's averaging 17.3 fantasy points a game, the 13th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "blandon"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-2587",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2587",
+     "name": "Kris Murray",
+     "pos": "SF",
+     "nba": "MEM",
+     "gp": 18,
+     "fpg": 15.1,
+     "line": "3.8 pts · 2.1 reb · 1.1 ast",
+     "teams": 4,
+     "recent": 25.4,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Kris Murray (SF, MEM): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by 2057 Champs (Shueiro)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "2057 Champs (Shueiro) has had him since Nov 30. He's averaging 15.1 fantasy points a game, the 7th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "shueiro"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-2144",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2144",
+     "name": "Aaron Nesmith",
+     "pos": "SF",
+     "nba": "IND",
+     "gp": 18,
+     "fpg": 19.9,
+     "line": "10.6 pts · 3.5 reb · 2.2 ast",
+     "teams": 5,
+     "recent": 19.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Aaron Nesmith (SF, IND): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Antetokounmpers (Verdeja)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Antetokounmpers (Verdeja) has had him since before this season. He's averaging 19.9 fantasy points a game, the 20th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-1546",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "1546",
+     "name": "Marcus Smart",
+     "pos": "SG",
+     "nba": "HOU",
+     "gp": 16,
+     "fpg": 16.4,
+     "line": "6.8 pts · 2.4 reb · 2.8 ast",
+     "teams": 7,
+     "recent": 12.0,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Marcus Smart (SG, HOU): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Antetokounmpers (Verdeja)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Antetokounmpers (Verdeja) has had him since Jul 10. He's averaging 16.4 fantasy points a game, the 11th lowest of the 176 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-2120",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2120",
+     "name": "Isaac Okoro",
+     "pos": "SF",
+     "nba": "CHI",
+     "gp": 20,
+     "fpg": 16.8,
+     "line": "7.5 pts · 2.8 reb · 1.8 ast",
+     "teams": 6,
+     "recent": 16.8,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Isaac Okoro (SF, CHI): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 6 Das League teams. Papo dropped him on Dec 2. He's averaging 16.8 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-2152",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2152",
+     "name": "Precious Achiuwa",
+     "pos": "PF",
+     "nba": "SAC",
+     "gp": 17,
+     "fpg": 24.8,
+     "line": "10.1 pts · 5.6 reb · 1.2 ast",
+     "teams": 9,
+     "recent": 20.0,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Precious Achiuwa (PF, SAC): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Equipo Winchenzo (Winch)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Equipo Winchenzo (Winch) has had him since Dec 1. He's averaging 24.8 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-03-2280",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2280",
+     "name": "Ziaire Williams",
+     "pos": "SF",
+     "nba": "LAL",
+     "gp": 18,
+     "fpg": 20.3,
+     "line": "8.3 pts · 2.6 reb · 1.6 ast",
+     "teams": 6,
+     "recent": 15.0,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Ziaire Williams (SF, LAL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 6 Das League teams. Libguel dropped him on Nov 9. He's averaging 20.3 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   }
   ]
  ],
  "as_of": [
@@ -4450,7 +4708,9 @@
   "Sat Nov 28, 12:56 AM EST",
   "Sun Nov 29, 12:00 AM EST",
   "Mon Nov 30, 12:12 AM EST",
-  "Tue Dec 1, 1:08 AM EST"
+  "Tue Dec 1, 1:08 AM EST",
+  null,
+  "Thu Dec 3, 1:13 AM EST"
  ],
  "dates": [
   "2026-11-13",
@@ -4471,7 +4731,9 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  null,
+  "2026-12-03"
  ],
  "players": [
   {

@@ -13700,6 +13700,474 @@
     "group": "startup",
     "difficulty": "medium"
    }
+  ],
+  [
+   {
+    "id": "92d51963",
+    "text": "Who traded Scoot Henderson to Fear the Brow (Papo) on November 6, 2026?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "hotrelish (Jacobo)",
+      "accept": [
+       "Jacob",
+       "Jacobo",
+       "Jake",
+       "hotrelish"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 6-0 in the 2026-2027 regular season (1st of 12) with 3,165 points so far."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "22c5be45",
+    "text": "How many regular-season wins did I Love Dragić (Victor) have in 2023-2024?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "9",
+      "accept": [
+       "9"
+      ],
+      "manager": "victor",
+      "detail": "Victor went 9-9 in the 2023-2024 regular season (6th of 12) with 8,621 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "dda0aaab",
+    "text": "Which manager drafted Victor Wembanyama in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "MoonUnit (Ricky)",
+      "accept": [
+       "De Aguiar",
+       "MoonUnit",
+       "MoonUnit 🦬",
+       "MoonUnit11",
+       "Rick",
+       "Ricky"
+      ],
+      "manager": "ricky",
+      "detail": "Ricky went 3-15 in the 2023-2024 regular season (12th of 12) with 7,577 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 1, pick 3 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "4254c936",
+    "text": "Who made the first overall pick of the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "I Love Dragić (Victor)",
+      "accept": [
+       "I Love Dragić",
+       "Prieto",
+       "Vic",
+       "Victor",
+       "victorprieto"
+      ],
+      "manager": "victor",
+      "detail": "Victor went 9-9 in the 2023-2024 regular season (6th of 12) with 8,621 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": "The pick was Nikola Jokić.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "a85a2bdd",
+    "text": "Who traded LaMelo Ball to The Edey and Matas Show (Papo) on August 2, 2024?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "hotrelish (Jacobo)",
+      "accept": [
+       "Jacob",
+       "Jacobo",
+       "Jake",
+       "hotrelish"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 3-14 in the 2024-2025 regular season (12th of 12) with 6,789 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "00ec0b13",
+    "text": "Name a second-round pick of the 2024 rookie draft.",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Bronny James",
+      "accept": [
+       "Bronny",
+       "Bronny James",
+       "James"
+      ],
+      "detail": "Taken 17th overall by Fidel’s Accumulators (Joey) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Bub Carrington",
+      "accept": [
+       "Bub",
+       "Bub Carrington",
+       "Carrington"
+      ],
+      "detail": "Taken 15th overall by Los Chigüires (Libguel) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "DaRon Holmes II",
+      "accept": [
+       "DaRon",
+       "DaRon Holmes",
+       "DaRon Holmes II",
+       "Holmes"
+      ],
+      "detail": "Taken 20th overall by hotrelish (Jacobo) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Dalton Knecht",
+      "accept": [
+       "Dalton",
+       "Dalton Knecht",
+       "Knecht"
+      ],
+      "detail": "Taken 21st overall by The Edey and Matas Show (Papo) in the 2024 rookie draft. Traded 5 times in Das League."
+     },
+     {
+      "display": "Devin Carter",
+      "accept": [
+       "Carter",
+       "Devin",
+       "Devin Carter"
+      ],
+      "detail": "Taken 16th overall by I Love Dragić (Victor) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Isaiah Collier",
+      "accept": [
+       "Collier",
+       "Isaiah",
+       "Isaiah Collier"
+      ],
+      "detail": "Taken 19th overall by 2057 Champs (Shueiro) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Ja'Kobe Walter",
+      "accept": [
+       "Ja'Kobe",
+       "Ja'Kobe Walter",
+       "Walter"
+      ],
+      "detail": "Taken 23rd overall by Joel Embong? 😓 (Melo) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Jared McCain",
+      "accept": [
+       "Jared",
+       "Jared McCain",
+       "McCain"
+      ],
+      "detail": "Taken 14th overall by Fidel’s Accumulators (Joey) in the 2024 rookie draft. Traded 2 times in Das League."
+     },
+     {
+      "display": "Kyle Filipowski",
+      "accept": [
+       "Filipowski",
+       "Kyle",
+       "Kyle Filipowski"
+      ],
+      "detail": "Taken 24th overall by 2057 Champs (Shueiro) in the 2024 rookie draft. Traded 2 times in Das League."
+     },
+     {
+      "display": "Kyshawn George",
+      "accept": [
+       "George",
+       "Kyshawn",
+       "Kyshawn George"
+      ],
+      "detail": "Taken 22nd overall by Saboners (Verdeja) in the 2024 rookie draft. Never traded in Das League."
+     },
+     {
+      "display": "Nikola Topić",
+      "accept": [
+       "Nikola",
+       "Nikola Topić",
+       "Topić"
+      ],
+      "detail": "Taken 13th overall by MoonUnit (Ricky) in the 2024 rookie draft. Traded 3 times in Das League."
+     },
+     {
+      "display": "Yves Missi",
+      "accept": [
+       "Missi",
+       "Yves",
+       "Yves Missi"
+      ],
+      "detail": "Taken 18th overall by hotrelish (Jacobo) in the 2024 rookie draft. Traded 2 times in Das League."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "easy"
+   },
+   {
+    "id": "66376029",
+    "text": "Who was pick 5 of the 2026 rookie draft?",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "AJ Dybantsa",
+      "accept": [
+       "AJ",
+       "AJ Dybantsa",
+       "Dybantsa"
+      ],
+      "detail": "Taken 5th overall by hotrelish (Jacobo) in the 2026 rookie draft. Never traded in Das League."
+     }
+    ],
+    "note": "Taken by hotrelish (Jacobo).",
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "hard"
+   }
+  ],
+  [
+   {
+    "id": "2cb26a08",
+    "text": "Which manager drafted Tyler Herro in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "MoonUnit (Ricky)",
+      "accept": [
+       "De Aguiar",
+       "MoonUnit",
+       "MoonUnit 🦬",
+       "MoonUnit11",
+       "Rick",
+       "Ricky"
+      ],
+      "manager": "ricky",
+      "detail": "Ricky went 3-15 in the 2023-2024 regular season (12th of 12) with 7,577 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 4, pick 46 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "5f4ecf0f",
+    "text": "How many regular-season wins did hotrelish (Jacobo) have in 2025-2026?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "7",
+      "accept": [
+       "7"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 7-13 in the 2025-2026 regular season (10th of 12) with 8,074 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "f516ba51",
+    "text": "Who traded Victor Wembanyama to hotrelish (Jacobo) on December 22, 2024?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "MoonUnit (Ricky)",
+      "accept": [
+       "De Aguiar",
+       "MoonUnit",
+       "MoonUnit 🦬",
+       "MoonUnit11",
+       "Rick",
+       "Ricky"
+      ],
+      "manager": "ricky",
+      "detail": "Ricky went 4-13 in the 2024-2025 regular season (11th of 12) with 6,807 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "b7a21096",
+    "text": "In which round of the 2023 startup draft was Mikal Bridges taken?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "3",
+      "accept": [
+       "3"
+      ],
+      "detail": "Pick 32 overall, by Saboners (Verdeja)."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "c2a96e01",
+    "text": "How many regular-season wins did hotrelish (Jacobo) have in 2024-2025?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "3",
+      "accept": [
+       "3"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 3-14 in the 2024-2025 regular season (12th of 12) with 6,789 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "89154fc9",
+    "text": "Who traded Jeremiah Fears to Fidel’s Accumulators (Joey) on January 6, 2026?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Fear the Brow (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 15-5 in the 2025-2026 regular season (2nd of 12) with 9,460 points, then lost in the final."
+     }
+    ],
+    "note": null,
+    "about": [
+     "joey"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "89c21508",
+    "text": "Who did Equipito PapoChullo (Chalela) take with their first pick of the 2023 startup draft?",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Shai Gilgeous-Alexander",
+      "accept": [
+       "Alexander",
+       "Gilgeous",
+       "Gilgeous-Alexander",
+       "SGA",
+       "Shai",
+       "Shai Gilgeous-Alexander"
+      ],
+      "detail": "Taken 9th overall by Equipito PapoChullo (Chalela) in the 2023 startup draft. Never traded in Das League."
+     }
+    ],
+    "note": null,
+    "about": [
+     "chalela"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "hard"
+   }
   ]
  ],
  "players": [
