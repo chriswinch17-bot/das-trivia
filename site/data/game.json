@@ -6790,11 +6790,12 @@
       "detail": "Taken 21st overall by Lochte & Associates (Chalela) in the 2026 rookie draft. Never traded in Das League."
      },
      {
-      "display": "Christian Anderson",
+      "display": "Christian Anderson Jr.",
       "accept": [
        "Anderson",
        "Christian",
-       "Christian Anderson"
+       "Christian Anderson",
+       "Christian Anderson Jr."
       ],
       "detail": "Taken 22nd overall by Rabbi BT69 (Blandon) in the 2026 rookie draft. Never traded in Das League."
      },
@@ -14418,6 +14419,7 @@
   "Chris Paul",
   "Christian",
   "Christian Anderson",
+  "Christian Anderson Jr.",
   "Christian Braun",
   "Christian Wood",
   "Christie",
