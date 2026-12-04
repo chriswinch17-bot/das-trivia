@@ -31296,18 +31296,18 @@
   }
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-03",
   "home": {
    "on_court": [
-    "2358",
+    "2613",
     "2181",
+    "1265",
     "2622",
-    "2040",
     "2620"
    ],
-   "points": 93,
-   "record": "14-7",
+   "points": 118,
+   "record": "15-7",
    "scoring": [
     {
      "number": 1,
@@ -31329,7 +31329,7 @@
     },
     {
      "number": 4,
-     "points": 7,
+     "points": 32,
      "sequence": 4,
      "type": "quarter"
     }
@@ -31347,14 +31347,14 @@
   "game_id": "1393723964882157568",
   "away": {
    "on_court": [
+    "1920",
     "2580",
-    "2766",
-    "1583",
+    "4882",
     "4758",
-    "2278"
+    "2581"
    ],
-   "points": 89,
-   "record": "5-17",
+   "points": 109,
+   "record": "5-18",
    "scoring": [
     {
      "number": 1,
@@ -31376,7 +31376,7 @@
     },
     {
      "number": 4,
-     "points": 13,
+     "points": 33,
      "sequence": 4,
      "type": "quarter"
     }
@@ -31444,7 +31444,7 @@
   "date": "2026-12-05",
   "home": {
    "rank": 2,
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 7,
@@ -31487,7 +31487,7 @@
   "status": "pre_game",
   "date": "2026-12-06",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 7,
@@ -31641,7 +31641,7 @@
   "status": "pre_game",
   "date": "2026-12-12",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 8,
@@ -31655,7 +31655,7 @@
   "status": "pre_game",
   "date": "2026-12-12",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 8,
@@ -31913,7 +31913,7 @@
   "week": 8,
   "game_id": "1432302946183307264",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -32075,7 +32075,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 9,
@@ -32131,7 +32131,7 @@
   "status": "pre_game",
   "date": "2026-12-15",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 9,
@@ -32291,7 +32291,7 @@
   "week": 9,
   "game_id": "1393723998046519297",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -32333,7 +32333,7 @@
   "week": 9,
   "game_id": "1393723999531302912",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -32445,7 +32445,7 @@
   "week": 9,
   "game_id": "1393724006468681728",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -32557,7 +32557,7 @@
   "week": 9,
   "game_id": "1393724014777597952",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -32641,7 +32641,7 @@
   "week": 9,
   "game_id": "1393724019508772864",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -32865,7 +32865,7 @@
   "week": 10,
   "game_id": "1393724028333588480",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -33061,7 +33061,7 @@
   "week": 10,
   "game_id": "1393724041457565696",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -33075,7 +33075,7 @@
   "week": 10,
   "game_id": "1393724041772138496",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -33201,7 +33201,7 @@
   "week": 10,
   "game_id": "1393724051041550336",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -33223,7 +33223,7 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 10,
@@ -33327,7 +33327,7 @@
   "week": 10,
   "game_id": "1393724059186888704",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -33411,7 +33411,7 @@
   "week": 10,
   "game_id": "1393724063783845888",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -33629,7 +33629,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 11,
@@ -33699,7 +33699,7 @@
   "status": "pre_game",
   "date": "2026-12-30",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 11,
@@ -33951,7 +33951,7 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 11,
@@ -34027,7 +34027,7 @@
   "week": 11,
   "game_id": "1393724098005172224",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -34091,7 +34091,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 11,
@@ -34245,7 +34245,7 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 12,
@@ -34273,7 +34273,7 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 12,
@@ -34419,7 +34419,7 @@
   "week": 12,
   "game_id": "1393724121367445504",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -34447,7 +34447,7 @@
   "week": 12,
   "game_id": "1393724123586232320",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -34587,7 +34587,7 @@
   "week": 12,
   "game_id": "1393724132578820096",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -34685,7 +34685,7 @@
   "week": 12,
   "game_id": "1393724138111107072",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -34819,7 +34819,7 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 12,
@@ -34937,7 +34937,7 @@
   "week": 12,
   "game_id": "1393724152271077376",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -35141,7 +35141,7 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 13,
@@ -35155,7 +35155,7 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 13,
@@ -35253,7 +35253,7 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 13,
@@ -35337,7 +35337,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 13,
@@ -35455,7 +35455,7 @@
   "week": 13,
   "game_id": "1393724185024397317",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -35477,7 +35477,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 13,
@@ -35609,7 +35609,7 @@
   "week": 13,
   "game_id": "1393724194683879424",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -35631,7 +35631,7 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 13,
@@ -35833,7 +35833,7 @@
   "week": 14,
   "game_id": "1393724204913786880",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -35875,7 +35875,7 @@
   "week": 14,
   "game_id": "1393724207937880064",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -35889,7 +35889,7 @@
   "week": 14,
   "game_id": "1393724208625745920",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -35967,7 +35967,7 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 14,
@@ -36113,7 +36113,7 @@
   "week": 14,
   "game_id": "1393724222768939008",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -36169,7 +36169,7 @@
   "week": 14,
   "game_id": "1393724226170519552",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -36323,7 +36323,7 @@
   "week": 14,
   "game_id": "1393724236962463744",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -36337,7 +36337,7 @@
   "week": 14,
   "game_id": "1393724236970852352",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -36583,7 +36583,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 15,
@@ -36611,7 +36611,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 15,
@@ -36751,7 +36751,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 15,
@@ -36835,7 +36835,7 @@
   "status": "pre_game",
   "date": "2027-01-28",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 15,
@@ -37059,7 +37059,7 @@
   "status": "pre_game",
   "date": "2027-01-30",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 15,
@@ -37149,7 +37149,7 @@
   "week": 15,
   "game_id": "1393724295464615936",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -37241,7 +37241,7 @@
   "status": "pre_game",
   "date": "2027-02-01",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 16,
@@ -37367,7 +37367,7 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 16,
@@ -37457,7 +37457,7 @@
   "week": 16,
   "game_id": "1393724316419358720",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -37577,7 +37577,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 16,
@@ -37695,7 +37695,7 @@
   "week": 16,
   "game_id": "1393724332575817728",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -37723,7 +37723,7 @@
   "week": 16,
   "game_id": "1393724335373418496",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -37849,7 +37849,7 @@
   "week": 16,
   "game_id": "1393724343069966336",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -37989,7 +37989,7 @@
   "week": 17,
   "game_id": "1393724352838500352",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -38115,7 +38115,7 @@
   "week": 17,
   "game_id": "1393724362439262208",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -38137,7 +38137,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 17,
@@ -38283,7 +38283,7 @@
   "week": 17,
   "game_id": "1393724373981986816",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -38311,7 +38311,7 @@
   "week": 17,
   "game_id": "1393724375370301440",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -38501,7 +38501,7 @@
   "status": "pre_game",
   "date": "2027-02-13",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 17,
@@ -38655,7 +38655,7 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 17,
@@ -38767,7 +38767,7 @@
   "status": "pre_game",
   "date": "2027-02-15",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 18,
@@ -38823,7 +38823,7 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 18,
@@ -38969,7 +38969,7 @@
   "week": 18,
   "game_id": "1393724411655225344",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -39061,7 +39061,7 @@
   "status": "pre_game",
   "date": "2027-02-18",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 18,
@@ -39207,7 +39207,7 @@
   "week": 19,
   "game_id": "1393724429527154688",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -39313,7 +39313,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 19,
@@ -39327,7 +39327,7 @@
   "status": "pre_game",
   "date": "2027-02-27",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 19,
@@ -39529,7 +39529,7 @@
   "week": 19,
   "game_id": "1393724449533984768",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -39571,7 +39571,7 @@
   "week": 20,
   "game_id": "1393724453392744448",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -39733,7 +39733,7 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 20,
@@ -39795,7 +39795,7 @@
   "week": 20,
   "game_id": "1393724467942785024",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -39879,7 +39879,7 @@
   "week": 20,
   "game_id": "1393724473215025152",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -39963,7 +39963,7 @@
   "week": 20,
   "game_id": "1393724479468732416",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -40005,7 +40005,7 @@
   "week": 20,
   "game_id": "1393724482601877504",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -40089,7 +40089,7 @@
   "week": 20,
   "game_id": "1393724487974780928",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -40173,7 +40173,7 @@
   "week": 20,
   "game_id": "1393724494081687552",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -40229,7 +40229,7 @@
   "week": 21,
   "game_id": "1393724497772675072",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -40425,7 +40425,7 @@
   "week": 21,
   "game_id": "1393724510577885185",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -40475,7 +40475,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 21,
@@ -40531,7 +40531,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 21,
@@ -40713,7 +40713,7 @@
   "status": "pre_game",
   "date": "2027-03-12",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 21,
@@ -40853,7 +40853,7 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 21,
@@ -41147,7 +41147,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 22,
@@ -41217,7 +41217,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 22,
@@ -41259,7 +41259,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 22,
@@ -41385,7 +41385,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 22,
@@ -41475,7 +41475,7 @@
   "week": 22,
   "game_id": "1393724583453917184",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -41629,7 +41629,7 @@
   "week": 22,
   "game_id": "1393724593721573376",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -41637,7 +41637,7 @@
   "status": "pre_game",
   "date": "2027-03-21",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 22,
@@ -41847,7 +41847,7 @@
   "status": "pre_game",
   "date": "2027-03-23",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 23,
@@ -41861,7 +41861,7 @@
   "status": "pre_game",
   "date": "2027-03-23",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 23,
@@ -42091,7 +42091,7 @@
   "week": 23,
   "game_id": "1393724621785661440",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -42211,7 +42211,7 @@
   "status": "pre_game",
   "date": "2027-03-26",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 23,
@@ -42245,7 +42245,7 @@
   "week": 23,
   "game_id": "1393724629855502336",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -42295,7 +42295,7 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 23,
@@ -42385,7 +42385,7 @@
   "week": 23,
   "game_id": "1393724638181195776",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -42617,7 +42617,7 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 24,
@@ -42631,7 +42631,7 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 24,
@@ -42771,7 +42771,7 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 24,
@@ -42953,13 +42953,13 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 24,
   "game_id": "1393724672897449984",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -43149,13 +43149,13 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 24,
   "game_id": "1393724685245480960",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -43345,7 +43345,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 25,
@@ -43513,7 +43513,7 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   },
   "week": 25,
@@ -43583,7 +43583,7 @@
   "status": "pre_game",
   "date": "2027-04-08",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 25,
@@ -43729,7 +43729,7 @@
   "week": 25,
   "game_id": "1393724721152917504",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  },
@@ -43751,7 +43751,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   },
   "week": 25,
@@ -43995,7 +43995,7 @@
   "week": 25,
   "game_id": "1393724737221296128",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "UTA"
   }
  },
@@ -44009,7 +44009,7 @@
   "week": 25,
   "game_id": "1393724737229684736",
   "away": {
-   "record": "14-7",
+   "record": "15-7",
    "team": "POR"
   }
  }
