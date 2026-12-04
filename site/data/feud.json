@@ -3252,6 +3252,87 @@
      "seasons.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "9ce515ef",
+    "prompt": "Name one of the first six picks of the 2023 startup draft.",
+    "answers": [
+     {
+      "display": "Nikola Jokić",
+      "accept": [
+       "Joker",
+       "Jokic",
+       "Jokić",
+       "Nikola",
+       "Nikola Jokić"
+      ],
+      "detail": "Pick 1, by I Love Dragić (Victor).",
+      "points": 40
+     },
+     {
+      "display": "Luka Dončić",
+      "accept": [
+       "Dončić",
+       "Luka",
+       "Luka Dončić",
+       "Luka Magic"
+      ],
+      "detail": "Pick 2, by Fear the Brow (Papo).",
+      "points": 25
+     },
+     {
+      "display": "Victor Wembanyama",
+      "accept": [
+       "Alien",
+       "Victor",
+       "Victor Wembanyama",
+       "Wemb",
+       "Wembanyama",
+       "Wemby"
+      ],
+      "detail": "Pick 3, by MoonUnit 🦬 (Ricky).",
+      "points": 15
+     },
+     {
+      "display": "Tyrese Haliburton",
+      "accept": [
+       "Hali",
+       "Haliburton",
+       "Tyrese",
+       "Tyrese Haliburton"
+      ],
+      "detail": "Pick 4, by Fidel’s Accumulators (Joey).",
+      "points": 10
+     },
+     {
+      "display": "LaMelo Ball",
+      "accept": [
+       "Ball",
+       "LaMelo",
+       "LaMelo Ball",
+       "Melo Ball"
+      ],
+      "detail": "Pick 5, by hotrelish (Jacobo).",
+      "points": 6
+     },
+     {
+      "display": "Giannis Antetokounmpo",
+      "accept": [
+       "Antetokounmpo",
+       "Giannis",
+       "Giannis Antetokounmpo",
+       "Greek Freak"
+      ],
+      "detail": "Pick 6, by Rabbi BT69 (Blandon).",
+      "points": 4
+     }
+    ],
+    "note": null,
+    "sources": [
+     "drafts.json"
+    ]
+   }
   ]
  ]
 }

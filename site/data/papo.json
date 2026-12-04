@@ -7528,6 +7528,174 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1050264424461881344",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "January 9, 2024",
+    "sides": [
+     [
+      "2024 3rd-round pick"
+     ],
+     [
+      "$100 FAAB"
+     ]
+    ],
+    "recap": "January 9, 2024: 2024 3rd-round pick for $100 FAAB",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo (Winch) got 2024 3rd-round pick. Luka Deez Nuts (Papo) got $100 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1058187905480450048",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "January 30, 2024",
+    "sides": [
+     [
+      "$1 FAAB"
+     ],
+     [
+      "Onyeka Okongwu",
+      "$1 FAAB"
+     ]
+    ],
+    "recap": "January 30, 2024: $1 FAAB for Onyeka Okongwu and $1 FAAB",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "2057 Champs (Shueiro) got $1 FAAB. Rabbi BT69 (Blandon) got Onyeka Okongwu and $1 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "shueiro",
+     "blandon"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1131755428653940736",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "August 20, 2024",
+    "sides": [
+     [
+      "Brandon Ingram",
+      "Pascal Siakam",
+      "Zach LaVine"
+     ],
+     [
+      "Karl-Anthony Towns",
+      "Zion Williamson"
+     ]
+    ],
+    "recap": "August 20, 2024: Brandon Ingram, Pascal Siakam and Zach LaVine for Karl-Anthony Towns and Zion Williamson",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got Brandon Ingram, Pascal Siakam and Zach LaVine. Joel Embong? 😓 (Melo) got Karl-Anthony Towns and Zion Williamson."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1299488659220746240",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "November 26, 2025",
+    "sides": [
+     [
+      "$3 FAAB"
+     ],
+     [
+      "Kyle Kuzma"
+     ]
+    ],
+    "recap": "November 26, 2025: $3 FAAB for Kyle Kuzma",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "hotrelish (Jacobo) got $3 FAAB. Lochte & Associates (Chalela) got Kyle Kuzma."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo",
+     "chalela"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1246335462008696832",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 3, 2025",
+    "sides": [
+     [
+      "2028 1st-round pick"
+     ],
+     [
+      "Paul George"
+     ]
+    ],
+    "recap": "July 3, 2025: 2028 1st-round pick for Paul George",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Equipo Winchenzo (Winch) got 2028 1st-round pick. Fear the Brow (Papo) got Paul George."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [

@@ -6790,12 +6790,11 @@
       "detail": "Taken 21st overall by Lochte & Associates (Chalela) in the 2026 rookie draft. Never traded in Das League."
      },
      {
-      "display": "Christian Anderson Jr.",
+      "display": "Christian Anderson",
       "accept": [
        "Anderson",
        "Christian",
-       "Christian Anderson",
-       "Christian Anderson Jr."
+       "Christian Anderson"
       ],
       "detail": "Taken 22nd overall by Rabbi BT69 (Blandon) in the 2026 rookie draft. Never traded in Das League."
      },
@@ -14169,6 +14168,192 @@
     "group": "startup",
     "difficulty": "hard"
    }
+  ],
+  [
+   {
+    "id": "4940ff20",
+    "text": "Who finished with the best regular-season record in 2023-2024?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Equipo Winchenzo (Winch)",
+      "accept": [
+       "Chris",
+       "ElWinchenzo",
+       "Equipo",
+       "Equipo Winchenzo",
+       "Equipo Winchenzo 2X",
+       "Winch",
+       "Winchenzo"
+      ],
+      "manager": "winch",
+      "detail": "Winch went 15-3 in the 2023-2024 regular season (1st of 12) with 9,197 points, then finished third."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "0f12100c",
+    "text": "Which manager drafted Jaren Jackson Jr. in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "I Love Dragić (Victor)",
+      "accept": [
+       "I Love Dragić",
+       "Prieto",
+       "Vic",
+       "Victor",
+       "victorprieto"
+      ],
+      "manager": "victor",
+      "detail": "Victor went 9-9 in the 2023-2024 regular season (6th of 12) with 8,621 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": "Round 2, pick 24 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "bb449a97",
+    "text": "Who traded Chet Holmgren to The Edey and Matas Show (Papo) on January 21, 2025?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "2057 Champs (Shueiro)",
+      "accept": [
+       "2057 Champs",
+       "Michael",
+       "Mike",
+       "Shueiro",
+       "Sueiro",
+       "Sway",
+       "msway21"
+      ],
+      "manager": "shueiro",
+      "detail": "Shueiro went 7-10 in the 2024-2025 regular season (8th of 12) with 7,902 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "762d1dba",
+    "text": "Which manager drafted Darius Acuff Jr. in the 2026 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "hotrelish (Jacobo)",
+      "accept": [
+       "Jacob",
+       "Jacobo",
+       "Jake",
+       "hotrelish"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 6-0 in the 2026-2027 regular season (1st of 12) with 3,165 points so far."
+     }
+    ],
+    "note": "Pick 2 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "6b47b25e",
+    "text": "How many trades did Equipo Winchenzo (Winch) make during the 2025-2026 season?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "7",
+      "accept": [
+       "7"
+      ],
+      "manager": "winch",
+      "detail": "Through 2025-2026, Winch is 39-16 in the regular season with 3 playoff trips and 0 titles. Winch has made 33 trades in all."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "hard"
+   },
+   {
+    "id": "991360aa",
+    "text": "How many regular-season wins did Rabbi BT69 (Blandon) have in 2023-2024?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "12",
+      "accept": [
+       "12"
+      ],
+      "manager": "blandon",
+      "detail": "Blandon went 12-6 in the 2023-2024 regular season (3rd of 12) with 8,596 points, then won the championship."
+     }
+    ],
+    "note": null,
+    "about": [
+     "blandon"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "6d3c72c0",
+    "text": "Which manager drafted Jalen Brunson in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Equipito PapoChullo (Chalela)",
+      "accept": [
+       "Achalela",
+       "Andres",
+       "Chab",
+       "Chalela",
+       "Equipito PapoChullo",
+       "Lochte & Associates"
+      ],
+      "manager": "chalela",
+      "detail": "Chalela went 9-9 in the 2023-2024 regular season (7th of 12) with 8,286 points and missed the playoffs."
+     }
+    ],
+    "note": "Round 3, pick 33 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   }
   ]
  ],
  "players": [
@@ -14419,7 +14604,6 @@
   "Chris Paul",
   "Christian",
   "Christian Anderson",
-  "Christian Anderson Jr.",
   "Christian Braun",
   "Christian Wood",
   "Christie",
