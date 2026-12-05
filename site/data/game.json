@@ -14354,6 +14354,413 @@
     "group": "startup",
     "difficulty": "medium"
    }
+  ],
+  [
+   {
+    "id": "42670473",
+    "text": "Which manager drafted Donovan Mitchell in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Kareem Abdul-Jabong (Melo)",
+      "accept": [
+       "DasMelo",
+       "Francisco",
+       "Frank",
+       "Joel Embong? 😓",
+       "Kareem Abdul-Jabong",
+       "LeBong James",
+       "LeBong James 👑",
+       "Melo"
+      ],
+      "manager": "melo",
+      "detail": "Melo went 12-6 in the 2023-2024 regular season (2nd of 12) with 9,139 points, then finished fourth."
+     }
+    ],
+    "note": "Round 2, pick 18 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "3b07d8c3",
+    "text": "How many regular-season wins did Saboners (Verdeja) have in 2024-2025?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "6",
+      "accept": [
+       "6"
+      ],
+      "manager": "verdeja",
+      "detail": "Verdeja went 6-11 in the 2024-2025 regular season (9th of 12) with 7,277 points and missed the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "0133fb0b",
+    "text": "Which manager drafted Darryn Peterson in the 2026 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "hotrelish (Jacobo)",
+      "accept": [
+       "Jacob",
+       "Jacobo",
+       "Jake",
+       "hotrelish"
+      ],
+      "manager": "jacobo",
+      "detail": "Jacobo went 6-0 in the 2026-2027 regular season (1st of 12) with 3,165 points so far."
+     }
+    ],
+    "note": "Pick 4 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "03040f41",
+    "text": "How many trades did Rabbi Repeat BT69 (Blandon) make during the 2024-2025 season?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "8",
+      "accept": [
+       "8"
+      ],
+      "manager": "blandon",
+      "detail": "Through 2025-2026, Blandon is 30-25 in the regular season with 2 playoff trips and 1 title. Blandon has made 28 trades in all."
+     }
+    ],
+    "note": null,
+    "about": [
+     "blandon"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "hard"
+   },
+   {
+    "id": "ad0a6725",
+    "text": "Name a player LeBong James (Melo) has acquired in a trade.",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Bam Adebayo",
+      "accept": [
+       "Adebayo",
+       "Bam",
+       "Bam Adebayo"
+      ],
+      "detail": "Melo got Bam Adebayo in a trade with Papo on April 15, 2026."
+     },
+     {
+      "display": "Bogdan Bogdanović",
+      "accept": [
+       "Bogdan",
+       "Bogdan Bogdanović",
+       "Bogdanović",
+       "Bogi"
+      ],
+      "detail": "Melo got Bogdan Bogdanović in a trade with Papo on February 2, 2024."
+     },
+     {
+      "display": "Chris Paul",
+      "accept": [
+       "CP3",
+       "Chris",
+       "Chris Paul",
+       "Paul",
+       "Point God"
+      ],
+      "detail": "Melo got Chris Paul in a trade with Papo on January 14, 2025. Melo has traded for Chris Paul 2 times in all."
+     },
+     {
+      "display": "Damian Lillard",
+      "accept": [
+       "Dame",
+       "Dame Time",
+       "Damian",
+       "Damian Lillard",
+       "Lillard"
+      ],
+      "detail": "Melo got Damian Lillard in a trade with Papo on October 20, 2023."
+     },
+     {
+      "display": "Dejounte Murray",
+      "accept": [
+       "Dejounte",
+       "Dejounte Murray",
+       "Murray"
+      ],
+      "detail": "Melo got Dejounte Murray in a trade with Papo on April 2, 2025."
+     },
+     {
+      "display": "Derrick White",
+      "accept": [
+       "D White",
+       "Derrick",
+       "Derrick White",
+       "White"
+      ],
+      "detail": "Melo got Derrick White in a trade with Papo on February 7, 2026. Melo has traded for Derrick White 2 times in all."
+     },
+     {
+      "display": "Giannis Antetokounmpo",
+      "accept": [
+       "Antetokounmpo",
+       "Giannis",
+       "Giannis Antetokounmpo",
+       "Greek Freak"
+      ],
+      "detail": "Melo got Giannis Antetokounmpo in a trade with Verdeja on September 4, 2026."
+     },
+     {
+      "display": "Ivica Zubac",
+      "accept": [
+       "Ivica",
+       "Ivica Zubac",
+       "Zubac"
+      ],
+      "detail": "Melo got Ivica Zubac in a trade with Papo on February 2, 2024."
+     },
+     {
+      "display": "James Harden",
+      "accept": [
+       "Beard",
+       "Harden",
+       "James",
+       "James Harden",
+       "The Beard"
+      ],
+      "detail": "Melo got James Harden in a trade with Papo on February 11, 2025."
+     },
+     {
+      "display": "Jarrett Allen",
+      "accept": [
+       "Allen",
+       "Jarrett",
+       "Jarrett Allen"
+      ],
+      "detail": "Melo got Jarrett Allen in a trade with Winch on January 8, 2024."
+     },
+     {
+      "display": "Jerami Grant",
+      "accept": [
+       "Grant",
+       "Jerami",
+       "Jerami Grant"
+      ],
+      "detail": "Melo got Jerami Grant in a trade with Papo on June 30, 2025."
+     },
+     {
+      "display": "John Collins",
+      "accept": [
+       "Collins",
+       "John",
+       "John Collins"
+      ],
+      "detail": "Melo got John Collins in a trade with Papo on May 21, 2024."
+     },
+     {
+      "display": "Jrue Holiday",
+      "accept": [
+       "Holiday",
+       "Jrue",
+       "Jrue Holiday"
+      ],
+      "detail": "Melo got Jrue Holiday in a trade with Papo on February 7, 2026."
+     },
+     {
+      "display": "Julius Randle",
+      "accept": [
+       "Julius",
+       "Julius Randle",
+       "Randle"
+      ],
+      "detail": "Melo got Julius Randle in a trade with Papo on April 15, 2026."
+     },
+     {
+      "display": "Karl-Anthony Towns",
+      "accept": [
+       "KAT",
+       "Karl-Anthony",
+       "Karl-Anthony Towns",
+       "Towns"
+      ],
+      "detail": "Melo got Karl-Anthony Towns in a trade with Papo on August 20, 2024."
+     },
+     {
+      "display": "Kevin Durant",
+      "accept": [
+       "Durant",
+       "Durantula",
+       "KD",
+       "Kevin",
+       "Kevin Durant",
+       "Slim Reaper"
+      ],
+      "detail": "Melo got Kevin Durant in a trade with Papo on May 6, 2024."
+     },
+     {
+      "display": "Lauri Markkanen",
+      "accept": [
+       "Lauri",
+       "Lauri Markkanen",
+       "Markkanen"
+      ],
+      "detail": "Melo got Lauri Markkanen in a trade with Papo on February 7, 2026."
+     },
+     {
+      "display": "LeBron James",
+      "accept": [
+       "Bron",
+       "James",
+       "King James",
+       "LBJ",
+       "LeBron",
+       "LeBron James",
+       "The King"
+      ],
+      "detail": "Melo got LeBron James in a trade with Papo on April 2, 2025."
+     },
+     {
+      "display": "Miles Bridges",
+      "accept": [
+       "Bridges",
+       "Miles",
+       "Miles Bridges"
+      ],
+      "detail": "Melo got Miles Bridges in a trade with Papo on January 14, 2025."
+     },
+     {
+      "display": "Nikola Topić",
+      "accept": [
+       "Nikola",
+       "Nikola Topić",
+       "Topić"
+      ],
+      "detail": "Melo got Nikola Topić in a trade with Papo on January 14, 2025."
+     },
+     {
+      "display": "Stephen Curry",
+      "accept": [
+       "Chef Curry",
+       "Curry",
+       "Steph",
+       "Stephen",
+       "Stephen Curry"
+      ],
+      "detail": "Melo got Stephen Curry in a trade with Papo on November 24, 2024."
+     },
+     {
+      "display": "Yves Missi",
+      "accept": [
+       "Missi",
+       "Yves",
+       "Yves Missi"
+      ],
+      "detail": "Melo got Yves Missi in a trade with Papo on April 2, 2025."
+     },
+     {
+      "display": "Zach LaVine",
+      "accept": [
+       "LaVine",
+       "Zach",
+       "Zach LaVine"
+      ],
+      "detail": "Melo got Zach LaVine in a trade with Papo on February 3, 2024."
+     },
+     {
+      "display": "Zion Williamson",
+      "accept": [
+       "Williamson",
+       "Zion",
+       "Zion Williamson"
+      ],
+      "detail": "Melo got Zion Williamson in a trade with Papo on August 20, 2024."
+     }
+    ],
+    "note": null,
+    "about": [
+     "melo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "easy"
+   },
+   {
+    "id": "f31ef345",
+    "text": "Which manager drafted Donovan Clingan in the 2024 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "The Edey and Matas Show (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "manager": "papo",
+      "detail": "Papo went 5-12 in the 2024-2025 regular season (10th of 12) with 6,352 points and missed the playoffs."
+     }
+    ],
+    "note": "Pick 5 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "e3909d4d",
+    "text": "How many regular-season wins did 2057 Champs (Shueiro) have in 2025-2026?",
+    "kind": "number",
+    "answers": [
+     {
+      "display": "13",
+      "accept": [
+       "13"
+      ],
+      "manager": "shueiro",
+      "detail": "Shueiro went 13-7 in the 2025-2026 regular season (3rd of 12) with 9,303 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "shueiro"
+    ],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   }
   ]
  ],
  "players": [

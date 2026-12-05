@@ -3333,6 +3333,109 @@
      "drafts.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "2947399b",
+    "prompt": "Name a manager with the most regular-season wins (2023-2024 to 2025-2026).",
+    "answers": [
+     {
+      "display": "Equipo Winchenzo (Winch)",
+      "accept": [
+       "Chris",
+       "ElWinchenzo",
+       "Equipo",
+       "Equipo Winchenzo",
+       "Equipo Winchenzo 2X",
+       "Winch",
+       "Winchenzo"
+      ],
+      "detail": "39 wins.",
+      "manager": "winch",
+      "points": 40
+     },
+     {
+      "display": "LeBong James (Melo)",
+      "accept": [
+       "DasMelo",
+       "Francisco",
+       "Frank",
+       "Joel Embong? 😓",
+       "Kareem Abdul-Jabong",
+       "LeBong James",
+       "LeBong James 👑",
+       "Melo"
+      ],
+      "detail": "35 wins.",
+      "manager": "melo",
+      "points": 25
+     },
+     {
+      "display": "Lochte & Associates (Chalela)",
+      "accept": [
+       "Achalela",
+       "Andres",
+       "Chab",
+       "Chalela",
+       "Equipito PapoChullo",
+       "Lochte & Associates"
+      ],
+      "detail": "34 wins.",
+      "manager": "chalela",
+      "points": 15
+     },
+     {
+      "display": "Fear the Brow (Papo)",
+      "accept": [
+       "Fear the Brow",
+       "Luka Deez Nuts",
+       "Papo",
+       "Papochullo6969",
+       "Pedro",
+       "The Edey and Matas Show",
+       "papochullo7979"
+      ],
+      "detail": "31 wins.",
+      "manager": "papo",
+      "points": 10
+     },
+     {
+      "display": "Rabbi BT69 (Blandon)",
+      "accept": [
+       "BT",
+       "BT69",
+       "Blandon",
+       "Brandon",
+       "Rabbi",
+       "Rabbi BT69",
+       "Rabbi Repeat BT69",
+       "RabbiBT69"
+      ],
+      "detail": "30 wins.",
+      "manager": "blandon",
+      "points": 6
+     },
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "detail": "29 wins.",
+      "manager": "libguel",
+      "points": 4
+     }
+    ],
+    "note": null,
+    "sources": [
+     "seasons.json"
+    ]
+   }
   ]
  ]
 }

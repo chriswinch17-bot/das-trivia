@@ -4942,6 +4942,263 @@
      "data/raw/sleeper"
     ]
    }
+  ],
+  [
+   {
+    "id": "rw-2026-12-05-2617",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2617",
+     "name": "Jalen Slawson",
+     "pos": "PF",
+     "nba": "IND",
+     "gp": 19,
+     "fpg": 17.3,
+     "line": "4.6 pts · 3.6 reb · 1.4 ast",
+     "teams": 3,
+     "recent": 23.2,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Jalen Slawson (PF, IND): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 3 Das League teams. Libguel dropped him on Nov 30. He's averaging 17.3 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-2065",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2065",
+     "name": "Keldon Johnson",
+     "pos": "PF",
+     "nba": "SAS",
+     "gp": 23,
+     "fpg": 18.9,
+     "line": "8.4 pts · 5.3 reb · 2.3 ast",
+     "teams": 9,
+     "recent": 13.4,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Keldon Johnson (PF, SAS): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Fear the Brow (Papo)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Fear the Brow (Papo) has had him since Dec 4. He's averaging 18.9 fantasy points a game, the 19th lowest of the 177 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-4875",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "4875",
+     "name": "Zuby Ejiofor",
+     "pos": "C",
+     "nba": "ATL",
+     "gp": 15,
+     "fpg": 14.5,
+     "line": "5.1 pts · 3.3 reb · 1.3 ast",
+     "teams": 5,
+     "recent": 16.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Zuby Ejiofor (C, ATL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Los Chigüires (Libguel)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Los Chigüires (Libguel) has had him since Nov 30. He's averaging 14.5 fantasy points a game, the 5th lowest of the 177 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-2061",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2061",
+     "name": "Grant Williams",
+     "pos": "PF",
+     "nba": "CHA",
+     "gp": 7,
+     "fpg": 18.4,
+     "line": "9.0 pts · 3.0 reb · 0.6 ast",
+     "teams": 5,
+     "recent": 15.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Grant Williams (PF, CHA): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 5 Das League teams. He's averaging 18.4 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-2032",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2032",
+     "name": "Nic Claxton",
+     "pos": "C",
+     "nba": "CHI",
+     "gp": 11,
+     "fpg": 20.6,
+     "line": "7.9 pts · 4.3 reb · 1.3 ast",
+     "teams": 4,
+     "recent": 16.4,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Nic Claxton (C, CHI): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Los Chigüires (Libguel)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Los Chigüires (Libguel) has had him since before this season. He's averaging 20.6 fantasy points a game, the 24th lowest of the 177 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-1525",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "1525",
+     "name": "Andrew Wiggins",
+     "pos": "SF",
+     "nba": "MIA",
+     "gp": 21,
+     "fpg": 19.4,
+     "line": "8.8 pts · 2.8 reb · 1.5 ast",
+     "teams": 6,
+     "recent": 17.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Andrew Wiggins (SF, MIA): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Fear the Brow (Papo)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Fear the Brow (Papo) has had him since Dec 3. He's averaging 19.4 fantasy points a game, the 20th lowest of the 177 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-05-2266",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2266",
+     "name": "Corey Kispert",
+     "pos": "PF",
+     "nba": "ATL",
+     "gp": 14,
+     "fpg": 17.2,
+     "line": "9.1 pts · 1.9 reb · 1.1 ast",
+     "teams": 6,
+     "recent": 14.2,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Corey Kispert (PF, ATL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by I Love Dragić (Victor)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "I Love Dragić (Victor) has had him since Dec 4. He's averaging 17.2 fantasy points a game, the 14th lowest of the 177 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   }
   ]
  ],
  "as_of": [
@@ -4966,7 +5223,8 @@
   "Tue Dec 1, 1:08 AM EST",
   null,
   "Thu Dec 3, 1:13 AM EST",
-  "Fri Dec 4, 12:06 AM EST"
+  "Fri Dec 4, 12:06 AM EST",
+  "Sat Dec 5, 12:58 AM EST"
  ],
  "dates": [
   "2026-11-13",
@@ -4990,7 +5248,8 @@
   "2026-12-01",
   null,
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "players": [
   {

@@ -7696,6 +7696,181 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1382397664712212480",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 14, 2026",
+    "sides": [
+     [
+      "Labaron Philon Jr.",
+      "Ryan Conwell",
+      "Shaedon Sharpe"
+     ],
+     [
+      "Dalton Knecht",
+      "Jalen Smith",
+      "Jalen Suggs",
+      "Zuby Ejiofor"
+     ]
+    ],
+    "recap": "July 14, 2026: Labaron Philon Jr., Ryan Conwell and Shaedon Sharpe for Dalton Knecht, Jalen Smith, Jalen Suggs and Zuby Ejiofor",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Fidel’s Accumulators (Joey) got Labaron Philon Jr., Ryan Conwell and Shaedon Sharpe. Fear the Brow (Papo) got Dalton Knecht, Jalen Smith, Jalen Suggs and Zuby Ejiofor."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1249768688358273024",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 12, 2025",
+    "sides": [
+     [
+      "Cameron Johnson",
+      "Jalen Suggs",
+      "Walter Clayton Jr.",
+      "2028 2nd-round pick",
+      "2028 3rd-round pick"
+     ],
+     [
+      "Naz Reid",
+      "Trey Murphy III"
+     ]
+    ],
+    "recap": "July 12, 2025: Cameron Johnson, Jalen Suggs, Walter Clayton Jr., 2028 2nd-round pick and 2028 3rd-round pick for Naz Reid and Trey Murphy III",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "2057 Champs (Shueiro) got Cameron Johnson, Jalen Suggs, Walter Clayton Jr., 2028 2nd-round pick and 2028 3rd-round pick. Fear the Brow (Papo) got Naz Reid and Trey Murphy III."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1116124113464135680",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "July 8, 2024",
+    "sides": [
+     [
+      "2027 2nd-round pick"
+     ],
+     [
+      "2027 3rd-round pick",
+      "$5 FAAB"
+     ]
+    ],
+    "recap": "July 8, 2024: 2027 2nd-round pick for 2027 3rd-round pick and $5 FAAB",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Los Chigüires (Libguel) got 2027 2nd-round pick. Joel Embong? 😓 (Melo) got 2027 3rd-round pick and $5 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel",
+     "melo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1056671324745105408",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "January 26, 2024",
+    "sides": [
+     [
+      "2024 2nd-round pick"
+     ],
+     [
+      "2024 2nd-round pick"
+     ]
+    ],
+    "recap": "January 26, 2024: 2024 2nd-round pick for 2024 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "I Love Dragić (Victor) got 2024 2nd-round pick. Luka Deez Nuts (Papo) got 2024 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1032487379108036608",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "November 21, 2023",
+    "sides": [
+     [
+      "2024 3rd-round pick"
+     ],
+     [
+      "2024 3rd-round pick"
+     ]
+    ],
+    "recap": "November 21, 2023: 2024 3rd-round pick for 2024 3rd-round pick",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "hotrelish (Jacobo) got 2024 3rd-round pick. Rabbi BT69 (Blandon) got 2024 3rd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo",
+     "blandon"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [
