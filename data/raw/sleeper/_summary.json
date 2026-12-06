@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05 05:58:43",
+ "fetched_at": "2026-12-06 04:58:58",
  "seasons": [
   {
    "season": "2023",
@@ -30,7 +30,7 @@
    "league_id": "1344343390740819968",
    "name": "Das League",
    "weeks_with_matchups": 25,
-   "transactions": 615,
+   "transactions": 622,
    "drafts": 2
   }
  ]
