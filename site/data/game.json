@@ -14761,6 +14761,585 @@
     "group": "standings",
     "difficulty": "medium"
    }
+  ],
+  [
+   {
+    "id": "87bd404b",
+    "text": "Name a player hotrelish (Jacobo) has acquired in a trade.",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Anthony Edwards",
+      "accept": [
+       "Ant",
+       "Ant Man",
+       "Ant-Man",
+       "Anthony",
+       "Anthony Edwards",
+       "Edwards"
+      ],
+      "detail": "Jacobo got Anthony Edwards in a trade with Libguel on December 22, 2024."
+     },
+     {
+      "display": "Bobby Portis Jr.",
+      "accept": [
+       "Bobby",
+       "Bobby Portis",
+       "Bobby Portis Jr.",
+       "Crazy Eyes",
+       "Portis"
+      ],
+      "detail": "Jacobo got Bobby Portis Jr. in a trade with Winch on July 27, 2024."
+     },
+     {
+      "display": "Brandon Ingram",
+      "accept": [
+       "BI",
+       "Brandon",
+       "Brandon Ingram",
+       "Ingram"
+      ],
+      "detail": "Jacobo got Brandon Ingram in a trade with Papo on May 12, 2025."
+     },
+     {
+      "display": "Bruce Brown",
+      "accept": [
+       "Brown",
+       "Bruce",
+       "Bruce Brown"
+      ],
+      "detail": "Jacobo got Bruce Brown in a trade with Verdeja on August 1, 2024."
+     },
+     {
+      "display": "Clint Capela",
+      "accept": [
+       "Capela",
+       "Clint",
+       "Clint Capela"
+      ],
+      "detail": "Jacobo got Clint Capela in a trade with Ricky on May 15, 2025."
+     },
+     {
+      "display": "Dalano Banton",
+      "accept": [
+       "Banton",
+       "Dalano",
+       "Dalano Banton"
+      ],
+      "detail": "Jacobo got Dalano Banton in a trade with Winch on July 21, 2024."
+     },
+     {
+      "display": "Dalton Knecht",
+      "accept": [
+       "Dalton",
+       "Dalton Knecht",
+       "Knecht"
+      ],
+      "detail": "Jacobo got Dalton Knecht in a trade with Papo on August 2, 2024."
+     },
+     {
+      "display": "De'Anthony Melton",
+      "accept": [
+       "De'Anthony",
+       "De'Anthony Melton",
+       "Melton"
+      ],
+      "detail": "Jacobo got De'Anthony Melton in a trade with Papo on July 5, 2024."
+     },
+     {
+      "display": "Deni Avdija",
+      "accept": [
+       "Avdija",
+       "Deni",
+       "Deni Avdija"
+      ],
+      "detail": "Jacobo got Deni Avdija in a trade with Joey and Papo on August 17, 2024."
+     },
+     {
+      "display": "Derrick White",
+      "accept": [
+       "D White",
+       "Derrick",
+       "Derrick White",
+       "White"
+      ],
+      "detail": "Jacobo got Derrick White in a trade with Papo on April 2, 2025."
+     },
+     {
+      "display": "Dillon Brooks",
+      "accept": [
+       "Brooks",
+       "Dillon",
+       "Dillon Brooks"
+      ],
+      "detail": "Jacobo got Dillon Brooks in a trade with Ricky on May 15, 2025."
+     },
+     {
+      "display": "Donovan Clingan",
+      "accept": [
+       "Clingan",
+       "Donovan",
+       "Donovan Clingan"
+      ],
+      "detail": "Jacobo got Donovan Clingan in a trade with Papo on August 2, 2024."
+     },
+     {
+      "display": "Franz Wagner",
+      "accept": [
+       "Franz",
+       "Franz Wagner",
+       "Wagner"
+      ],
+      "detail": "Jacobo got Franz Wagner in a trade with Libguel on December 22, 2024."
+     },
+     {
+      "display": "Isaiah Hartenstein",
+      "accept": [
+       "Hartenstein",
+       "Isaiah",
+       "Isaiah Hartenstein"
+      ],
+      "detail": "Jacobo got Isaiah Hartenstein in a trade with Verdeja on August 1, 2024."
+     },
+     {
+      "display": "Jakob Poeltl",
+      "accept": [
+       "Jakob",
+       "Jakob Poeltl",
+       "Poeltl"
+      ],
+      "detail": "Jacobo got Jakob Poeltl in a trade with Papo on July 2, 2026."
+     },
+     {
+      "display": "Jalen Green",
+      "accept": [
+       "Green",
+       "Jalen",
+       "Jalen Green"
+      ],
+      "detail": "Jacobo got Jalen Green in a trade with Papo on August 2, 2024."
+     },
+     {
+      "display": "Jamal Shead",
+      "accept": [
+       "Jamal",
+       "Jamal Shead",
+       "Shead"
+      ],
+      "detail": "Jacobo got Jamal Shead in a trade with Winch on November 1, 2024."
+     },
+     {
+      "display": "Jerami Grant",
+      "accept": [
+       "Grant",
+       "Jerami",
+       "Jerami Grant"
+      ],
+      "detail": "Jacobo got Jerami Grant in a trade with Papo on November 28, 2023."
+     },
+     {
+      "display": "Jordan Poole",
+      "accept": [
+       "Jordan",
+       "Jordan Poole",
+       "Poole"
+      ],
+      "detail": "Jacobo got Jordan Poole in a trade with Verdeja on January 16, 2025."
+     },
+     {
+      "display": "Julius Randle",
+      "accept": [
+       "Julius",
+       "Julius Randle",
+       "Randle"
+      ],
+      "detail": "Jacobo got Julius Randle in a trade with Papo on January 28, 2025."
+     },
+     {
+      "display": "Jusuf Nurkić",
+      "accept": [
+       "Bosnian Beast",
+       "Jusuf",
+       "Jusuf Nurkić",
+       "Nurkić"
+      ],
+      "detail": "Jacobo got Jusuf Nurkić in a trade with Ricky on May 15, 2025."
+     },
+     {
+      "display": "Keldon Johnson",
+      "accept": [
+       "Johnson",
+       "Keldon",
+       "Keldon Johnson"
+      ],
+      "detail": "Jacobo got Keldon Johnson in a trade with Papo on July 31, 2024."
+     },
+     {
+      "display": "Klay Thompson",
+      "accept": [
+       "Klay",
+       "Klay Thompson",
+       "Thompson"
+      ],
+      "detail": "Jacobo got Klay Thompson in a trade with Joey on February 11, 2024."
+     },
+     {
+      "display": "Kyle Filipowski",
+      "accept": [
+       "Filipowski",
+       "Kyle",
+       "Kyle Filipowski"
+      ],
+      "detail": "Jacobo got Kyle Filipowski in a trade with Winch on November 1, 2024."
+     },
+     {
+      "display": "LiAngelo Ball",
+      "accept": [
+       "Ball",
+       "LiAngelo",
+       "LiAngelo Ball"
+      ],
+      "detail": "Jacobo got LiAngelo Ball in a trade with Winch on January 17, 2025."
+     },
+     {
+      "display": "Luka Dončić",
+      "accept": [
+       "Dončić",
+       "Luka",
+       "Luka Dončić",
+       "Luka Magic"
+      ],
+      "detail": "Jacobo got Luka Dončić in a trade with Joey on April 8, 2026."
+     },
+     {
+      "display": "Matas Buzelis",
+      "accept": [
+       "Buzelis",
+       "Matas",
+       "Matas Buzelis"
+      ],
+      "detail": "Jacobo got Matas Buzelis in a trade with Papo on April 5, 2025."
+     },
+     {
+      "display": "Michael Porter Jr.",
+      "accept": [
+       "MPJ",
+       "Michael",
+       "Michael Porter",
+       "Michael Porter Jr.",
+       "Porter"
+      ],
+      "detail": "Jacobo got Michael Porter Jr. in a trade with Papo on April 5, 2025."
+     },
+     {
+      "display": "Mitchell Robinson",
+      "accept": [
+       "Mitchell",
+       "Mitchell Robinson",
+       "Robinson"
+      ],
+      "detail": "Jacobo got Mitchell Robinson in a trade with Joey on January 6, 2024."
+     },
+     {
+      "display": "Nikola Jović",
+      "accept": [
+       "Jović",
+       "Nikola",
+       "Nikola Jović"
+      ],
+      "detail": "Jacobo got Nikola Jović in a trade with Joey and Papo on August 17, 2024."
+     },
+     {
+      "display": "Nikola Topić",
+      "accept": [
+       "Nikola",
+       "Nikola Topić",
+       "Topić"
+      ],
+      "detail": "Jacobo got Nikola Topić in a trade with Ricky on December 22, 2024."
+     },
+     {
+      "display": "OG Anunoby",
+      "accept": [
+       "Anunoby",
+       "OG",
+       "OG Anunoby"
+      ],
+      "detail": "Jacobo got OG Anunoby in a trade with Papo on July 2, 2026."
+     },
+     {
+      "display": "Paul George",
+      "accept": [
+       "George",
+       "PG",
+       "PG13",
+       "Paul",
+       "Paul George",
+       "Playoff P"
+      ],
+      "detail": "Jacobo got Paul George in a trade with Papo on February 12, 2026. Jacobo has traded for Paul George 2 times in all."
+     },
+     {
+      "display": "Rob Dillingham",
+      "accept": [
+       "Dillingham",
+       "Rob",
+       "Rob Dillingham"
+      ],
+      "detail": "Jacobo got Rob Dillingham in a trade with Papo on January 28, 2025."
+     },
+     {
+      "display": "Scottie Barnes",
+      "accept": [
+       "Barnes",
+       "Scottie",
+       "Scottie Barnes"
+      ],
+      "detail": "Jacobo got Scottie Barnes in a trade with Libguel on December 22, 2024."
+     },
+     {
+      "display": "Sergio De Larrea",
+      "accept": [
+       "Larrea",
+       "Sergio",
+       "Sergio De Larrea"
+      ],
+      "detail": "Jacobo got Sergio De Larrea in a trade with Winch on July 22, 2026."
+     },
+     {
+      "display": "Shaedon Sharpe",
+      "accept": [
+       "Shaedon",
+       "Shaedon Sharpe",
+       "Sharpe"
+      ],
+      "detail": "Jacobo got Shaedon Sharpe in a trade with Shueiro on August 19, 2024."
+     },
+     {
+      "display": "Tidjane Salaün",
+      "accept": [
+       "Salaün",
+       "Tidjane",
+       "Tidjane Salaün"
+      ],
+      "detail": "Jacobo got Tidjane Salaün in a trade with Ricky on December 22, 2024."
+     },
+     {
+      "display": "Toumani Camara",
+      "accept": [
+       "Camara",
+       "Toumani",
+       "Toumani Camara"
+      ],
+      "detail": "Jacobo got Toumani Camara in a trade with Winch on April 6, 2025."
+     },
+     {
+      "display": "Tyrese Haliburton",
+      "accept": [
+       "Hali",
+       "Haliburton",
+       "Tyrese",
+       "Tyrese Haliburton"
+      ],
+      "detail": "Jacobo got Tyrese Haliburton in a trade with Joey on January 6, 2024."
+     },
+     {
+      "display": "Victor Wembanyama",
+      "accept": [
+       "Alien",
+       "Victor",
+       "Victor Wembanyama",
+       "Wemb",
+       "Wembanyama",
+       "Wemby"
+      ],
+      "detail": "Jacobo got Victor Wembanyama in a trade with Ricky on December 22, 2024."
+     },
+     {
+      "display": "Zach Edey",
+      "accept": [
+       "Edey",
+       "Zach",
+       "Zach Edey"
+      ],
+      "detail": "Jacobo got Zach Edey in a trade with Papo on November 27, 2024."
+     }
+    ],
+    "note": null,
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "easy"
+   },
+   {
+    "id": "5fa8633a",
+    "text": "Who traded Evan Mobley to Los Chigüires (Libguel) on December 30, 2023?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Fidel’s Accumulators (Joey)",
+      "accept": [
+       "Doctor",
+       "Fidel’s Accumulators",
+       "Joe",
+       "Joey",
+       "Joseph",
+       "hughjasnuts"
+      ],
+      "manager": "joey",
+      "detail": "Joey went 11-6-1 in the 2023-2024 regular season (4th of 12) with 8,695 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": null,
+    "about": [
+     "libguel"
+    ],
+    "sources": [
+     "trades.json"
+    ],
+    "group": "trades",
+    "difficulty": "medium"
+   },
+   {
+    "id": "0bc322ce",
+    "text": "Who finished with the best regular-season record in 2025-2026?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "manager": "libguel",
+      "detail": "Libguel went 18-2 in the 2025-2026 regular season (1st of 12) with 9,939 points, then won the championship."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "seasons.json"
+    ],
+    "group": "standings",
+    "difficulty": "medium"
+   },
+   {
+    "id": "456e765e",
+    "text": "Which manager drafted Jalen Williams in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Rabbi BT69 (Blandon)",
+      "accept": [
+       "BT",
+       "BT69",
+       "Blandon",
+       "Brandon",
+       "Rabbi",
+       "Rabbi BT69",
+       "Rabbi Repeat BT69",
+       "RabbiBT69"
+      ],
+      "manager": "blandon",
+      "detail": "Blandon went 12-6 in the 2023-2024 regular season (3rd of 12) with 8,596 points, then won the championship."
+     }
+    ],
+    "note": "Round 4, pick 43 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   },
+   {
+    "id": "a0c5f94d",
+    "text": "Which manager drafted Brayden Burries in the 2026 rookie draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "Los Chigüires (Libguel)",
+      "accept": [
+       "Libguel",
+       "Los Chigüires",
+       "Mich",
+       "Mig",
+       "Migue",
+       "Miguel",
+       "miguelhern99"
+      ],
+      "manager": "libguel",
+      "detail": "Libguel went 5-1 in the 2026-2027 regular season (2nd of 12) with 3,095 points so far."
+     }
+    ],
+    "note": "Pick 12 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "medium"
+   },
+   {
+    "id": "5f83963e",
+    "text": "Who was pick 4 of the 2026 rookie draft?",
+    "kind": "player",
+    "answers": [
+     {
+      "display": "Darryn Peterson",
+      "accept": [
+       "Darryn",
+       "Darryn Peterson",
+       "Peterson"
+      ],
+      "detail": "Taken 4th overall by hotrelish (Jacobo) in the 2026 rookie draft. Never traded in Das League."
+     }
+    ],
+    "note": "Taken by hotrelish (Jacobo).",
+    "about": [
+     "jacobo"
+    ],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "drafts",
+    "difficulty": "hard"
+   },
+   {
+    "id": "5cb0367a",
+    "text": "Which manager drafted Josh Giddey in the 2023 startup draft?",
+    "kind": "manager",
+    "answers": [
+     {
+      "display": "I Love Dragić (Victor)",
+      "accept": [
+       "I Love Dragić",
+       "Prieto",
+       "Vic",
+       "Victor",
+       "victorprieto"
+      ],
+      "manager": "victor",
+      "detail": "Victor went 9-9 in the 2023-2024 regular season (6th of 12) with 8,621 points, then lost in the first round of the playoffs."
+     }
+    ],
+    "note": "Round 3, pick 25 overall.",
+    "about": [],
+    "sources": [
+     "drafts.json"
+    ],
+    "group": "startup",
+    "difficulty": "medium"
+   }
   ]
  ],
  "players": [

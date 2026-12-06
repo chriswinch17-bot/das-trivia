@@ -31686,19 +31686,19 @@
   }
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-05",
   "home": {
    "on_court": [
-    "2613",
+    "2358",
     "4855",
-    "2181",
-    "2622",
-    "1950"
+    "4830",
+    "2781",
+    "4788"
    ],
-   "points": 60,
+   "points": 88,
    "rank": 2,
-   "record": "15-7",
+   "record": "15-8",
    "scoring": [
     {
      "number": 1,
@@ -31717,6 +31717,12 @@
      "points": 18,
      "sequence": 3,
      "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 28,
+     "sequence": 4,
+     "type": "quarter"
     }
    ],
    "starters": [
@@ -31732,15 +31738,15 @@
   "game_id": "1432287835196518400",
   "away": {
    "on_court": [
-    "2090",
-    "2718",
-    "2752",
-    "4748",
-    "2582"
+    "2747",
+    "2585",
+    "4822",
+    "4782",
+    "4780"
    ],
-   "points": 74,
+   "points": 102,
    "rank": 3,
-   "record": "15-8",
+   "record": "16-8",
    "scoring": [
     {
      "number": 1,
@@ -31758,6 +31764,12 @@
      "number": 3,
      "points": 23,
      "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 28,
+     "sequence": 4,
      "type": "quarter"
     }
    ],
@@ -31873,7 +31885,7 @@
   "status": "pre_game",
   "date": "2026-12-12",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 8,
@@ -31971,7 +31983,7 @@
   "status": "pre_game",
   "date": "2026-12-12",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 8,
@@ -32363,7 +32375,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 9,
@@ -32461,7 +32473,7 @@
   "status": "pre_game",
   "date": "2026-12-15",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 9,
@@ -32601,7 +32613,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 9,
@@ -32663,7 +32675,7 @@
   "week": 9,
   "game_id": "1393723999531302912",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -32825,7 +32837,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 9,
@@ -32887,7 +32899,7 @@
   "week": 9,
   "game_id": "1393724014777597952",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -32951,7 +32963,7 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 9,
@@ -33195,7 +33207,7 @@
   "week": 10,
   "game_id": "1393724028333588480",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -33237,7 +33249,7 @@
   "week": 10,
   "game_id": "1393724030430740480",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -33405,7 +33417,7 @@
   "week": 10,
   "game_id": "1393724041772138496",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -33455,7 +33467,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 10,
@@ -33531,7 +33543,7 @@
   "week": 10,
   "game_id": "1393724051041550336",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -33629,7 +33641,7 @@
   "week": 10,
   "game_id": "1393724057584664576",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -33741,7 +33753,7 @@
   "week": 10,
   "game_id": "1393724063783845888",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -33783,7 +33795,7 @@
   "week": 10,
   "game_id": "1393724065616756736",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -33917,7 +33929,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 11,
@@ -33959,7 +33971,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 11,
@@ -34421,7 +34433,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 11,
@@ -34455,7 +34467,7 @@
   "week": 11,
   "game_id": "1393724103470350336",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -34603,7 +34615,7 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 12,
@@ -34679,7 +34691,7 @@
   "week": 12,
   "game_id": "1393724116812431360",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -34777,7 +34789,7 @@
   "week": 12,
   "game_id": "1393724123586232320",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -34917,7 +34929,7 @@
   "week": 12,
   "game_id": "1393724132578820096",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -34931,7 +34943,7 @@
   "week": 12,
   "game_id": "1393724132985667584",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -35029,7 +35041,7 @@
   "week": 12,
   "game_id": "1393724139423924224",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -35149,7 +35161,7 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 12,
@@ -35219,7 +35231,7 @@
   "status": "pre_game",
   "date": "2027-01-10",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 12,
@@ -35457,7 +35469,7 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 13,
@@ -35485,7 +35497,7 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 13,
@@ -35583,7 +35595,7 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 13,
@@ -35701,7 +35713,7 @@
   "week": 13,
   "game_id": "1393724179735379969",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -35807,7 +35819,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 13,
@@ -35877,7 +35889,7 @@
   "status": "pre_game",
   "date": "2027-01-16",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 13,
@@ -35939,7 +35951,7 @@
   "week": 13,
   "game_id": "1393724194683879424",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -36059,7 +36071,7 @@
   "status": "pre_game",
   "date": "2027-01-18",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 14,
@@ -36163,7 +36175,7 @@
   "week": 14,
   "game_id": "1393724204913786880",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -36219,7 +36231,7 @@
   "week": 14,
   "game_id": "1393724208625745920",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -36317,7 +36329,7 @@
   "week": 14,
   "game_id": "1393724215546347520",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -36443,7 +36455,7 @@
   "week": 14,
   "game_id": "1393724222768939008",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -36471,7 +36483,7 @@
   "week": 14,
   "game_id": "1393724224337608704",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -36653,7 +36665,7 @@
   "week": 14,
   "game_id": "1393724236962463744",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -36801,7 +36813,7 @@
   "status": "pre_game",
   "date": "2027-01-25",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 15,
@@ -36941,7 +36953,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 15,
@@ -37081,7 +37093,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 15,
@@ -37157,7 +37169,7 @@
   "week": 15,
   "game_id": "1393724272614047744",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -37395,7 +37407,7 @@
   "week": 15,
   "game_id": "1393724288606928896",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -37479,7 +37491,7 @@
   "week": 15,
   "game_id": "1393724295464615936",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -37563,7 +37575,7 @@
   "week": 16,
   "game_id": "1393724301353418752",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -37697,7 +37709,7 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 16,
@@ -37739,7 +37751,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 16,
@@ -37907,7 +37919,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 16,
@@ -38047,13 +38059,13 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 16,
   "game_id": "1393724335373418496",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -38313,13 +38325,13 @@
   "status": "pre_game",
   "date": "2027-02-08",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 17,
   "game_id": "1393724352838500352",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -38445,7 +38457,7 @@
   "week": 17,
   "game_id": "1393724362439262208",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -38551,7 +38563,7 @@
   "status": "pre_game",
   "date": "2027-02-10",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 17,
@@ -38641,7 +38653,7 @@
   "week": 17,
   "game_id": "1393724375370301440",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -38747,7 +38759,7 @@
   "status": "pre_game",
   "date": "2027-02-12",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 17,
@@ -38831,7 +38843,7 @@
   "status": "pre_game",
   "date": "2027-02-13",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 17,
@@ -38985,7 +38997,7 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 17,
@@ -39069,7 +39081,7 @@
   "status": "pre_game",
   "date": "2027-02-15",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 18,
@@ -39153,7 +39165,7 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 18,
@@ -39279,7 +39291,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 18,
@@ -39377,7 +39389,7 @@
   "status": "pre_game",
   "date": "2027-02-18",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 18,
@@ -39391,7 +39403,7 @@
   "status": "pre_game",
   "date": "2027-02-18",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 18,
@@ -39593,7 +39605,7 @@
   "week": 19,
   "game_id": "1393724432995844096",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -39643,7 +39655,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 19,
@@ -39685,7 +39697,7 @@
   "status": "pre_game",
   "date": "2027-02-27",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 19,
@@ -39859,7 +39871,7 @@
   "week": 19,
   "game_id": "1393724449533984768",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -39985,7 +39997,7 @@
   "week": 20,
   "game_id": "1393724457972924416",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -40063,7 +40075,7 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 20,
@@ -40209,7 +40221,7 @@
   "week": 20,
   "game_id": "1393724473215025152",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -40223,7 +40235,7 @@
   "week": 20,
   "game_id": "1393724473298911232",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -40335,7 +40347,7 @@
   "week": 20,
   "game_id": "1393724482601877504",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -40441,7 +40453,7 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 20,
@@ -40503,7 +40515,7 @@
   "week": 20,
   "game_id": "1393724494081687552",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -40609,7 +40621,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 21,
@@ -40727,7 +40739,7 @@
   "week": 21,
   "game_id": "1393724508908552192",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -40755,7 +40767,7 @@
   "week": 21,
   "game_id": "1393724510577885185",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -40861,7 +40873,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 21,
@@ -40909,7 +40921,7 @@
   "week": 21,
   "game_id": "1393724522380656640",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -41133,7 +41145,7 @@
   "week": 21,
   "game_id": "1393724537505316864",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -41183,7 +41195,7 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 21,
@@ -41337,7 +41349,7 @@
   "status": "pre_game",
   "date": "2027-03-15",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 22,
@@ -41477,7 +41489,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 22,
@@ -41581,7 +41593,7 @@
   "week": 22,
   "game_id": "1393724567372955648",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -41589,7 +41601,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 22,
@@ -41735,7 +41747,7 @@
   "week": 22,
   "game_id": "1393724576940163072",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -41805,7 +41817,7 @@
   "week": 22,
   "game_id": "1393724583453917184",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -41883,7 +41895,7 @@
   "status": "pre_game",
   "date": "2027-03-20",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 22,
@@ -41959,7 +41971,7 @@
   "week": 22,
   "game_id": "1393724593721573376",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -42065,7 +42077,7 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 23,
@@ -42191,7 +42203,7 @@
   "status": "pre_game",
   "date": "2027-03-23",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 23,
@@ -42267,7 +42279,7 @@
   "week": 23,
   "game_id": "1393724611702554624",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -42443,7 +42455,7 @@
   "status": "pre_game",
   "date": "2027-03-25",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 23,
@@ -42541,7 +42553,7 @@
   "status": "pre_game",
   "date": "2027-03-26",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 23,
@@ -42625,7 +42637,7 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 23,
@@ -42673,7 +42685,7 @@
   "week": 23,
   "game_id": "1393724636520251392",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -42919,7 +42931,7 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 24,
@@ -42961,7 +42973,7 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 24,
@@ -43101,7 +43113,7 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 24,
@@ -43283,7 +43295,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 24,
@@ -43303,7 +43315,7 @@
   "week": 24,
   "game_id": "1393724672935198720",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -43485,7 +43497,7 @@
   "week": 24,
   "game_id": "1393724685245480960",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -43499,7 +43511,7 @@
   "week": 24,
   "game_id": "1393724685446807552",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -43647,7 +43659,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 25,
@@ -43815,7 +43827,7 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   },
   "week": 25,
@@ -43843,7 +43855,7 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   },
   "week": 25,
@@ -44059,7 +44071,7 @@
   "week": 25,
   "game_id": "1393724721152917504",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  },
@@ -44129,7 +44141,7 @@
   "week": 25,
   "game_id": "1393724726047670272",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -44283,7 +44295,7 @@
   "week": 25,
   "game_id": "1393724734612439040",
   "away": {
-   "record": "15-8",
+   "record": "16-8",
    "team": "MEM"
   }
  },
@@ -44339,7 +44351,7 @@
   "week": 25,
   "game_id": "1393724737229684736",
   "away": {
-   "record": "15-7",
+   "record": "15-8",
    "team": "POR"
   }
  }

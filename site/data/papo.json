@@ -7871,6 +7871,173 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1344439600306733056",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "March 30, 2026",
+    "sides": [
+     [
+      "2028 3rd-round pick"
+     ],
+     []
+    ],
+    "recap": "March 30, 2026: 2028 3rd-round pick for nothing",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Equipo Winchenzo (Winch) got 2028 3rd-round pick. hotrelish (Jacobo) got nothing."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch",
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1194851023180128256",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "February 11, 2025",
+    "sides": [
+     [
+      "Dejounte Murray"
+     ],
+     [
+      "James Harden",
+      "2025 3rd-round pick",
+      "2026 2nd-round pick"
+     ]
+    ],
+    "recap": "February 11, 2025: Dejounte Murray for James Harden, 2025 3rd-round pick and 2026 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got Dejounte Murray. Joel Embong? 😓 (Melo) got James Harden, 2025 3rd-round pick and 2026 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1212281113603481600",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "March 31, 2025",
+    "sides": [
+     [
+      "Derrick White",
+      "Giannis Antetokounmpo"
+     ],
+     [
+      "Stephon Castle",
+      "2025 1st-round pick",
+      "2025 1st-round pick",
+      "2025 1st-round pick"
+     ]
+    ],
+    "recap": "March 31, 2025: Derrick White and Giannis Antetokounmpo for Stephon Castle, 2025 1st-round pick, 2025 1st-round pick and 2025 1st-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got Derrick White and Giannis Antetokounmpo. Rabbi Repeat BT69 (Blandon) got Stephon Castle, 2025 1st-round pick, 2025 1st-round pick and 2025 1st-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1121236265388720128",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "July 22, 2024",
+    "sides": [
+     [
+      "Bradley Beal"
+     ],
+     [
+      "2025 1st-round pick",
+      "2025 2nd-round pick"
+     ]
+    ],
+    "recap": "July 22, 2024: Bradley Beal for 2025 1st-round pick and 2025 2nd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "2057 Champs (Shueiro) got Bradley Beal. The Edey and Matas Show (Papo) got 2025 1st-round pick and 2025 2nd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1122939763633381376",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "July 27, 2024",
+    "sides": [
+     [
+      "Bobby Portis Jr."
+     ],
+     []
+    ],
+    "recap": "July 27, 2024: Bobby Portis Jr. for nothing",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Equipo Winchenzo 2X (Winch) got Bobby Portis Jr.. hotrelish (Jacobo) got nothing."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch",
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [

@@ -3436,6 +3436,85 @@
      "seasons.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "b678fb12",
+    "prompt": "Name a player hotrelish (Jacobo) has traded for.",
+    "answers": [
+     {
+      "display": "Paul George",
+      "accept": [
+       "George",
+       "PG",
+       "PG13",
+       "Paul",
+       "Paul George",
+       "Playoff P"
+      ],
+      "detail": "Traded for 2 times by Jacobo (traded 7 times in all).",
+      "points": 40
+     },
+     {
+      "display": "Derrick White",
+      "accept": [
+       "D White",
+       "Derrick",
+       "Derrick White",
+       "White"
+      ],
+      "detail": "Traded for 1 time by Jacobo (traded 11 times in all).",
+      "points": 25
+     },
+     {
+      "display": "Brandon Ingram",
+      "accept": [
+       "BI",
+       "Brandon",
+       "Brandon Ingram",
+       "Ingram"
+      ],
+      "detail": "Traded for 1 time by Jacobo (traded 8 times in all).",
+      "points": 15
+     },
+     {
+      "display": "Michael Porter Jr.",
+      "accept": [
+       "MPJ",
+       "Michael",
+       "Michael Porter",
+       "Michael Porter Jr.",
+       "Porter"
+      ],
+      "detail": "Traded for 1 time by Jacobo (traded 7 times in all).",
+      "points": 10
+     },
+     {
+      "display": "Julius Randle",
+      "accept": [
+       "Julius",
+       "Julius Randle",
+       "Randle"
+      ],
+      "detail": "Traded for 1 time by Jacobo (traded 6 times in all).",
+      "points": 6
+     },
+     {
+      "display": "Dalton Knecht",
+      "accept": [
+       "Dalton",
+       "Dalton Knecht",
+       "Knecht"
+      ],
+      "detail": "Traded for 1 time by Jacobo (traded 5 times in all).",
+      "points": 4
+     }
+    ],
+    "note": "Ranked by how often they traded for him, then how often he's been traded in the league.",
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ]
 }
