@@ -8038,6 +8038,182 @@
      "trades.json"
     ]
    }
+  ],
+  [
+   {
+    "id": "1124749423021588480",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "August 1, 2024",
+    "sides": [
+     [
+      "Naz Reid",
+      "2027 3rd-round pick"
+     ],
+     [
+      "Bruce Brown",
+      "Isaiah Hartenstein",
+      "$50 FAAB"
+     ]
+    ],
+    "recap": "August 1, 2024: Naz Reid and 2027 3rd-round pick for Bruce Brown, Isaiah Hartenstein and $50 FAAB",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Saboners (Verdeja) got Naz Reid and 2027 3rd-round pick. hotrelish (Jacobo) got Bruce Brown, Isaiah Hartenstein and $50 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "verdeja",
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1435445485916651520",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "December 6, 2026",
+    "sides": [
+     [
+      "Scoot Henderson",
+      "2028 2nd-round pick"
+     ],
+     [
+      "Andrew Nembhard",
+      "Jusuf Nurkić",
+      "Saddiq Bey",
+      "2027 3rd-round pick",
+      "2027 3rd-round pick"
+     ]
+    ],
+    "recap": "December 6, 2026: Scoot Henderson and 2028 2nd-round pick for Andrew Nembhard, Jusuf Nurkić, Saddiq Bey, 2027 3rd-round pick and 2027 3rd-round pick",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Fidel’s Accumulators (Joey) got Scoot Henderson and 2028 2nd-round pick. Fear the Brow (Papo) got Andrew Nembhard, Jusuf Nurkić, Saddiq Bey, 2027 3rd-round pick and 2027 3rd-round pick."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1084512200749867008",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "April 12, 2024",
+    "sides": [
+     [
+      "2024 1st-round pick",
+      "2024 1st-round pick",
+      "2024 2nd-round pick"
+     ],
+     [
+      "Andrew Wiggins",
+      "DeMar DeRozan"
+     ]
+    ],
+    "recap": "April 12, 2024: 2024 1st-round pick, 2024 1st-round pick and 2024 2nd-round pick for Andrew Wiggins and DeMar DeRozan",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "The Edey and Matas Show (Papo) got 2024 1st-round pick, 2024 1st-round pick and 2024 2nd-round pick. Saboners (Verdeja) got Andrew Wiggins and DeMar DeRozan."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1122781158485475328",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": false,
+    "date": "July 27, 2024",
+    "sides": [
+     [],
+     [
+      "Bobby Portis Jr.",
+      "$32 FAAB"
+     ]
+    ],
+    "recap": "July 27, 2024: nothing for Bobby Portis Jr. and $32 FAAB",
+    "answers": [
+     {
+      "display": "NO, Papo wasn't in it",
+      "accept": [
+       "no"
+      ],
+      "detail": "Equipo Winchenzo 2X (Winch) got nothing. hotrelish (Jacobo) got Bobby Portis Jr. and $32 FAAB."
+     }
+    ],
+    "note": null,
+    "about": [
+     "winch",
+     "jacobo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   },
+   {
+    "id": "1314282594174513152",
+    "text": "Was Papo in this trade?",
+    "kind": "yesno",
+    "yes": true,
+    "date": "January 6, 2026",
+    "sides": [
+     [
+      "Andrew Nembhard",
+      "Jeremiah Fears",
+      "2028 2nd-round pick"
+     ],
+     [
+      "Lauri Markkanen"
+     ]
+    ],
+    "recap": "January 6, 2026: Andrew Nembhard, Jeremiah Fears and 2028 2nd-round pick for Lauri Markkanen",
+    "answers": [
+     {
+      "display": "YES, Papo was in it",
+      "accept": [
+       "yes"
+      ],
+      "detail": "Fidel’s Accumulators (Joey) got Andrew Nembhard, Jeremiah Fears and 2028 2nd-round pick. Fear the Brow (Papo) got Lauri Markkanen."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "trades.json"
+    ]
+   }
   ]
  ],
  "players": [

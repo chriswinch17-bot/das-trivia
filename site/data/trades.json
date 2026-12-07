@@ -7220,5 +7220,51 @@
     "receives_faab": 0
    }
   ]
+ },
+ {
+  "id": "1435445485916651520",
+  "season": "2026-2027",
+  "date": "2026-12-06",
+  "managers": [
+   "joey",
+   "papo"
+  ],
+  "sides": [
+   {
+    "manager": "joey",
+    "receives_players": [
+     "Scoot Henderson"
+    ],
+    "receives_picks": [
+     {
+      "draft_year": 2028,
+      "round": 2,
+      "original_team": "winch"
+     }
+    ],
+    "receives_faab": 0
+   },
+   {
+    "manager": "papo",
+    "receives_players": [
+     "Andrew Nembhard",
+     "Jusuf Nurkić",
+     "Saddiq Bey"
+    ],
+    "receives_picks": [
+     {
+      "draft_year": 2027,
+      "round": 3,
+      "original_team": "verdeja"
+     },
+     {
+      "draft_year": 2027,
+      "round": 3,
+      "original_team": "jacobo"
+     }
+    ],
+    "receives_faab": 0
+   }
+  ]
  }
 ]

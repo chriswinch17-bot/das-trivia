@@ -178,13 +178,14 @@
       "points": 6
      },
      {
-      "display": "Dalton Knecht",
+      "display": "Jusuf Nurkić",
       "accept": [
-       "Dalton",
-       "Dalton Knecht",
-       "Knecht"
+       "Bosnian Beast",
+       "Jusuf",
+       "Jusuf Nurkić",
+       "Nurkić"
       ],
-      "detail": "Traded for 1 time by Jacobo (traded 5 times in all).",
+      "detail": "Traded for 1 time by Jacobo (traded 6 times in all).",
       "points": 4
      }
     ],
@@ -674,6 +675,17 @@
       "points": 25
      },
      {
+      "display": "Jusuf Nurkić",
+      "accept": [
+       "Bosnian Beast",
+       "Jusuf",
+       "Jusuf Nurkić",
+       "Nurkić"
+      ],
+      "detail": "Traded for 1 time by Blandon (traded 6 times in all).",
+      "points": 15
+     },
+     {
       "display": "Miles Bridges",
       "accept": [
        "Bridges",
@@ -681,7 +693,7 @@
        "Miles Bridges"
       ],
       "detail": "Traded for 1 time by Blandon (traded 6 times in all).",
-      "points": 15
+      "points": 10
      },
      {
       "display": "Naz Reid",
@@ -691,7 +703,7 @@
        "Reid"
       ],
       "detail": "Traded for 1 time by Blandon (traded 6 times in all).",
-      "points": 10
+      "points": 6
      },
      {
       "display": "Bam Adebayo",
@@ -699,17 +711,6 @@
        "Adebayo",
        "Bam",
        "Bam Adebayo"
-      ],
-      "detail": "Traded for 1 time by Blandon (traded 5 times in all).",
-      "points": 6
-     },
-     {
-      "display": "Jaime Jaquez Jr.",
-      "accept": [
-       "Jaime",
-       "Jaime Jaquez",
-       "Jaime Jaquez Jr.",
-       "Jaquez"
       ],
       "detail": "Traded for 1 time by Blandon (traded 5 times in all).",
       "points": 4
@@ -1397,7 +1398,7 @@
        "The Edey and Matas Show",
        "papochullo7979"
       ],
-      "detail": "114 trades.",
+      "detail": "115 trades.",
       "manager": "papo",
       "points": 40
      },
@@ -1423,7 +1424,7 @@
        "Joseph",
        "hughjasnuts"
       ],
-      "detail": "34 trades.",
+      "detail": "35 trades.",
       "manager": "joey",
       "points": 15
      },
@@ -1981,7 +1982,7 @@
        "Joseph",
        "hughjasnuts"
       ],
-      "detail": "21 trades with Papo.",
+      "detail": "22 trades with Papo.",
       "manager": "joey",
       "points": 40
      },
@@ -2442,7 +2443,7 @@
        "Jusuf Nurkić",
        "Nurkić"
       ],
-      "detail": "Traded for 2 times by Joey (traded 5 times in all).",
+      "detail": "Traded for 2 times by Joey (traded 6 times in all).",
       "points": 25
      },
      {
@@ -3500,19 +3501,92 @@
       "points": 6
      },
      {
-      "display": "Dalton Knecht",
+      "display": "Jusuf Nurkić",
       "accept": [
-       "Dalton",
-       "Dalton Knecht",
-       "Knecht"
+       "Bosnian Beast",
+       "Jusuf",
+       "Jusuf Nurkić",
+       "Nurkić"
       ],
-      "detail": "Traded for 1 time by Jacobo (traded 5 times in all).",
+      "detail": "Traded for 1 time by Jacobo (traded 6 times in all).",
       "points": 4
      }
     ],
     "note": "Ranked by how often they traded for him, then how often he's been traded in the league.",
     "sources": [
      "trades.json"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "88d4ef8d",
+    "prompt": "Name one of the first six picks of the 2025 rookie draft.",
+    "answers": [
+     {
+      "display": "Cooper Flagg",
+      "accept": [
+       "Cooper",
+       "Cooper Flagg",
+       "Flagg"
+      ],
+      "detail": "Pick 1, by hotrelish (Jacobo).",
+      "points": 40
+     },
+     {
+      "display": "Dylan Harper",
+      "accept": [
+       "Dylan",
+       "Dylan Harper",
+       "Harper"
+      ],
+      "detail": "Pick 2, by Rabbi BT69 (Blandon).",
+      "points": 25
+     },
+     {
+      "display": "VJ Edgecombe",
+      "accept": [
+       "Edgecombe",
+       "VJ",
+       "VJ Edgecombe"
+      ],
+      "detail": "Pick 3, by Los Chigüires (Libguel).",
+      "points": 15
+     },
+     {
+      "display": "Ace Bailey",
+      "accept": [
+       "Ace",
+       "Ace Bailey",
+       "Bailey"
+      ],
+      "detail": "Pick 4, by hotrelish (Jacobo).",
+      "points": 10
+     },
+     {
+      "display": "Tre Johnson",
+      "accept": [
+       "Johnson",
+       "Tre",
+       "Tre Johnson"
+      ],
+      "detail": "Pick 5, by Fidel’s Accumulators (Joey).",
+      "points": 6
+     },
+     {
+      "display": "Khaman Maluach",
+      "accept": [
+       "Khaman",
+       "Khaman Maluach",
+       "Maluach"
+      ],
+      "detail": "Pick 6, by hotrelish (Jacobo).",
+      "points": 4
+     }
+    ],
+    "note": null,
+    "sources": [
+     "drafts.json"
     ]
    }
   ]

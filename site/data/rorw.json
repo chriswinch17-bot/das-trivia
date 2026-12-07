@@ -5452,6 +5452,259 @@
      "data/raw/sleeper"
     ]
    }
+  ],
+  [
+   {
+    "id": "rw-2026-12-07-1736",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "1736",
+     "name": "Derrick Jones Jr.",
+     "pos": "PF",
+     "nba": "LAC",
+     "gp": 20,
+     "fpg": 25.4,
+     "line": "11.1 pts · 4.5 reb · 1.1 ast",
+     "teams": 6,
+     "recent": 32.6,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Derrick Jones Jr. (PF, LAC): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Fear the Brow (Papo)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Fear the Brow (Papo) has had him since Dec 1. He's averaging 25.4 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [
+     "papo"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-2329",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2329",
+     "name": "Sam Hauser",
+     "pos": "PF",
+     "nba": "BOS",
+     "gp": 23,
+     "fpg": 17.8,
+     "line": "7.8 pts · 3.0 reb · 1.1 ast",
+     "teams": 7,
+     "recent": 14.8,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Sam Hauser (PF, BOS): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 7 Das League teams. He's averaging 17.8 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-2589",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2589",
+     "name": "Julian Strawther",
+     "pos": "SF",
+     "nba": "DEN",
+     "gp": 4,
+     "fpg": 15.0,
+     "line": "9.2 pts · 2.2 reb · 2.2 ast",
+     "teams": 2,
+     "recent": 15.0,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Julian Strawther (SF, DEN): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by I Love Dragić (Victor)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "I Love Dragić (Victor) has had him since Nov 30. He's averaging 15.0 fantasy points a game, the 8th lowest of the 174 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "victor"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-2444",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": true,
+    "player": {
+     "id": "2444",
+     "name": "Jake LaRavia",
+     "pos": "SF",
+     "nba": "LAL",
+     "gp": 21,
+     "fpg": 20.6,
+     "line": "6.2 pts · 4.5 reb · 1.9 ast",
+     "teams": 9,
+     "recent": 15.4,
+     "recent_n": 5,
+     "injury": null
+    },
+    "recap": "Jake LaRavia (SF, LAL): rostered or waiver?",
+    "answers": [
+     {
+      "display": "ROSTERED by Rabbi BT69 (Blandon)",
+      "accept": [
+       "rostered"
+      ],
+      "detail": "Rabbi BT69 (Blandon) has had him since Dec 6. He's averaging 20.6 fantasy points a game, the 19th lowest of the 174 rostered players who've played."
+     }
+    ],
+    "note": null,
+    "about": [
+     "blandon"
+    ],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-2521",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "2521",
+     "name": "Quenton Jackson",
+     "pos": "PG",
+     "nba": "IND",
+     "gp": 21,
+     "fpg": 23.2,
+     "line": "9.1 pts · 3.2 reb · 2.6 ast",
+     "teams": 5,
+     "recent": 20.0,
+     "recent_n": 5,
+     "injury": "Out"
+    },
+    "recap": "Quenton Jackson (PG, IND): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 5 Das League teams. Victor dropped him on Nov 23. He's averaging 23.2 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-1932",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "1932",
+     "name": "Moritz Wagner",
+     "pos": "C",
+     "nba": "BKN",
+     "gp": 17,
+     "fpg": 19.1,
+     "line": "9.5 pts · 3.1 reb · 1.5 ast",
+     "teams": 7,
+     "recent": 13.4,
+     "recent_n": 5,
+     "injury": "Out"
+    },
+    "recap": "Moritz Wagner (C, BKN): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 7 Das League teams. Papo dropped him on Nov 9. He's averaging 19.1 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   },
+   {
+    "id": "rw-2026-12-07-1512",
+    "text": "Rostered or waiver?",
+    "kind": "rw",
+    "yes": false,
+    "player": {
+     "id": "1512",
+     "name": "Jerami Grant",
+     "pos": "PF",
+     "nba": "MEM",
+     "gp": 15,
+     "fpg": 20.9,
+     "line": "10.6 pts · 1.7 reb · 1.8 ast",
+     "teams": 4,
+     "recent": 19.2,
+     "recent_n": 5,
+     "injury": "DTD"
+    },
+    "recap": "Jerami Grant (PF, MEM): rostered or waiver?",
+    "answers": [
+     {
+      "display": "WAIVER: he's a free agent",
+      "accept": [
+       "waiver"
+      ],
+      "detail": "Nobody has him. He's been on 4 Das League teams. Papo dropped him on Nov 17. He's averaging 20.9 fantasy points a game."
+     }
+    ],
+    "note": null,
+    "about": [],
+    "sources": [
+     "Sleeper live rosters, transactions and season stats",
+     "data/raw/sleeper"
+    ]
+   }
   ]
  ],
  "as_of": [
@@ -5478,7 +5731,8 @@
   "Thu Dec 3, 1:13 AM EST",
   "Fri Dec 4, 12:06 AM EST",
   "Sat Dec 5, 12:58 AM EST",
-  "Sun Dec 6, 12:57 AM EST"
+  "Sun Dec 6, 12:57 AM EST",
+  "Mon Dec 7, 12:14 AM EST"
  ],
  "dates": [
   "2026-11-13",
@@ -5504,7 +5758,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "players": [
   {
