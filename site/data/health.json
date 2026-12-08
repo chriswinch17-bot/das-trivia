@@ -1,7 +1,7 @@
 {
  "checked": "2026-12-07 01:12 EST",
  "refresh_ok": false,
- "warnings": [
-  "Last night's update from Sleeper didn't pass its checks, so the games and Analytics are using the day before's data."
- ]
+ "last_ok": "2026-12-07 00:14 EST",
+ "failed_step": "",
+ "warnings": []
 }

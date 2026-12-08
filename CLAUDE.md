@@ -273,6 +273,8 @@ The owner has essentially no coding or web development experience.
   finished season). 98.9% of saved locked scores match one of that player's games (confirms the lock-in rules).
 - **Nightly health** (`scripts/nightly.py` writes `site/data/health.json`): a home-page banner if the Sleeper refresh
   failed, Rostered or Waiver failed, Das Grids failed, or a week became estimated.
+  A failed run only warns if no run that same ET day worked (`last_ok`; the workflow's second, backup run used to
+  raise a false alarm, 2026-12-07); the Sleeper download is retried once after 60 s; `failed_step` names what broke.
 - **Das Grids nightly**: `scripts/push_grids_sql.py` sends `data/private/grids_setup.sql` to Supabase's management API
   when the GitHub secret SUPABASE_ACCESS_TOKEN exists (owner must create it); otherwise paste by hand as before.
 - **3D cutscenes** (`site/js/cutscene3d.js`): Three.js r128 from cdnjs, loaded only on the trivia page; bobblehead

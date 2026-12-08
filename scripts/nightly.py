@@ -17,6 +17,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -27,14 +28,38 @@ LEAGUE_ID = "1344343390740819968"
 KNOWN_ESTIMATED = {("2026-2027", 1), ("2026-2027", 2), ("2026-2027", 3)}   # weeks saved before official totals were kept
 
 
+FAILED = []   # the step that failed, saved in health.json so it can be looked up later
+
+
 def run(*args):
     print(f"\n$ {' '.join(args)}", flush=True)
-    return subprocess.run([sys.executable, *args], cwd=ROOT).returncode == 0
+    ok = subprocess.run([sys.executable, *args], cwd=ROOT).returncode == 0
+    if not ok:
+        FAILED.append(" ".join(args))
+    return ok
+
+
+def run_twice(*args):
+    """Sleeper sometimes hiccups for a moment: try again once after a short wait."""
+    if run(*args):
+        return True
+    time.sleep(60)
+    FAILED.pop()
+    return run(*args)
 
 
 def health(refreshed, grids_ok, rorw_ok):
+    when, zone = eastern_now()
+    path = ROOT / "site" / "data" / "health.json"
+    try:
+        before = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        before = {}
+    last_ok = f"{when:%Y-%m-%d %H:%M} {zone}" if refreshed else before.get("last_ok", "")
     warnings = []
-    if not refreshed:
+    # A second run the same night (the workflow has a backup run an hour later) failing is no problem
+    # when an earlier run today already worked: only warn when today's data really is missing.
+    if not refreshed and not last_ok.startswith(f"{when:%Y-%m-%d}"):
         warnings.append("Last night's update from Sleeper didn't pass its checks, so the games and Analytics are using the day before's data.")
     if not rorw_ok:
         warnings.append("Today's Rostered or Waiver couldn't be built, so it shows the last one.")
@@ -48,16 +73,16 @@ def health(refreshed, grids_ok, rorw_ok):
                             + " are estimated: a nightly update was missed when that week finished.")
     except Exception as error:
         warnings.append(f"The league data couldn't be read ({error}).")
-    when, zone = eastern_now()
-    (ROOT / "site" / "data" / "health.json").write_text(json.dumps({
-        "checked": f"{when:%Y-%m-%d %H:%M} {zone}", "refresh_ok": refreshed, "warnings": warnings,
+    path.write_text(json.dumps({
+        "checked": f"{when:%Y-%m-%d %H:%M} {zone}", "refresh_ok": refreshed, "last_ok": last_ok,
+        "failed_step": FAILED[0] if FAILED else "", "warnings": warnings,
     }, indent=1), encoding="utf-8")
     for w in warnings:
         print("HEALTH:", w)
 
 
 def main():
-    refreshed = (run("scripts/fetch_sleeper.py", LEAGUE_ID, "--current-only")
+    refreshed = (run_twice("scripts/fetch_sleeper.py", LEAGUE_ID, "--current-only")
                  and run("scripts/build_data.py")
                  and run("scripts/build_questions.py")
                  and run("scripts/build_papo.py")
