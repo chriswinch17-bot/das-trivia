@@ -106,7 +106,7 @@
           </span>
           <span class="pr-right"><b>${Math.round(t.score)}</b>${sparkline(t.weekly)}</span>
         </button>
-        <p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says"><span>${esc(t.take)}</span>
+        <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span><span>${esc(t.take)}</span>
           <button type="button" class="share-btn" data-share="power|${t.manager}" aria-label="Share ${esc(t.name)}'s card">📤</button></p>
         <div class="pr-more" hidden>
           ${radar(t.parts)}
@@ -378,7 +378,7 @@
       </div>
       <div class="tr-share rv-bar" aria-hidden="true"><span style="width:${total ? ((aw + t / 2) / total * 100).toFixed(1) : 50}%"></span></div>
       <div class="share-row"><button type="button" class="share-btn wide" data-share="rivals|${A}~${B}">📤 Share this rivalry</button></div>
-      <p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says">${lead} ${total} meeting${total === 1 ? "" : "s"}${p.playoffs.length ? `, ${p.playoffs.length} in the playoffs` : ""}.
+      <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span>${lead} ${total} meeting${total === 1 ? "" : "s"}${p.playoffs.length ? `, ${p.playoffs.length} in the playoffs` : ""}.
         ${p.streak ? (p.streak.n > 1 ? `${esc(rvName(p.streak.who))} has won the last ${p.streak.n} in a row.` : `${esc(rvName(p.streak.who))} won the last meeting.`) : ""}</p>
       <dl class="pr-stats">
         <div><dt>${esc(rvName(A))} pts / game</dt><dd>${Math.round(ppg(A))}</dd></div>
@@ -978,7 +978,7 @@
     $("rc-body").innerHTML = `<article class="rc" id="rc-${r.week}">
       <p class="rc-kicker">${data.season} · week ${r.week} · league average ${num(r.average, r.estimated)}${r.estimated ? " · scores estimated (≈)" : ""}</p>
       <h3 class="rc-head">${esc(r.headline)}</h3>
-      <div class="rc-intro"><img src="images/host.webp" alt="EquipoGPT says"><p>${esc(r.intro)}</p></div>
+      <div class="rc-intro"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span><p>${esc(r.intro)}</p></div>
       <div class="rc-awards">${r.awards.map((a) => `<div class="rc-award k-${a.key}">
         <span class="rc-ico" aria-hidden="true">${a.icon}</span>
         <div><b>${esc(a.title)}</b><small>${esc(fullName(a.manager))}${a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}</small>
@@ -1092,7 +1092,7 @@
         ${mid || extra ? `<div class="tc-shelf">${extra}${mid}</div>` : ""}
         ${empty ? `<div class="tc-shelf empty"><span>🕸️ nothing here yet</span></div>` : ""}
         ${small ? `<ul class="tc-small">${small}</ul>` : ""}
-        <div class="tc-foot"><p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says">${esc(sh.take)}</p>
+        <div class="tc-foot"><p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span>${esc(sh.take)}</p>
           <button type="button" class="share-btn" data-share="trophies|${sh.manager}" aria-label="Share this trophy case">📤</button></div>
       </article>`;
     }).join("");
@@ -1150,7 +1150,7 @@
         <button type="button" class="share-btn" data-share="trades|${t.id}" aria-label="Share this trade">📤</button></header>
       <div class="tr-sides">${sides}</div>
       ${share}
-      <p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says">${esc(t.take)}</p>
+      <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span>${esc(t.take)}</p>
     </article>`;
   }
 
@@ -1235,7 +1235,7 @@
         <div class="mg-trophies">${m.titles.map((s) => `<span title="Champion ${s}">🏆</span>`).join("")}${m.runner_ups.map((s) => `<span title="Runner-up ${s}">🥈</span>`).join("")}
           <button type="button" class="share-btn" data-share="managers|${m.manager}" aria-label="Share ${esc(m.name)}'s profile">📤</button></div>
       </div>
-      <p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says">${esc(m.take)}</p>
+      <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span>${esc(m.take)}</p>
       <dl class="pr-stats mg-stats">
         <div><dt>All-time record</dt><dd>${esc(m.record)}</dd></div>
         <div><dt>Win %</dt><dd>${Math.round(m.win_pct)}%</dd></div>

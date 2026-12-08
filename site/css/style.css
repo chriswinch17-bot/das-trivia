@@ -681,7 +681,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   filter: drop-shadow(0 0 12px rgba(34, 227, 255, .3)); }
 .rc-intro { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border-radius: 14px; background: rgba(34, 227, 255, .07);
   border-left: 3px solid var(--orange); }
-.rc-intro img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: 28% 21%; flex: none; }
+.rc-intro .face img { position: absolute; width: 250%; height: 250%; max-width: none; left: -20%; top: -4%; border-radius: 0; }
 .rc-intro p { margin: 0; font-style: italic; font-weight: 500; }
 .rc-awards { display: grid; gap: 8px; }
 @media (min-width: 640px) { .rc-awards { grid-template-columns: 1fr 1fr; } }
@@ -768,3 +768,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   .an-eyebrow { font-size: clamp(10px, calc(3.4vw - 1px), 13px); letter-spacing: 1.5px; gap: 6px; }
   .an-sub { font-size: 14px; }
 }
+
+/* "EquipoGPT says" avatars use the same face crop as the top bar (owner, 2026-12-07: they showed the old full picture) */
+.face.say { flex: none; width: 22px; height: 22px; border: 1px solid #22e3ff; box-sizing: border-box; }
+.rc-intro .face.say { width: 36px; height: 36px; border-width: 2px; box-shadow: 0 0 12px rgba(34, 227, 255, .45); }
