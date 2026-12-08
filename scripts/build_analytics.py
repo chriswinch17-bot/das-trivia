@@ -26,6 +26,7 @@ import analytics_lockin
 import analytics_model
 import analytics_more
 import analytics_odds
+import analytics_recap
 from daily import eastern_now
 from pathlib import Path
 
@@ -100,10 +101,13 @@ def main():
             week_result[(m["week"], me)] = (res, them)
 
     lineup, player_weeks = {}, {}         # (week, manager) -> player ids; player id -> {week: points}
+    starters = {}                         # (week, manager) -> [(player name, points)] for the Weekly Recap
     for w in weeks:
         for entry in load(folder / "matchups" / f"week_{w:02d}.json"):
             mid = roster_manager[entry["roster_id"]]
             lineup[(w, mid)] = entry.get("players") or []
+            starters[(w, mid)] = [(player_name(p), pts) for p, pts in zip(entry.get("starters") or [], entry.get("starters_points") or [])
+                                  if p and p != "0"]
             for pid, pts in (entry.get("players_points") or {}).items():
                 player_weeks.setdefault(pid, {})[w] = pts
 
@@ -320,6 +324,14 @@ def main():
             r["bye_pct"] = po["bye"][r["manager"]]
             r["title_pct"] = po["title"][r["manager"]] if po["title"] else None
 
+    # --- Weekly Recap and Trophy Case (analytics_recap.py) ---
+    pregame = {(h["week"], h["favorite"], h["underdog"]): h["prob"] for h in odds.pop("pregame", [])}
+    season_games = [m for m in matchups if m["season"] == label]
+    recaps = analytics_recap.build_recaps(label, season_games, names, team_now, pregame, starters,
+                                          {m["week"] for m in season_games if m.get("estimated")})
+    trophies = analytics_recap.build_trophies(seasons, ids, load(SITE / "trades.json"), matchups, names,
+                                              {s["manager"]: s["team_name"] for s in current["standings"]})
+
     names_by_season = {(se["season"], t["manager"]): t["team_name"] for se in seasons for t in se["standings"]}
     trades, traders, profiles, rivalries, lg = analytics_more.build(
         load(ROOT / "data" / "managers.json")["managers"], seasons, matchups, load(SITE / "trades.json"), history,
@@ -332,6 +344,7 @@ def main():
         "history": {"seasons": [s["season"] for s in seasons], "teams": history},
         "trades": trades, "traders": traders, "managers": profiles, "rivalries": rivalries,
         "ledger": ledger, "odds": odds, "lockin": analytics_lockin.build(managers_file, team_now),
+        "recaps": recaps, "trophies": trophies,
         "sources": ["site/data/matchups.json", "site/data/seasons.json", f"data/raw/sleeper/{folder.name}/matchups"],
     }
     # --- what changed since yesterday's last build ---

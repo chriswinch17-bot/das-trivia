@@ -1,0 +1,24 @@
+{
+  "_note": "Owner-supplied trophies for the Trophy Case (Analytics, tab=trophies). Everything else on the shelves is worked out from the league data by scripts/analytics_recap.py. Edit by hand. 'topper' can be 'basketball' (default) or 'baseball'.",
+  "managers": {
+    "winch": {
+      "banner": "3X CHAMP",
+      "fine_print": "(source: EquipoGPT)",
+      "big": [
+        {"year": "2022", "title": "Champion", "note": "Before the dynasty era (owner, 2026-12-07)"},
+        {"year": "2023", "title": "Champion", "note": "Before the dynasty era (owner, 2026-12-07)"},
+        {"year": "2023", "title": "Champion", "topper": "baseball", "note": "The baseball one (owner, 2026-12-07)"}
+      ]
+    },
+    "victor": {
+      "spoof": true,
+      "banner": "0X CHAMP",
+      "fine_print": "(but he believes)",
+      "extra": [
+        {"icon": "toilet", "title": "Golden Toilet", "note": "#2 on EquipoGPT's Worst Dynasty Teams board"},
+        {"icon": "ribbon", "title": "Participation Ribbon", "note": "For showing up. Most weeks."},
+        {"icon": "broken", "title": "Trophy (some assembly required)", "note": "Arrived in pieces. Still in pieces."}
+      ]
+    }
+  }
+}

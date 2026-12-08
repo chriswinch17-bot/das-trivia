@@ -124,6 +124,7 @@ def build_odds(ctx):
             history.append({"week": w, "favorite": fav, "underdog": dog, "won": won == "W",
                             "prob": round(phi(abs(p[a] - p[b]) / (sd * math.sqrt(2))) * 100)})
     out["record"] = {"right": right, "wrong": wrong}
+    out["pregame"] = history          # every finished game's pre-week favourite (used by the Weekly Recap; not shipped)
     out["proj"] = out_proj
     upsets = sorted((h for h in history if not h["won"]), key=lambda h: -h["prob"])[:3]
     out["upsets"] = [{**u, "favorite_name": ctx["names"][u["favorite"]], "underdog_name": ctx["names"][u["underdog"]]} for u in upsets]

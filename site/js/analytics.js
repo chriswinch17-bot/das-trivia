@@ -683,6 +683,11 @@
     openTab(tab);
     if (tab === "power") flash($(`pr-${item}`));
     if (tab === "picks") flash($(`pk-${item}`));
+    if (tab === "trophies") flash($(`tc-${item}`));
+    if (tab === "recap") {
+      const i = (data.recaps || []).findIndex((r) => String(r.week) === String(item));
+      if (i >= 0) { recapWeek = i; setupRecap(); flash($(`rc-${item}`)); }
+    }
     if (tab === "rivals") {
       const [a, b] = item.split("~");
       if (a && b) { pickRivalry(a, b); $("rv-detail").scrollIntoView({ block: "start", behavior: "smooth" }); }
@@ -773,6 +778,21 @@
         lines: data.ledger.years.map((y) => `${y}: ${(t.picks[y] || []).map((p) => `${["1st", "2nd", "3rd"][p.round - 1] || `R${p.round}`}${p.own ? "" : ` (${nm(p.from)})`}`).join(", ") || "no picks"}`),
         take: t.own_firsts_gone.length ? `Own 1st traded away: ${t.own_firsts_gone.join(", ")}` : "Still has every one of their own 1sts.",
         link: itemLink("picks", t.manager) };
+    }
+    if (kind === "recap") {
+      const r = data.recaps.find((x) => String(x.week) === item);
+      const short = { mvp: "MVP", bum: "Bum", choke: "Robbed", lucky: "Luckiest win", upset: "Upset", close: "Nail-biter",
+        blowout: "Blowout", carry: "Carry job", dud: "Dead weight" };
+      return { kicker: `Weekly Recap · week ${r.week}`, title: r.headline,
+        lines: r.awards.slice(0, 5).map((a) => `${a.icon} ${short[a.key] || a.title}: ${nameOf(a.manager)}${a.player ? ` (${a.player})` : a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}`),
+        take: (r.awards.find((a) => a.key === "bum") || r.awards[0]).line, link: itemLink("recap", String(r.week)) };
+    }
+    if (kind === "trophies") {
+      const sh = data.trophies.shelves.find((x) => x.manager === item);
+      const lines = [...sh.big.map((b) => `🏆 ${b.year} ${b.title}`), ...sh.medium.map((m) => `${m.metal === "plaque" ? "🛡️" : m.metal === "silver" ? "🥈" : "🥉"} ${m.year} ${m.title}`),
+        ...(sh.extra || []).map((x) => `🎗️ ${x.title}`), ...sh.small.map((x) => `🏅 ${x.title}: ${x.value}`)];
+      return { kicker: "Trophy Case", title: `${sh.team} (${sh.name})`, big: sh.banner || "0X", bigLabel: sh.fine_print || "",
+        lines: lines.length ? lines : ["Empty shelf."], take: sh.take, link: itemLink("trophies", sh.manager) };
     }
     return null;
   }
@@ -942,8 +962,123 @@
     };
   }
 
+  /* ---------- Weekly Recap (scripts/analytics_recap.py writes it, in EquipoGPT's voice) ---------- */
+  const teamOf = (mid) => ((data.rankings || []).find((r) => r.manager === mid) || {}).team || "";
+  const nameOf = (mid) => (data.rivalries && data.rivalries.names[mid]) || mid;
+  const fullName = (mid) => (teamOf(mid) ? `${teamOf(mid)} (${nameOf(mid)})` : nameOf(mid));
+  const num = (x, est) => (est ? "≈" : "") + (Math.round(x * 10) / 10).toString();
+  let recapWeek = 0;
+
+  function setupRecap() {
+    const R = data.recaps || [];
+    if (!R.length) { $("rc-body").innerHTML = '<p class="an-note">The first recap drops once week 1 is finished.</p>'; return; }
+    $("rc-weeks").innerHTML = R.map((r, i) => `<button type="button" data-i="${i}" class="${i === recapWeek ? "on" : ""}">Week ${r.week}</button>`).join("");
+    for (const b of $("rc-weeks").querySelectorAll("button")) b.onclick = () => { recapWeek = Number(b.dataset.i); setupRecap(); };
+    const r = R[recapWeek];
+    $("rc-body").innerHTML = `<article class="rc" id="rc-${r.week}">
+      <p class="rc-kicker">${data.season} · week ${r.week} · league average ${num(r.average, r.estimated)}${r.estimated ? " · scores estimated (≈)" : ""}</p>
+      <h3 class="rc-head">${esc(r.headline)}</h3>
+      <div class="rc-intro"><img src="images/host.webp" alt="EquipoGPT says"><p>${esc(r.intro)}</p></div>
+      <div class="rc-awards">${r.awards.map((a) => `<div class="rc-award k-${a.key}">
+        <span class="rc-ico" aria-hidden="true">${a.icon}</span>
+        <div><b>${esc(a.title)}</b><small>${esc(fullName(a.manager))}${a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}</small>
+        <p>${esc(a.line)}</p></div></div>`).join("")}</div>
+      <h4 class="mg-h">Every game</h4>
+      <ul class="rc-games">${r.games.map((g) => `<li>
+        <div class="rc-score"><span class="w${g.winner === me ? " me" : ""}">${esc(fullName(g.winner))} <b>${num(g.wp, r.estimated)}</b></span>
+          <span class="l${g.loser === me ? " me" : ""}">${esc(fullName(g.loser))} <b>${num(g.lp, r.estimated)}</b></span></div>
+        <p>${esc(g.text)}</p></li>`).join("")}</ul>
+      ${r.notes.length ? `<div class="rc-notes">${r.notes.map((n) => `<p>📈 ${esc(n)}</p>`).join("")}</div>` : ""}
+      <div class="rc-foot"><span>— EquipoGPT</span>
+        <button type="button" class="share-btn" data-share="recap|${r.week}" aria-label="Share this recap">📤</button></div>
+    </article>`;
+  }
+
+  /* ---------- Trophy Case: trophies drawn in SVG, no picture files ---------- */
+  let gid = 0;
+  const METAL = {
+    gold: ["#fff6c2", "#f5c542", "#a8770a"], silver: ["#ffffff", "#c9d1de", "#6f7888"],
+    bronze: ["#ffd9b5", "#cd8a4f", "#6e3f18"], neon: ["#e0fbff", "#22e3ff", "#0a6d86"],
+  };
+  function grad(metal) {
+    const id = `m${++gid}`, [a, b, c] = METAL[metal] || METAL.gold;
+    return [id, `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".45" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient></defs>`];
+  }
+  function topper(kind) {
+    if (kind === "baseball") return `<circle cx="50" cy="17" r="12" fill="#fbfbf5" stroke="#d6d2c4"/>
+      <path d="M41 9c4 5 4 11 0 16M59 9c-4 5-4 11 0 16" fill="none" stroke="#d3262e" stroke-width="1.6" stroke-dasharray="2 1.6"/>`;
+    if (kind === "star") return `<path d="M50 5l3.6 7.6 8.2 1-6 5.6 1.6 8.2L50 23.4l-7.4 4 1.6-8.2-6-5.6 8.2-1z" fill="#fff3a6" stroke="#b8860b"/>`;
+    return `<circle cx="50" cy="17" r="12" fill="#ef7d1a" stroke="#7a3606"/>
+      <path d="M38 17h24M50 5v24M42 8c4 5 4 13 0 18M58 8c-4 5-4 13 0 18" fill="none" stroke="#3b1a04" stroke-width="1.2"/>`;
+  }
+  function cupSVG(metal, top, label, cls) {
+    const [id, defs] = grad(metal);
+    return `<svg class="${cls}" viewBox="0 0 100 140" aria-hidden="true">${defs}
+      ${top ? topper(top) : ""}
+      <path d="M22 40c-16 0-16 26 4 28M78 40c16 0 16 26-4 28" fill="none" stroke="url(#${id})" stroke-width="6" stroke-linecap="round"/>
+      <path d="M20 30h60v16c0 24-14 38-30 40-16-2-30-16-30-40z" fill="url(#${id})"/>
+      <path d="M30 36c0 20 6 32 14 38" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linecap="round"/>
+      <rect x="45" y="86" width="10" height="14" fill="url(#${id})"/>
+      <rect x="32" y="100" width="36" height="7" rx="2" fill="url(#${id})"/>
+      <rect x="25" y="107" width="50" height="26" rx="3" fill="#141a2e" stroke="url(#${id})" stroke-width="2"/>
+      <text x="50" y="125" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="700" font-size="13" fill="${METAL[metal] ? METAL[metal][0] : "#fff"}">${esc(label)}</text></svg>`;
+  }
+  function plaqueSVG(label) {
+    const [id, defs] = grad("gold");
+    return `<svg class="tr-mid" viewBox="0 0 100 140" aria-hidden="true">${defs}
+      <path d="M50 22l30 12v30c0 26-16 40-30 46-14-6-30-20-30-46V34z" fill="#122044" stroke="url(#${id})" stroke-width="4"/>
+      <text x="50" y="74" text-anchor="middle" font-family="Orbitron, sans-serif" font-weight="900" font-size="26" fill="url(#${id})">#1</text>
+      <rect x="25" y="112" width="50" height="22" rx="3" fill="#141a2e" stroke="url(#${id})" stroke-width="2"/>
+      <text x="50" y="127" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="700" font-size="12" fill="#fff6c2">${esc(label)}</text></svg>`;
+  }
+  function spoofSVG(icon) {
+    const [id, defs] = grad("gold");
+    if (icon === "toilet") return `<svg class="tr-mid" viewBox="0 0 100 140" aria-hidden="true">${defs}
+      <rect x="56" y="30" width="22" height="40" rx="4" fill="url(#${id})"/>
+      <path d="M18 66h64c0 18-12 30-32 30S18 84 18 66z" fill="url(#${id})"/>
+      <ellipse cx="50" cy="66" rx="32" ry="7" fill="#7a5a08"/><ellipse cx="50" cy="66" rx="24" ry="4.5" fill="#3a6fd8"/>
+      <path d="M38 96h24l4 16H34z" fill="url(#${id})"/><rect x="26" y="112" width="48" height="18" rx="3" fill="#141a2e" stroke="url(#${id})" stroke-width="2"/></svg>`;
+    if (icon === "ribbon") return `<svg class="tr-mid" viewBox="0 0 100 140" aria-hidden="true">
+      <path d="M40 70l-12 52 14-8 8 14 6-56zM60 70l12 52-14-8-8 14-6-56z" fill="#8b5cf6"/>
+      <circle cx="50" cy="56" r="26" fill="#b794f4" stroke="#6b46c1" stroke-width="4" stroke-dasharray="5 3"/>
+      <circle cx="50" cy="56" r="15" fill="#f4efff"/><text x="50" y="61" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="700" font-size="13" fill="#6b46c1">TRIED</text></svg>`;
+    // a trophy in pieces
+    return `<svg class="tr-mid" viewBox="0 0 100 140" aria-hidden="true">${defs}
+      <g transform="rotate(-14 30 60) translate(-6 2)"><path d="M20 30h28l-4 14 6 8-6 10 4 22c-14-4-28-18-28-40z" fill="url(#${id})"/></g>
+      <g transform="rotate(12 70 60) translate(6 6)"><path d="M52 30h28v16c0 22-14 36-28 40l-4-22 6-10-6-8z" fill="url(#${id})"/></g>
+      <rect x="45" y="94" width="10" height="10" fill="url(#${id})" transform="rotate(20 50 99)"/>
+      <rect x="25" y="112" width="50" height="20" rx="3" fill="#141a2e" stroke="url(#${id})" stroke-width="2"/></svg>`;
+  }
+  const SMALL_ICON = { trophy: "🏆", skull: "💀", swap: "🔄", lock: "🧊", fire: "🔥" };
+
+  function setupTrophies() {
+    const T = data.trophies;
+    if (!T) return;
+    $("tc-list").innerHTML = T.shelves.map((sh) => {
+      const big = sh.big.map((b) => `<figure class="tr big${b.custom ? " huge" : ""}"><div class="tr-glow"></div>${cupSVG("gold", b.topper || "basketball", b.year, "tr-big")}
+        <figcaption>${b.custom ? "" : `${esc(b.year)} `}${esc(b.title)}</figcaption></figure>`).join("");
+      const mid = sh.medium.map((m) => `<figure class="tr mid">${m.metal === "plaque" ? plaqueSVG(m.year) : cupSVG(m.metal, "star", m.year, "tr-mid")}
+        <figcaption>${esc(m.title)}</figcaption></figure>`).join("");
+      const extra = (sh.extra || []).map((x) => `<figure class="tr mid spoof">${spoofSVG(x.icon)}
+        <figcaption><b>${esc(x.title)}</b><span>${esc(x.note)}</span></figcaption></figure>`).join("");
+      const small = sh.small.map((x) => `<li><span class="tr-ico">${SMALL_ICON[x.icon] || "🏅"}</span>
+        <span><b>${esc(x.title)}</b><small>${esc(x.value)}${x.shared ? " · shared" : ""}</small></span></li>`).join("");
+      const empty = !sh.big.length && !sh.medium.length && !extra;
+      return `<article class="tc${sh.spoof ? " spoof" : ""}${sh.manager === me ? " mine" : ""}" id="tc-${sh.manager}">
+        <header class="tc-head"><div><b>${esc(sh.team)}</b><span>${esc(sh.name)}</span></div>
+          ${sh.banner ? `<p class="tc-banner">${esc(sh.banner)}${sh.fine_print ? `<small>${esc(sh.fine_print)}</small>` : ""}</p>` : ""}</header>
+        ${big ? `<div class="tc-shelf top">${big}</div>` : ""}
+        ${mid || extra ? `<div class="tc-shelf">${extra}${mid}</div>` : ""}
+        ${empty ? `<div class="tc-shelf empty"><span>🕸️ nothing here yet</span></div>` : ""}
+        ${small ? `<ul class="tc-small">${small}</ul>` : ""}
+        <div class="tc-foot"><p class="pr-take"><img src="images/host.webp" alt="EquipoGPT says">${esc(sh.take)}</p>
+          <button type="button" class="share-btn" data-share="trophies|${sh.manager}" aria-label="Share this trophy case">📤</button></div>
+      </article>`;
+    }).join("");
+  }
+
   /* ---------- tabs ---------- */
-  const TABS = ["power", "seasons", "trades", "managers", "rivals", "picks", "odds", "lockin", "ask"];
+  const TABS = ["power", "recap", "seasons", "trades", "managers", "trophies", "rivals", "picks", "odds", "lockin", "ask"];
   function openTab(name) {
     if (!TABS.includes(name)) name = "power";
     for (const b of $("an-tabs").querySelectorAll("button")) {
@@ -1146,6 +1281,8 @@
     setupLedger();
     setupOdds();
     setupLockin();
+    setupRecap();
+    setupTrophies();
     $("ask-form").onsubmit = (event) => {   // the owner's joke: every question hits the paywall
       event.preventDefault();
       openTab("ask");

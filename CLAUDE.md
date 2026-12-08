@@ -146,6 +146,15 @@ The owner has essentially no coding or web development experience.
   Copy text.
   **Ask EquipoGPT** tab (`tab=ask`) is the owner's joke: a blurred fake chat whose every question hits a paywall
   ("EquipoGPT Pro, $99.99/month, reach out to Co-Founder Jacobo at 305-JACOBO"). No AI, nothing sold or collected.
+- **Weekly Recap** (`tab=recap`, `scripts/analytics_recap.py` build_recaps; owner, 2026-12-07: "cut throat and outright
+  disrespectful", or glaze whoever earned it, in EquipoGPT's own voice): one recap per finished week of the current season,
+  newest first. Headline, awards (Manager/Bum of the week, Robbed, Luckiest win, Upset, Nail-biter, Blowout, Carry job,
+  Dead weight), a line per game, streak notes. Every fact comes from the data; only the wording is opinion (phrase banks,
+  picked with a fixed seed so a rebuild gives the same text). Keep text pronoun-neutral. Estimated weeks get no close/blowout awards.
+- **Trophy Case** (`tab=trophies`, build_trophies): a shelf per manager worked out from seasons.json (dynasty-era titles,
+  runner-up, 3rd place, #1 seeds) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
+  extras live in `data/trophies_custom.json` (edit by hand): Winch's three pre-dynasty titles (2022, 2023, 2023 baseball)
+  with "3X CHAMP (source: EquipoGPT)", and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG.
 - **Lock-in Report** (Analytics `tab=lockin`, `scripts/analytics_lockin.py`): per manager, points a week gained by
   locking good games (locked score minus the player's average game that week, over the 10 starters) and best-game rate.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per
