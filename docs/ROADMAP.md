@@ -49,3 +49,10 @@ Each phase ends with something you can see and try. Nothing is published until y
 - [ ] DAS GRIDS: roster history, 365 daily + 400 unlimited solvable grids, database checking, rarity,
       leaderboard, local admin page, 14 automated tests (built locally, database set up, waiting for approval)
 
+
+## Phase 6 — EquipoGPT Analytics only (2026-12-07)
+
+- [x] All games removed at the owner's request (nobody was playing them); they remain in Git history
+- [x] Analytics is the whole site, with a futuristic look (space background, neon grid, glass panels)
+- [x] "My team" picker in the top bar
+- [x] Nightly job trimmed to: Sleeper refresh, league data, Analytics, tests

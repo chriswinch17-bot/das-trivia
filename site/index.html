@@ -3,260 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0f1420">
-  <title>Das Trivia</title>
-  <meta name="description" content="The daily Das League trivia game, hosted by EquipoGPT. 7 questions, 25 seconds each.">
+  <meta name="theme-color" content="#03050c">
+  <title>EquipoGPT Analytics</title>
+  <meta name="description" content="Das League stats and analytics by EquipoGPT: power rankings, trade report cards, rivalries, matchup odds and more.">
 
   <!-- The picture and text shown when the link is pasted into a group chat.
        These must be the full web address of the published site. -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Das Trivia">
-  <meta property="og:title" content="Das Trivia, by EquipoGPT">
-  <meta property="og:description" content="Today's game is live. 7 questions from Das League history, 25 seconds each.">
+  <meta property="og:site_name" content="EquipoGPT Analytics">
+  <meta property="og:title" content="EquipoGPT Analytics · Das League">
+  <meta property="og:description" content="Power rankings, trade grades, rivalries, playoff odds and matchup lines for Das League. Updated every night.">
   <meta property="og:url" content="https://chriswinch17-bot.github.io/das-trivia/">
   <meta property="og:image" content="https://chriswinch17-bot.github.io/das-trivia/images/host.webp">
   <meta property="og:image:width" content="1254">
   <meta property="og:image:height" content="1254">
-  <meta property="og:image:alt" content="EquipoGPT, the robot host of Das Trivia">
+  <meta property="og:image:alt" content="EquipoGPT, the robot behind the analytics">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/host.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=84">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=104">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to the game</a>
-  <div class="court" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to the stats</a>
+  <!-- the futuristic backdrop: glow, stars, a moving grid floor, scan lines (css/style.css) -->
+  <div class="space" aria-hidden="true"><div class="stars"></div><div class="grid-floor"></div><div class="scan"></div></div>
 
   <header class="topbar">
-    <div class="brand">
-      <svg class="ball" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="18"/>
-        <path d="M2 20h36M20 2v36M7 7c7 6 7 20 0 26M33 7c-7 6-7 20 0 26"/>
-      </svg>
-      <span class="brand-text"><span class="brand-name">Das <b>Trivia</b></span><span class="brand-by">Brought to you by EquipoGPT</span></span>
-    </div>
-    <div class="topbar-right">
-      <a class="home-link" id="home-link" href="./" hidden>⌂ Home</a>
-      <div class="game-tag" id="game-tag"></div>
-    </div>
+    <a class="brand" href="./">
+      <span class="brand-face"><span class="face"><img src="images/host.webp" alt=""></span></span>
+      <span class="brand-text"><span class="brand-name">EquipoGPT</span><span class="brand-by">Analytics · Das League</span></span>
+    </a>
+    <label class="my-team"><span>My team</span><select id="my-team" aria-label="My team"><option value="">Pick…</option></select></label>
   </header>
 
   <main id="main">
-    <!-- Home screen: the host and the list of games -->
-    <section class="screen card" id="screen-home" hidden>
-      <p class="eyebrow" id="home-date"></p>
-      <h1>Today's games</h1>
-      <div class="health-banner" id="health" hidden role="status"></div>
-      <!-- You: name, streak and today's scorecard (js/common.js keeps this in the browser) -->
-      <div class="you-panel" id="you-panel">
-        <div class="you-row">
-          <span class="you-name">👤 <b id="you-name">Pick your name</b> <a href="#" id="you-change">change</a></span>
-          <span class="you-streak" id="you-streak" hidden></span>
-        </div>
-        <div class="you-today">
-          <div class="you-meter" aria-hidden="true"><span id="you-meter-fill"></span></div>
-          <span id="you-progress"></span>
-        </div>
-        <div class="you-actions">
-          <button type="button" class="btn ghost" id="you-copy" hidden>📋 Copy today's scorecard</button>
-          <a class="btn ghost" id="you-boards" href="?mode=boards">🏆 Leaderboards</a>
-        </div>
-        <p class="fine" id="you-status" hidden></p>
-      </div>
-      <!-- picking a name from home -->
-      <div class="you-names" id="you-names" hidden></div>
-      <!-- The game-show stage: the host in front of a survey board. The board is a running joke. -->
-      <div class="stage">
-        <figure class="stage-host">
-          <img src="images/host.webp" alt="EquipoGPT, the robot host of Das Trivia">
-          <figcaption><span>Your host</span><b>EquipoGPT</b></figcaption>
-        </figure>
-        <div class="board" aria-label="Survey board: Worst Dynasty Teams. Number 1: Jacobo. Number 2: Victor. Number 3: Richard. Number 4: Verdeja. The rest are still hidden.">
-          <div class="board-title">Worst Dynasty Teams</div>
-          <ol class="board-list">
-            <li class="revealed"><span class="rank">1</span><span class="ans">Jacobo</span></li>
-            <li class="revealed second"><span class="rank">2</span><span class="ans">Victor</span></li>
-            <li class="revealed third"><span class="rank">3</span><span class="ans">Richard</span></li>
-            <li class="revealed fourth"><span class="rank">4</span><span class="ans">Verdeja</span></li>
-            <li><span class="num">5</span></li>
-            <li><span class="num">6</span></li>
-          </ol>
-        </div>
-      </div>
-      <a class="bonus trivia" id="to-trivia-game" href="?mode=trivia">
-        <img src="images/host.webp" alt="">
-        <span class="bonus-text">
-          <small>Daily · 7 questions</small>
-          <b>Das <i>Trivia</i></b>
-          <em>Das League history, 25 seconds a question.</em>
-        </span>
-      </a>
-      <!-- Papo Trade or NOT: hidden for now (owner, 2026-11-19); remove "hidden" to bring it back -->
-      <a class="bonus" id="to-papo" href="?mode=papo" hidden>
-        <img src="images/papo-mode.webp" alt="" loading="lazy" decoding="async" width="64" height="64">
-        <span class="bonus-text">
-          <small>Bonus game · 5 a day</small>
-          <b>Papo Trade <i>or NOT</i></b>
-          <em>Real trades, teams hidden. Was Papo in it?</em>
-        </span>
-      </a>
-      <a class="bonus team" id="to-team" href="?mode=team">
-        <img src="images/team-mode.webp" alt="" loading="lazy" decoding="async" width="64" height="64">
-        <span class="bonus-text">
-          <small>Bonus game · 2 a day</small>
-          <b>What team <i>am I?</i></b>
-          <em>5 clues, hardest first. Name the manager.</em>
-        </span>
-      </a>
-      <a class="bonus rorw" id="to-rorw" href="?mode=rorw">
-        <span class="rorw-thumb" aria-hidden="true">🗑️</span>
-        <span class="bonus-text">
-          <small>Daily · 7 players · fresh rosters every morning</small>
-          <b>Rostered <i>or Waiver</i></b>
-          <em>Is somebody actually rostering this guy?</em>
-        </span>
-      </a>
-      <a class="bonus feud" id="to-feud" href="?mode=feud">
-        <span class="feud-thumb" aria-hidden="true"><i>1</i><i>2</i><i>3</i></span>
-        <span class="bonus-text">
-          <small>New · 1 survey a day · 60 seconds</small>
-          <b>Das <i>Feud</i></b>
-          <em>Name the top answers on the board. Three strikes and you're out.</em>
-        </span>
-      </a>
-      <a class="bonus grids" id="to-grids" href="?mode=grids">
-        <span class="grids-thumb" aria-hidden="true"></span>
-        <span class="bonus-text">
-          <small>New · daily + unlimited</small>
-          <b>Das <i>Grids</i></b>
-          <em>Name a player who was on both teams. Rarest answers win.</em>
-        </span>
-      </a>
-      <a class="bonus analytics" id="to-analytics" href="?mode=analytics">
-        <span class="an-thumb" aria-hidden="true">
-          <svg viewBox="0 0 64 64">
-            <line class="ax" x1="10" y1="52" x2="56" y2="52"/>
-            <rect class="b1" x="13" y="38" width="7" height="14" rx="1.5"/>
-            <rect class="b2" x="24" y="30" width="7" height="22" rx="1.5"/>
-            <rect class="b3" x="35" y="34" width="7" height="18" rx="1.5"/>
-            <rect class="b4" x="46" y="18" width="7" height="34" rx="1.5"/>
-            <polyline class="tr" points="12,32 26,22 38,27 54,9"/>
-            <polygon class="ar" points="54,9 47,10 53,15"/>
-          </svg>
-          <img src="images/host.webp" alt="">
-        </span>
-        <span class="bonus-text">
-          <small>Not a game · updated every night</small>
-          <b>EquipoGPT <i>Analytics</i></b>
-          <em>Power rankings and every team's story, year by year.</em>
-        </span>
-      </a>
-      <a class="btn ghost other-mode" id="to-archive" href="?mode=archive">📜 Past results &amp; answers</a>
-    </section>
-
-    <!-- Past results: every earlier day's leaderboard, with everyone's answers -->
-    <section class="screen card" id="screen-archive" hidden>
-      <p class="eyebrow">Past results</p>
-      <h1>Archive</h1>
-      <nav class="grid-tabs arc-tabs" id="arc-tabs"></nav>
-      <div class="arc-days" id="arc-days"></div>
-      <p class="fine" id="arc-today"></p>
-      <h3 id="arc-title"></h3>
-      <ol class="leaders" id="arc-leaders"></ol>
-      <p class="fine" id="arc-status"></p>
-      <p class="fine center">Das Grids keeps its own archive: open Das Grids and tap Archive.</p>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Das Trivia start screen -->
-    <section class="screen card" id="screen-start" hidden>
-      <p class="eyebrow" id="start-date"></p>
-      <h1>Das Trivia</h1>
-      <ul class="rules">
-        <li><b>7 questions</b> from Das League history</li>
-        <li><b>25 seconds</b> each. Type your answer</li>
-        <li><b>One guess</b> per question. Small typos are fine</li>
-        <li>Number questions: a <b>close</b> guess earns half points</li>
-        <li>Some questions have several right answers. Any one counts</li>
-        <li>Every right answer moves you <b>up a step</b>. Get all 7 for the slam dunk</li>
-      </ul>
-      <button class="btn primary" id="btn-play">Tip off</button>
-      <p class="fine playing-as" id="playing-as" hidden>Playing as <b id="player-name"></b> · <a href="#" id="change-player">change</a></p>
-      <p class="fine">Prototype scoring: 100 points for a correct answer plus a speed bonus.
-        Rarity scoring arrives with the leaderboard.</p>
-      <p class="fine center"><a class="home-back" href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Bonus game start screen: Papo Trade or NOT -->
-    <section class="screen card" id="screen-papo-start" hidden>
-      <p class="eyebrow" id="papo-date"></p>
-      <h1 class="papo-title">Papo Trade <i>or NOT</i></h1>
-      <img class="papo-hero" src="images/papo-mode.webp" alt="Mr. Trade Man: Papo at his desk on the phone, always making a deal">
-      <ul class="rules">
-        <li><b>5 real trades</b> from Das League history, with the teams hidden</li>
-        <li><b>Yes or no:</b> was Papo in the trade?</li>
-        <li><b>25 seconds</b> each. Draft picks and FAAB count</li>
-        <li>Trades undone the same day don't count</li>
-      </ul>
-      <button class="btn primary" id="btn-play-papo">Tip off</button>
-      <p class="fine center"><a id="to-trivia" href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Start screen: Rostered or Waiver -->
-    <section class="screen card" id="screen-rorw-start" hidden>
-      <p class="eyebrow" id="rorw-date"></p>
-      <h1 class="papo-title">Rostered <i>or Waiver</i></h1>
-      <div class="rorw-hero" aria-hidden="true"><span>📋</span><b>or</b><span>🗑️</span></div>
-      <ul class="rules">
-        <li><b>7 players</b> a day, with their stats this season and no team</li>
-        <li><b>Rostered or waiver?</b> Is somebody in Das League actually rostering him?</li>
-        <li><b>20 seconds</b> each</li>
-        <li>Rosters as of <b id="rorw-asof"></b>. Moves after that count tomorrow</li>
-      </ul>
-      <p class="fine" id="rorw-wait" hidden>Today's rosters download just after midnight Eastern. If they haven't yet, this is the last game.</p>
-      <button class="btn primary" id="btn-play-rorw">Tip off</button>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Bonus game start screen: What team am I? -->
-    <section class="screen card" id="screen-team-start" hidden>
-      <p class="eyebrow" id="team-date"></p>
-      <h1 class="papo-title">What team <i>am I?</i></h1>
-      <img class="papo-hero team-hero" src="images/team-mode.webp" alt="The What team am I? picture: a smiling guy in a baby bathtub getting a bath">
-      <ul class="rules">
-        <li><b>2 mystery teams</b> a day. Name the manager</li>
-        <li><b>5 clues</b> each, from hardest to easiest</li>
-        <li><b>40 seconds</b> per clue. A wrong guess or the clock running out opens the next clue</li>
-        <li>Get it on clue 1 for <b>100 points</b>, then 80, 60, 40, 20</li>
-      </ul>
-      <button class="btn primary" id="btn-play-team">Tip off</button>
-      <p class="fine center"><a id="team-back" href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- EquipoGPT Analytics (js/analytics.js) -->
-    <section class="screen an" id="screen-analytics" hidden>
+    <section class="screen an" id="screen-analytics">
       <header class="an-head">
-        <span class="an-thumb big" aria-hidden="true">
-          <svg viewBox="0 0 64 64">
-            <line class="ax" x1="10" y1="52" x2="56" y2="52"/>
-            <rect class="b1" x="13" y="38" width="7" height="14" rx="1.5"/>
-            <rect class="b2" x="24" y="30" width="7" height="22" rx="1.5"/>
-            <rect class="b3" x="35" y="34" width="7" height="18" rx="1.5"/>
-            <rect class="b4" x="46" y="18" width="7" height="34" rx="1.5"/>
-            <polyline class="tr" points="12,32 26,22 38,27 54,9"/>
-            <polygon class="ar" points="54,9 47,10 53,15"/>
-          </svg>
-          <img src="images/host.webp" alt="">
-        </span>
+        <span class="hero-face" aria-hidden="true"><span class="face"><img src="images/host.webp" alt=""></span><i class="ring r1"></i><i class="ring r2"></i></span>
         <div>
-          <p class="an-eyebrow">EquipoGPT</p>
+          <p class="an-eyebrow"><span class="live-dot"></span>Stats engine online</p>
           <h1>Analytics</h1>
           <p class="an-sub" id="an-sub"></p>
         </div>
       </header>
 
+      <p class="health-banner" id="health" role="status" hidden></p>
       <div class="an-changes" id="an-changes" hidden></div>
 
       <nav class="an-tabs" id="an-tabs" role="tablist">
@@ -430,54 +223,7 @@
           <p class="fine">Billed monthly. No refunds. Jacobo does not answer after 9 PM.</p>
         </div>
       </section>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Das Feud (js/feud.js) -->
-    <section class="screen card" id="screen-feud-start" hidden>
-      <p class="eyebrow" id="fd-day">Das Feud</p>
-      <h1>Das <i class="o">Feud</i></h1>
-      <p id="fd-intro">One survey a day from Das League history. The board hides the top 6 answers: #1 is worth 40 points,
-        then 25, 15, 10, 6 and 4. Clear the whole board for a 20-point bonus. You have 60 seconds and 3 strikes.</p>
-      <button class="btn primary" id="fd-play" type="button">Tip off</button>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
-    </section>
-    <section class="screen card" id="screen-feud-play" hidden>
-      <div class="fd-top"><span class="fd-timer" id="fd-timer">60</span><span class="fd-strikes" id="fd-strikes"></span>
-        <span class="fd-scorebox"><small>Score</small><b id="fd-score">0</b></span></div>
-      <h2 class="question" id="fd-prompt"></h2>
-      <ol class="fd-board" id="fd-board"></ol>
-      <form id="fd-form" autocomplete="off">
-        <input id="fd-input" type="text" placeholder="Type an answer" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="60" aria-label="Your answer">
-        <button class="btn primary" type="submit">Guess</button>
-      </form>
-      <p class="fd-msg" id="fd-msg" aria-live="polite"></p>
-      <div id="fd-after" hidden>
-        <p class="verdict" id="fd-why"></p>
-        <p class="score-sub" id="fd-final"></p>
-        <button class="btn primary" id="fd-share" type="button">Share result</button>
-        <h3>The answers</h3>
-        <ol class="recap" id="fd-details"></ol>
-        <h3>Today's leaderboard</h3>
-        <ol class="leaders" id="fd-leaders"></ol>
-        <p class="fine" id="fd-board-note"></p>
-        <a class="btn ghost other-mode" href="./">⌂ Back to all games</a>
-      </div>
-    </section>
-
-    <!-- Leaderboards: every game added up (js/boards.js) -->
-    <section class="screen card" id="screen-boards" hidden>
-      <h1>Leader<i class="o">boards</i></h1>
-      <nav class="seg bd-tabs" id="bd-tabs">
-        <button type="button" data-tab="week">This week</button>
-        <button type="button" data-tab="month">This month</button>
-        <button type="button" data-tab="all">All time</button>
-        <button type="button" data-tab="streaks">🔥 Streaks</button>
-      </nav>
-      <p class="fine" id="bd-note"></p>
-      <p class="bd-champ" id="bd-champ" hidden></p>
-      <ol class="leaders bd-list" id="bd-list"></ol>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
+      <p class="fine center">Every number comes from Das League's own Sleeper history, rebuilt every night by EquipoGPT.</p>
     </section>
 
     <!-- Share card sheet for EquipoGPT Analytics (js/analytics.js) -->
@@ -495,174 +241,8 @@
       </div>
     </div>
 
-    <!-- DAS GRIDS (js/grids.js) -->
-    <section class="screen grids" id="screen-grids" hidden>
-      <h1 class="grids-logo"><span class="sr-only">Das Grids</span></h1>
-      <nav class="grid-tabs">
-        <button type="button" class="tab" id="tab-daily">Daily</button>
-        <button type="button" class="tab" id="tab-unlimited">Unlimited</button>
-        <button type="button" class="tab" id="tab-archive">Archive</button>
-      </nav>
-      <div class="grid-archive" id="grid-archive" hidden><div id="grid-archive-list"></div></div>
-      <div class="grid-scorebar">
-        <div><small>Rarity score</small><b id="grid-score">0.00</b></div>
-        <div><small>Completed</small><b id="grid-progress">0/9</b></div>
-      </div>
-      <p class="fine grid-who">Playing as <b id="grid-player"></b> · <a href="#" id="grid-change-player">change</a></p>
-      <p class="fine grid-test" id="grid-test-note" hidden>Practice mode: your picks are checked but don't count toward anyone's rarity.</p>
-      <div class="grid-board" id="grid-board"></div>
-      <p class="fine grid-how">Tap a square and name an NBA player who was on <b>both</b> teams' rosters at any point
-        in Das League history: drafted, traded for, picked up, even for a few days. Each player once per grid.
-        Rarity is the share of the league (12) who picked the same player for that square, so a pick
-        nobody else made scores lowest. Lower total wins.</p>
-
-      <div class="grid-results card" id="grid-results" hidden>
-        <p class="eyebrow" id="res-title"></p>
-        <p class="res-label">9/9 completed · Total rarity</p>
-        <div class="score" id="res-score">0.00</div>
-        <p class="fine" id="res-note"></p>
-        <div class="res-grid" id="res-grid"></div>
-        <div class="res-buttons">
-          <button class="btn primary" id="res-share" type="button">Share results</button>
-          <button class="btn ghost" id="res-copy" type="button">Copy results</button>
-          <button class="btn ghost" id="res-again" type="button">Play again</button>
-          <button class="btn ghost" id="res-board" type="button">View leaderboard</button>
-        </div>
-        <p class="fine" id="res-status"></p>
-      </div>
-
-      <div class="card grid-board-card">
-        <h3 id="grid-leaders-title">Leaderboard</h3>
-        <ol class="leaders grid-leaders" id="grid-leaders"></ol>
-        <p class="fine" id="grid-leaders-status"></p>
-      </div>
-      <p class="fine center"><a href="./">← Back to all games</a></p>
-    </section>
-
-    <!-- Name screen: asked once, after Tip off and before the first question -->
-    <section class="screen card" id="screen-name" hidden>
-      <p class="eyebrow">Before we tip off</p>
-      <h1>Who's playing?</h1>
-      <div class="names" id="names"></div>
-      <form id="other-form" autocomplete="off">
-        <input id="other-name" type="text" maxlength="20" placeholder="Not on the list? Type your name"
-               autocomplete="off" autocorrect="off" spellcheck="false">
-        <button class="btn primary" type="submit">Go</button>
-      </form>
-      <p class="fine">Your name goes on the daily leaderboard. This phone will remember it.</p>
-    </section>
-
-    <!-- Question screen -->
-    <section class="screen card" id="screen-question" hidden>
-      <div class="progress" id="progress" aria-hidden="true"></div>
-      <div class="timer" role="timer" aria-label="Time left">
-        <div class="timer-track"><div class="timer-fill" id="timer-fill"></div></div>
-        <div class="timer-num" id="timer-num">25</div>
-      </div>
-      <p class="eyebrow q-meta"><span id="q-count"></span><span class="q-level" id="q-level" hidden></span></p>
-      <h2 class="question" id="q-text"></h2>
-      <div class="hint-row" id="hint-row" hidden>
-        <button class="btn ghost hint-btn" id="btn-hint" type="button">💡 Hint (keeps 60% of the points)</button>
-        <p class="hint-text" id="hint-text" hidden></p>
-      </div>
-
-      <div class="trade" id="trade" hidden></div>
-      <div class="clues" id="clues" hidden></div>
-      <div class="yesno" id="yesno" hidden>
-        <button class="btn yes" id="btn-yes" type="button">Yes</button>
-        <button class="btn no" id="btn-no" type="button">No</button>
-      </div>
-
-      <form id="answer-form" autocomplete="off">
-        <input id="answer" aria-label="Your answer" type="text" inputmode="text" enterkeyhint="go" placeholder="Type your answer"
-               autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="60">
-        <button class="btn primary" type="submit">Shoot</button>
-      </form>
-
-      <div class="feedback" id="feedback" hidden>
-        <img class="fx-image" id="fx-image" alt="" hidden>
-        <div class="verdict" id="verdict"></div>
-        <div class="points" id="points"></div>
-        <p class="you-said" id="you-said"></p>
-        <p class="answers-label" id="answers-label"></p>
-        <p class="answer-main" id="answer-main"></p>
-        <p class="note" id="note"></p>
-        <p class="answers-label" id="others-label"></p>
-        <div class="chips" id="answers"></div>
-        <button class="btn primary" id="btn-next">Next question</button>
-      </div>
-    </section>
-
-    <!-- Cutscene between questions: one step up for every correct answer -->
-    <section class="screen card" id="screen-cutscene" hidden>
-      <p class="eyebrow" id="cut-step"></p>
-      <h2 class="cut-title" id="cut-title"></h2>
-      <div class="steps" id="cut-steps"></div>
-      <div class="scene" id="scene"></div>
-      <button class="btn ghost" id="btn-skip" type="button">Skip</button>
-    </section>
-
-    <!-- Results screen -->
-    <section class="screen card" id="screen-results" hidden>
-      <p class="eyebrow">Final score</p>
-      <div class="score" id="final-score">0</div>
-      <p class="score-sub" id="final-sub"></p>
-      <p class="fine" id="final-rarity" hidden></p>
-      <div class="grid" id="final-grid"></div>
-      <div class="share-btns">
-        <button class="btn primary" id="btn-share">Share result</button>
-        <button class="btn ghost" id="btn-share-img" type="button">🖼️ Share as image</button>
-      </div>
-      <p class="fine" id="share-status">Copies your boxes and score so you can paste them into the group chat.</p>
-      <h3 id="leaders-title">Today's leaderboard</h3>
-      <ol class="leaders" id="leaders"></ol>
-      <p class="fine" id="leaders-status"></p>
-      <h3>Your answers</h3>
-      <ol class="recap" id="recap"></ol>
-      <a class="btn ghost other-mode" id="other-mode" href="./"></a>
-      <a class="btn ghost other-mode" href="./">⌂ Back to all games</a>
-      <a class="btn ghost other-mode" href="?mode=archive">📜 Past results</a>
-      <p class="fine">A new game starts every day at midnight Eastern.</p>
-    </section>
-
-    <section class="screen card" id="screen-error" hidden>
-      <h2>Couldn't load the game</h2>
-      <p id="error-text"></p>
-    </section>
   </main>
 
-  <!-- DAS GRIDS player search -->
-  <div class="grid-modal" id="grid-modal" hidden>
-    <div class="grid-modal-box" role="dialog" aria-modal="true" aria-labelledby="pick-teams">
-      <button class="pick-close" id="pick-close" type="button" aria-label="Close">×</button>
-      <p class="eyebrow">On both rosters</p>
-      <p class="pick-teams" id="pick-teams"></p>
-      <p class="fine" id="pick-current" hidden></p>
-      <input id="pick-input" type="text" placeholder="Search for a player" autocomplete="off" autocorrect="off"
-             autocapitalize="off" spellcheck="false" maxlength="40">
-      <p class="pick-error" id="pick-error" role="alert" hidden></p>
-      <div class="pick-list" id="pick-list"></div>
-    </div>
-  </div>
-
-  <!-- Video that plays after Share result is tapped (set in js/effects.js) -->
-  <div class="video-overlay" id="share-video" hidden>
-    <div class="video-box">
-      <video id="share-video-player" playsinline preload="none"></video>
-      <button class="btn ghost video-sound" id="video-sound" type="button" hidden>🔊 Tap for sound</button>
-      <button class="btn primary" id="video-close" type="button">Close</button>
-    </div>
-  </div>
-
-  <script src="js/config.js?v=84"></script>
-  <script src="js/common.js?v=84"></script>
-  <script src="js/effects.js?v=84"></script>
-  <script src="js/cutscene.js?v=84"></script>
-  <script src="js/cutscene3d.js?v=10"></script>
-  <script src="js/game.js?v=84"></script>
-  <script src="js/grids.js?v=84"></script>
-  <script src="js/analytics.js?v=84"></script>
-  <script src="js/boards.js?v=84"></script>
-  <script src="js/feud.js?v=84"></script>
+  <script src="js/analytics.js?v=104"></script>
 </body>
 </html>

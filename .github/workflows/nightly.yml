@@ -1,9 +1,8 @@
-# Every night: refresh this season from Sleeper, top up every daily game (scripts/nightly.py), build
-# today's Rostered or Waiver from the live rosters, save it all, and republish the site. Runs just after midnight Eastern, so it resets with every other game: 05:05 UTC in
-# winter, 04:05 UTC in summer. Both times are listed; the one that isn't after midnight Eastern finds that
-# day's game already built and does nothing. It can also be
-# started by hand from the repository's Actions tab ("Run workflow").
-name: Nightly refresh (all games)
+# Every night: refresh this season from Sleeper and rebuild EquipoGPT Analytics (scripts/nightly.py), save it,
+# and republish the site. Runs just after midnight Eastern: 05:05 UTC in winter, 04:05 UTC in summer. Both times
+# are listed, so in winter it runs twice; the second run is a harmless backup. It can also be started by hand
+# from the repository's Actions tab ("Run workflow").
+name: Nightly refresh (analytics)
 
 on:
   schedule:
@@ -31,18 +30,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Refresh the data and build today's games
+      - name: Refresh the data and rebuild Analytics
         run: python scripts/nightly.py
-        env:
-          # Das Grids' roster history goes to the database with this token (repository secret; optional)
-          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
       - name: Save it to the repository
         run: |
           git config user.name "das-trivia-bot"
           git config user.email "das-trivia-bot@users.noreply.github.com"
           git add data site/data
           if ! git diff --cached --quiet; then
-            git commit -m "Nightly refresh: Sleeper data, every game topped up, today's Rostered or Waiver"
+            git commit -m "Nightly refresh: Sleeper data and Analytics"
             git push
           fi
       # A save made by this job doesn't start the normal publish job, so publish here.

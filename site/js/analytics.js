@@ -1,11 +1,13 @@
-/* EquipoGPT Analytics (?mode=analytics). Not a game: this season's power rankings and every team's
-   history, year by year. Everything comes from data/analytics.json, made by scripts/build_analytics.py
+/* EquipoGPT Analytics: the whole site. This season's power rankings, every team's history year by year,
+   trades, managers, rivalries, picks, matchup odds and the lock-in report. Everything comes from data/analytics.json, made by scripts/build_analytics.py
    (rebuilt every night). Nothing here is saved or sent anywhere. */
 (() => {
   "use strict";
 
-  const params = new URLSearchParams(location.search);
-  if (params.get("mode") !== "analytics") return;
+  const params = new URLSearchParams(location.search);   // old links (?mode=analytics&tab=...) still work
+  const PLAYER_KEY = "das-trivia:player";   // the "My team" pick, kept in this browser only
+  const TIME_ZONE = "America/New_York";
+  const todayET = () => new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -17,18 +19,29 @@
   const shortSeason = (s) => `${s.slice(2, 4)}-${s.slice(7, 9)}`;
 
   let data;
-  // "My team": the name picked in any game (js/common.js) matched to a manager, highlighted everywhere
+  // "My team": picked in the top bar (saved in this browser), highlighted everywhere
   let me = null;
   function findMe() {
-    const name = (window.DasCommon && window.DasCommon.player() || "").toLowerCase();
+    let name = "";
+    try { name = (localStorage.getItem(PLAYER_KEY) || "").toLowerCase(); } catch (e) { /* private browsing */ }
     const m = name && data.managers.find((x) => x.name.toLowerCase() === name);
     me = m ? m.manager : null;
+    const select = $("my-team");
+    select.innerHTML = '<option value="">Pick…</option>' + data.managers.slice().sort((a, b) => a.name.localeCompare(b.name))
+      .map((x) => `<option value="${esc(x.name)}"${x.manager === me ? " selected" : ""}>${esc(x.name)}</option>`).join("");
+    select.onchange = () => {
+      try { localStorage.setItem(PLAYER_KEY, select.value); } catch (e) { /* private browsing */ }
+      location.reload();
+    };
   }
 
-  function show() {
-    for (const el of document.querySelectorAll(".screen")) el.hidden = el.id !== "screen-analytics";
-    $("game-tag").textContent = "Analytics";
-    document.title = "EquipoGPT Analytics · Das Trivia";
+  // last night's data check (scripts/nightly.py): a banner only if something looked off
+  function showHealth() {
+    fetch("data/health.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((h) => {
+      if (!h || !h.warnings || !h.warnings.length) return;
+      $("health").hidden = false;
+      $("health").textContent = "⚠️ " + h.warnings.join(" ");
+    }).catch(() => {});
   }
 
   /* ---------- power rankings ---------- */
@@ -510,7 +523,7 @@
     const LM = data.odds.live_model;
     const starters = (liveStarters[W.week] || {})[mid];
     if (!LM || !starters) return null;
-    const today = window.DasCommon ? window.DasCommon.today() : new Date().toISOString().slice(0, 10);
+    const today = todayET();
     const lateTonight = Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", hourCycle: "h23" }).format(new Date())) >= 23;
     const games = LM.games[String(W.week)] || {};
     const gamesLeft = (pid) => LM.injured.includes(pid) ? 0
@@ -650,11 +663,10 @@
   }
 
   /* ---------- links to one item, the What changed banner, share cards ----------
-     A link looks like ?mode=analytics&tab=trades&item=<id>. Items with two parts use "~":
+     A link looks like ?tab=trades&item=<id>. Items with two parts use "~":
      rivals a~b, odds week~a~b. Share cards are drawn on a canvas (1080 x 1080) from the same data. */
   function itemLink(tab, item) {
     const url = new URL(location.origin + location.pathname);
-    url.searchParams.set("mode", "analytics");
     url.searchParams.set("tab", tab);
     if (item) url.searchParams.set("item", item);
     return url.toString();
@@ -783,36 +795,38 @@
     const c = document.createElement("canvas");
     c.width = S; c.height = S;
     const x = c.getContext("2d");
-    try { await Promise.all(['800 80px "Barlow Condensed"', '600 36px Inter', 'italic 500 32px Inter'].map((f) => document.fonts.load(f))); } catch (e) { /* default fonts */ }
+    try { await Promise.all(['700 80px "Rajdhani"', '600 36px Inter', 'italic 500 32px Inter'].map((f) => document.fonts.load(f))); } catch (e) { /* default fonts */ }
     if (!hostImg) {
       hostImg = new Image();
       hostImg.src = "images/host.webp";
       await new Promise((r) => { hostImg.onload = r; hostImg.onerror = r; });
     }
     const bg = x.createLinearGradient(0, 0, S, S);
-    bg.addColorStop(0, "#1d2d6e"); bg.addColorStop(0.55, "#0f1420"); bg.addColorStop(1, "#2a1606");
+    bg.addColorStop(0, "#08204a"); bg.addColorStop(0.55, "#03050c"); bg.addColorStop(1, "#2a0838");
     x.fillStyle = bg; x.fillRect(0, 0, S, S);
-    x.strokeStyle = "#f2c14e"; x.lineWidth = 8; x.strokeRect(20, 20, S - 40, S - 40);
+    x.strokeStyle = "rgba(34,227,255,.07)"; x.lineWidth = 2;
+    for (let g = 60; g < S; g += 60) { x.beginPath(); x.moveTo(g, 0); x.lineTo(g, S); x.moveTo(0, g); x.lineTo(S, g); x.stroke(); }
+    x.strokeStyle = "#22e3ff"; x.lineWidth = 8; x.strokeRect(20, 20, S - 40, S - 40);
     // header: host face + brand
     if (hostImg.naturalWidth) {
       x.save(); x.beginPath(); x.arc(P + 50, P + 50, 50, 0, Math.PI * 2); x.clip();
       const w = hostImg.naturalWidth, h = hostImg.naturalHeight, side = w * 0.4;   // the host's face sits at about (28%, 22%)
       x.drawImage(hostImg, w * 0.28 - side / 2, Math.max(0, h * 0.215 - side / 2), side, side, P, P, 100, 100);
       x.restore();
-      x.strokeStyle = "#f2c14e"; x.lineWidth = 4; x.beginPath(); x.arc(P + 50, P + 50, 50, 0, Math.PI * 2); x.stroke();
+      x.strokeStyle = "#22e3ff"; x.lineWidth = 4; x.beginPath(); x.arc(P + 50, P + 50, 50, 0, Math.PI * 2); x.stroke();
     }
-    x.fillStyle = "#f2c14e"; x.font = '800 44px "Barlow Condensed", Impact, sans-serif'; x.textBaseline = "alphabetic";
+    x.fillStyle = "#22e3ff"; x.font = '700 46px "Rajdhani", Impact, sans-serif'; x.textBaseline = "alphabetic";
     x.fillText("EQUIPOGPT ANALYTICS", P + 130, P + 46);
     x.fillStyle = "#9aa6c0"; x.font = "600 30px Inter, sans-serif";
     x.fillText(spec.kicker, P + 130, P + 88);
     let y = P + 200;
     // title
-    x.fillStyle = "#f3f5fa"; x.font = '800 78px "Barlow Condensed", Impact, sans-serif';
+    x.fillStyle = "#f3f5fa"; x.font = '700 78px "Rajdhani", Impact, sans-serif';
     for (const l of wrapText(x, spec.title.toUpperCase(), S - 2 * P).slice(0, 2)) { x.fillText(l, P, y); y += 80; }
     // big number
     if (spec.big) {
       y += 30;
-      x.fillStyle = "#ff7a1a"; x.font = '800 150px "Barlow Condensed", Impact, sans-serif';
+      x.fillStyle = "#ff4fd8"; x.font = '700 150px "Rajdhani", Impact, sans-serif';
       x.fillText(spec.big, P, y + 100);
       const bw = x.measureText(spec.big).width;
       x.fillStyle = "#9aa6c0"; x.font = "600 32px Inter, sans-serif";
@@ -831,8 +845,8 @@
       x.font = "italic 500 32px Inter, sans-serif";
       const tl = wrapText(x, `“${spec.take}”`, S - 2 * P - 40).slice(0, 3);
       const top = Math.min(Math.max(y + 10, S - 250 - tl.length * 42), S - 120 - tl.length * 42 - 40);
-      x.fillStyle = "rgba(242,193,78,.12)"; x.fillRect(P, top, S - 2 * P, tl.length * 42 + 36);
-      x.fillStyle = "#f2c14e"; x.fillRect(P, top, 6, tl.length * 42 + 36);
+      x.fillStyle = "rgba(34,227,255,.10)"; x.fillRect(P, top, S - 2 * P, tl.length * 42 + 36);
+      x.fillStyle = "#22e3ff"; x.fillRect(P, top, 6, tl.length * 42 + 36);
       x.fillStyle = "#f3f5fa";
       tl.forEach((l, i) => x.fillText(l, P + 26, top + 48 + i * 42));
     }
@@ -841,7 +855,7 @@
       const red = spec.stamp === "FRAUD";
       x.save(); x.translate(S - 250, spec.big ? 470 : 150); x.rotate(red ? -0.2 : 0.14);
       x.strokeStyle = red ? "#ef4b4b" : "#3987e5"; x.fillStyle = red ? "#ef4b4b" : "#6aa8f0"; x.lineWidth = 10;
-      x.font = '800 92px "Barlow Condensed", Impact, sans-serif';
+      x.font = '700 92px "Rajdhani", Impact, sans-serif';
       const label = red ? "🚨 FRAUD" : "😤 ROBBED";
       const w = x.measureText(label).width + 60;
       x.strokeRect(-w / 2, -70, w, 120); x.textAlign = "center"; x.fillText(label, 0, 22);
@@ -849,8 +863,8 @@
     }
     // footer
     x.fillStyle = "#9aa6c0"; x.font = "600 26px Inter, sans-serif"; x.textAlign = "left";
-    x.fillText("Das Trivia · Brought to you by EquipoGPT", P, S - 62);
-    x.textAlign = "right"; x.fillStyle = "#ff7a1a";
+    x.fillText("EquipoGPT Analytics · Das League", P, S - 62);
+    x.textAlign = "right"; x.fillStyle = "#ff4fd8";
     x.fillText(location.host + location.pathname.replace(/\/$/, ""), S - P, S - 62);
     x.textAlign = "left";
     return c;
@@ -1101,7 +1115,7 @@
   }
 
   async function start() {
-    show();
+    showHealth();
     try {
       const response = await fetch("data/analytics.json", { cache: "no-cache" });
       if (!response.ok) throw new Error(response.status);
