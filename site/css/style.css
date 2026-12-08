@@ -755,3 +755,16 @@ html.intro-on, html.intro-on body { overflow: hidden; }
 .an-tabs button { position: relative; }
 .new-tag { position: absolute; top: -7px; right: -4px; background: #ff2d55; color: #fff; font: 800 9px/1 var(--head, sans-serif);
   letter-spacing: .08em; padding: 3px 5px; border-radius: 6px; box-shadow: 0 0 10px rgba(255,45,85,.7); transform: rotate(6deg); pointer-events: none; }
+
+/* Home header fits every phone (owner, 2026-12-07: "barely fits"): the title and the line above it shrink with
+   the screen width instead of running off the edge; the face and spacing get smaller on narrow phones. */
+.an-head > div { min-width: 0; flex: 1; }
+.an-head h1 { font-size: clamp(18px, calc(10.7vw - 14px), 40px); white-space: nowrap; }
+@media (max-width: 420px) {
+  .an-head { padding: 16px 14px; gap: 12px; }
+  .hero-face { width: 62px; height: 62px; }
+  .hero-face > .face { inset: 5px; }
+  .an-head h1 { letter-spacing: 1px; }
+  .an-eyebrow { font-size: clamp(10px, calc(3.4vw - 1px), 13px); letter-spacing: 1.5px; gap: 6px; }
+  .an-sub { font-size: 14px; }
+}
