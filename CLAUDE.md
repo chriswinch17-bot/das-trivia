@@ -1,8 +1,10 @@
 # EquipoGPT Analytics (repo: das-trivia)
 
 The site is **EquipoGPT Analytics**: stats and analytics for the owner's dynasty fantasy basketball league
-"Das League", presented by **EquipoGPT**, the owner as a robot (`site/images/host.webp`, also the link-preview
-picture in `index.html`'s Open Graph tags; its face is cropped in CSS with `.face`).
+"Das League", presented by **EquipoGPT**, the owner as a robot (`site/images/host.webp`; its face is cropped in CSS
+with `.face`). The link-preview picture (Open Graph tags in `index.html`) is `site/images/link-preview.jpg`
+(1200x630, 2026-12-07): his face cut out of host.webp (no trivia sign, mic or card) in a holo ring with stats panels,
+drawn with a browser canvas; the decorative numbers are not league data.
 
 **History:** it started as "Das Trivia", a daily trivia site with several games (Das Trivia, Papo Trade or NOT,
 What team am I?, Rostered or Waiver, Das Feud, Das Grids, leaderboards). On 2026-12-07 the owner said nobody plays
