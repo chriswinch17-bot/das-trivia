@@ -59,6 +59,13 @@ The owner has essentially no coding or web development experience.
 - **Look** (owner, 2026-12-07: "super futuristic"): deep-space background with stars, a moving neon grid floor and
   scan lines (`.space` in index.html), glass panels with neon edges, cyan main accent (`--orange` is cyan now; the
   name stayed), magenta and violet secondary, Orbitron for big titles, Rajdhani for headings. Share cards match.
+- **Load-in clip** (owner, 2026-12-07; `site/js/intro.js`, `#intro` at the top of index.html): EquipoGPT gets into his
+  flying car and flies it into the EquipoLLC tower, then the site appears by itself. Source: the owner's GIF
+  (`media/intro.gif`, not published, 16 frames of 266x354, 3 s), saved side by side in `site/images/intro-frames.jpg`
+  (made in the browser with ImageDecoder; works on iPhones because it's a plain JPG). Each frame cross-fades into the
+  next with a slow zoom, ~6.3 s total; Skip button / tap / Esc. Once per browser tab (sessionStorage), skipped for
+  reduced motion or if the picture doesn't load within 4 s. Replay it with `?intro`. To swap in a new clip, rebuild the
+  strip and change FRAMES / FW / FH in intro.js.
 - **My team** picker in the top bar (saved in the browser, key `das-trivia:player`) highlights that team everywhere.
 - Health banner at the top when last night's refresh failed (see Nightly).
 - **EquipoGPT Analytics** (`site/js/analytics.js`): the whole site since 2026-12-07. Power rankings for
@@ -170,7 +177,7 @@ without asking first.
 
 ```
 site/            The website itself (this is what gets published)
-  index.html  css/style.css  js/analytics.js  images/host.webp
+  index.html  css/style.css  js/analytics.js  js/intro.js  images/ (host.webp, link-preview.jpg, intro-frames.jpg)
   data/          Generated JSON (analytics.json + the league files it is built from); do not edit by hand
 data/
   raw/           The owner's original files and Sleeper downloads, kept untouched
@@ -179,6 +186,7 @@ data/
 scripts/         Python: fetch from Sleeper, build data, build analytics, nightly job
 tests/           test_analytics.py
 docs/            ROADMAP.md, DATA_GUIDE.md
+media/           The owner's original media (intro.gif), not published
 ```
 
 ## Working guidelines

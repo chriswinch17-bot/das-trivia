@@ -646,3 +646,27 @@ select { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) {
   .stars, .grid-floor, .an-head::after, .hero-face .ring, .live-dot { animation: none !important; }
 }
+
+/* ---------- Load-in clip (js/intro.js) ---------- */
+html.intro-on, html.intro-on body { overflow: hidden; }
+.intro { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #03050c;
+  transition: opacity .6s ease, transform .6s ease; cursor: pointer; }
+.intro.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+.intro-back { position: absolute; inset: 0; width: 100%; height: 100%; filter: blur(22px) brightness(.45) saturate(1.3); transform: scale(1.1); }
+.intro-frame { position: relative; width: min(92vw, calc(78vh * 266 / 354), 480px); aspect-ratio: 266 / 354; border-radius: 20px; overflow: hidden;
+  border: 1px solid rgba(34, 227, 255, .55); box-shadow: 0 0 40px rgba(34, 227, 255, .35), 0 30px 80px rgba(0, 0, 0, .6);
+  opacity: 0; transform: scale(.96); transition: opacity .5s ease, transform .5s ease; }
+.intro.playing .intro-frame { opacity: 1; transform: none; }
+.intro-main { display: block; width: 100%; height: 100%; }
+.intro-title { position: absolute; left: 0; right: 0; bottom: 8%; margin: 0; text-align: center; display: flex; flex-direction: column;
+  opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; text-shadow: 0 0 18px rgba(0, 0, 0, .8); }
+.intro-title.show { opacity: 1; transform: none; }
+.intro-title b { font: 900 clamp(26px, 7vw, 40px) var(--display); letter-spacing: 3px; text-transform: uppercase; color: #fff;
+  text-shadow: 0 0 20px rgba(34, 227, 255, .9); }
+.intro-title span { font: 900 clamp(16px, 4.4vw, 24px) var(--display); letter-spacing: 6px; text-transform: uppercase; color: var(--orange); }
+.intro-bar { position: absolute; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); width: min(320px, 60vw); height: 3px; transform: translateX(-50%);
+  background: rgba(34, 227, 255, .15); border-radius: 3px; overflow: hidden; }
+.intro-bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--orange), var(--magenta)); box-shadow: 0 0 10px var(--orange); }
+.intro-skip { position: absolute; top: max(14px, env(safe-area-inset-top)); right: 14px; min-height: 40px; padding: 8px 16px; border-radius: 999px;
+  font: 700 14px var(--head); letter-spacing: 1.5px; text-transform: uppercase; color: #cfe9ff; cursor: pointer;
+  background: rgba(9, 15, 34, .7); border: 1px solid rgba(34, 227, 255, .4); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
