@@ -3,7 +3,8 @@
 The site is **EquipoGPT Analytics**: stats and analytics for the owner's dynasty fantasy basketball league
 "Das League", presented by **EquipoGPT**, the owner as a robot (`site/images/host.webp`; its face is cropped in CSS
 with `.face`). The link-preview picture (Open Graph tags in `index.html`) is `site/images/link-preview.jpg`
-(1200x630, 2026-12-07): his face cut out of host.webp (no trivia sign, mic or card) in a holo ring with stats panels,
+(1200x630, 2026-12-07): his head and upper body cut out of host.webp along a hand-traced outline, with neon
+'robot suit' circuit lines drawn on the jacket and a holo screen covering the old microphone (no trivia sign or card),
 drawn with a browser canvas; the decorative numbers are not league data.
 
 **History:** it started as "Das Trivia", a daily trivia site with several games (Das Trivia, Papo Trade or NOT,
@@ -143,7 +144,8 @@ The owner has essentially no coding or web development experience.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per
   finished season). 98.9% of saved locked scores match one of that player's games (confirms the lock-in rules).
 - **Nightly** (`.github/workflows/nightly.yml`, `scripts/nightly.py`, just after midnight ET; two cron times, so in
-  winter a second backup run follows): Sleeper current season (`fetch_sleeper.py --current-only`, retried once after
+  winter a second backup run follows; plus a 14:05 UTC morning run, because Sleeper closes a finished week only
+  around 12:30-1:30 AM ET Monday and the midnight runs can miss it): Sleeper current season (`fetch_sleeper.py --current-only`, retried once after
   60 s) -> build_data -> build_analytics -> tests, then commits `data` + `site/data` and republishes. If a step fails
   its changes are discarded. `site/data/health.json`: `last_ok`, `failed_step`, `warnings`; a failed run only warns
   if no run that same ET day worked. **The job commits to `main` every night, so always `git pull --rebase` before pushing.**

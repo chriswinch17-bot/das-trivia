@@ -1,13 +1,16 @@
 # Every night: refresh this season from Sleeper and rebuild EquipoGPT Analytics (scripts/nightly.py), save it,
 # and republish the site. Runs just after midnight Eastern: 05:05 UTC in winter, 04:05 UTC in summer. Both times
-# are listed, so in winter it runs twice; the second run is a harmless backup. It can also be started by hand
-# from the repository's Actions tab ("Run workflow").
+# are listed, so in winter it runs twice; the second run is a harmless backup. A third run at 14:05 UTC (9 or 10 AM
+# Eastern) catches the end of each week: Sleeper only closes a finished week somewhere between about 12:30 and
+# 1:30 AM Eastern on Monday, so the midnight runs can miss it (2026-12-07 they did). It can also be started by
+# hand from the repository's Actions tab ("Run workflow").
 name: Nightly refresh (analytics)
 
 on:
   schedule:
     - cron: "5 5 * * *"
     - cron: "5 4 * * *"
+    - cron: "5 14 * * *"
   workflow_dispatch:
 
 permissions:
