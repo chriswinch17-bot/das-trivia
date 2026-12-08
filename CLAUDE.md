@@ -152,9 +152,9 @@ The owner has essentially no coding or web development experience.
   Dead weight), a line per game, streak notes. Every fact comes from the data; only the wording is opinion (phrase banks,
   picked with a fixed seed so a rebuild gives the same text). Keep text pronoun-neutral. Estimated weeks get no close/blowout awards.
 - **Trophy Case** (`tab=trophies`, build_trophies): a shelf per manager worked out from seasons.json (dynasty-era titles,
-  runner-up, 3rd place, #1 seeds) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
+  runner-up, 3rd place, #1 seeds, and an ugly 'Duki Cup' for each finished season's last place (owner, 2026-12-07)) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
   extras live in `data/trophies_custom.json` (edit by hand): Winch's three pre-dynasty titles (2022, 2023, 2023 baseball)
-  with "3X CHAMP (source: EquipoGPT)", and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG.
+  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Recap and Trophy Case tab buttons carry a red NEW tag (`.new-tag` in index.html); remove it once they're not new.
 - **Lock-in Report** (Analytics `tab=lockin`, `scripts/analytics_lockin.py`): per manager, points a week gained by
   locking good games (locked score minus the player's average game that week, over the 10 starters) and best-game rate.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per

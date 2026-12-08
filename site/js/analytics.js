@@ -789,7 +789,7 @@
     }
     if (kind === "trophies") {
       const sh = data.trophies.shelves.find((x) => x.manager === item);
-      const lines = [...sh.big.map((b) => `🏆 ${b.year} ${b.title}`), ...sh.medium.map((m) => `${m.metal === "plaque" ? "🛡️" : m.metal === "silver" ? "🥈" : "🥉"} ${m.year} ${m.title}`),
+      const lines = [...sh.big.map((b) => `🏆 ${b.year} ${b.title}`), ...sh.medium.map((m) => `${m.metal === "plaque" ? "🛡️" : m.metal === "duki" ? "🪳" : m.metal === "silver" ? "🥈" : "🥉"} ${m.year} ${m.title}`),
         ...(sh.extra || []).map((x) => `🎗️ ${x.title}`), ...sh.small.map((x) => `🏅 ${x.title}: ${x.value}`)];
       return { kicker: "Trophy Case", title: `${sh.team} (${sh.name})`, big: sh.banner || "0X", bigLabel: sh.fine_print || "",
         lines: lines.length ? lines : ["Empty shelf."], take: sh.take, link: itemLink("trophies", sh.manager) };
@@ -1005,6 +1005,9 @@
     return [id, `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".45" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient></defs>`];
   }
   function topper(kind) {
+    if (kind === "face") return `<clipPath id="fc${++gid}"><circle cx="50" cy="17" r="12"/></clipPath>
+      <image href="images/face-wink.png" x="38" y="5" width="24" height="24" clip-path="url(#fc${gid})"/>
+      <circle cx="50" cy="17" r="12" fill="none" stroke="#f5c542" stroke-width="1.5"/>`;
     if (kind === "baseball") return `<circle cx="50" cy="17" r="12" fill="#fbfbf5" stroke="#d6d2c4"/>
       <path d="M41 9c4 5 4 11 0 16M59 9c-4 5-4 11 0 16" fill="none" stroke="#d3262e" stroke-width="1.6" stroke-dasharray="2 1.6"/>`;
     if (kind === "star") return `<path d="M50 5l3.6 7.6 8.2 1-6 5.6 1.6 8.2L50 23.4l-7.4 4 1.6-8.2-6-5.6 8.2-1z" fill="#fff3a6" stroke="#b8860b"/>`;
@@ -1030,6 +1033,24 @@
       <text x="50" y="74" text-anchor="middle" font-family="Orbitron, sans-serif" font-weight="900" font-size="26" fill="url(#${id})">#1</text>
       <rect x="25" y="112" width="50" height="22" rx="3" fill="#141a2e" stroke="url(#${id})" stroke-width="2"/>
       <text x="50" y="127" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="700" font-size="12" fill="#fff6c2">${esc(label)}</text></svg>`;
+  }
+  // the Duki Cup for last place (owner, 2026-12-07): dented, lopsided, swamp-coloured, with a fly
+  function dukiSVG(label) {
+    const id = `d${++gid}`;
+    return `<svg class="tr-mid" viewBox="0 0 100 140" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b5a24a"/><stop offset=".5" stop-color="#7a6b26"/><stop offset="1" stop-color="#3f3a12"/></linearGradient></defs>
+      <path d="M30 14c-3 4 3 7 0 11M50 10c-3 4 3 7 0 11M70 14c-3 4 3 7 0 11" fill="none" stroke="#8fae3a" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+      <path d="M24 44c-14-2-14 22 4 24" fill="none" stroke="url(#${id})" stroke-width="6" stroke-linecap="round"/>
+      <path d="M77 38c10 2 9 14 4 16" fill="none" stroke="url(#${id})" stroke-width="6" stroke-linecap="round"/>
+      <path d="M20 34l58-6 2 18c0 22-14 36-28 40-17-3-31-18-31-40z" fill="url(#${id})"/>
+      <path d="M58 40l-5 9 6 5-4 10" fill="none" stroke="#2a250a" stroke-width="2"/>
+      <ellipse cx="38" cy="58" rx="7" ry="5" fill="#5f5419"/>
+      <text x="48" y="76" text-anchor="middle" font-family="Orbitron, sans-serif" font-weight="900" font-size="11" fill="#2a250a" transform="rotate(-6 48 76)">DUKI</text>
+      <rect x="44" y="86" width="9" height="14" fill="url(#${id})" transform="rotate(8 48 93)"/>
+      <rect x="30" y="100" width="38" height="7" rx="2" fill="url(#${id})" transform="rotate(-4 49 103)"/>
+      <rect x="25" y="107" width="50" height="26" rx="3" fill="#141a2e" stroke="#7a6b26" stroke-width="2"/>
+      <text x="50" y="125" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="700" font-size="13" fill="#c9b85c">${esc(label)}</text>
+      <g transform="translate(80 20)"><ellipse cx="0" cy="0" rx="3.5" ry="2.5" fill="#111"/><ellipse cx="-2" cy="-3" rx="2.5" ry="1.6" fill="#cde" opacity=".8"/><ellipse cx="2" cy="-3" rx="2.5" ry="1.6" fill="#cde" opacity=".8"/></g></svg>`;
   }
   function spoofSVG(icon) {
     const [id, defs] = grad("gold");
@@ -1057,7 +1078,7 @@
     $("tc-list").innerHTML = T.shelves.map((sh) => {
       const big = sh.big.map((b) => `<figure class="tr big${b.custom ? " huge" : ""}"><div class="tr-glow"></div>${cupSVG("gold", b.topper || "basketball", b.year, "tr-big")}
         <figcaption>${b.custom ? "" : `${esc(b.year)} `}${esc(b.title)}</figcaption></figure>`).join("");
-      const mid = sh.medium.map((m) => `<figure class="tr mid">${m.metal === "plaque" ? plaqueSVG(m.year) : cupSVG(m.metal, "star", m.year, "tr-mid")}
+      const mid = sh.medium.map((m) => `<figure class="tr mid">${m.metal === "plaque" ? plaqueSVG(m.year) : m.metal === "duki" ? dukiSVG(m.year) : cupSVG(m.metal, "star", m.year, "tr-mid")}
         <figcaption>${esc(m.title)}</figcaption></figure>`).join("");
       const extra = (sh.extra || []).map((x) => `<figure class="tr mid spoof">${spoofSVG(x.icon)}
         <figcaption><b>${esc(x.title)}</b><span>${esc(x.note)}</span></figcaption></figure>`).join("");

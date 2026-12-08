@@ -317,6 +317,8 @@ def build_trophies(seasons, ids, trades, matchups, names, teams):
                 shelves[mid]["medium"].append({"metal": "bronze", "year": short(s["season"]), "title": "3rd place"})
             if t.get("regular_season_rank") == 1:
                 shelves[mid]["medium"].append({"metal": "plaque", "year": short(s["season"]), "title": "#1 seed"})
+            if t.get("regular_season_rank") == len(s["standings"]):     # owner, 2026-12-07: the ugly Duki Cup
+                shelves[mid]["medium"].append({"metal": "duki", "year": short(s["season"]), "title": "Duki Cup (last place)"})
 
     # record trophies: regular-season wins and losses (every dynasty season, this one so far), trades, best week
     wins, losses = Counter(), Counter()
@@ -369,7 +371,9 @@ def build_trophies(seasons, ids, trades, matchups, names, teams):
 
 def trophy_take(sh):
     rng = random.Random(f"take-{sh['manager']}")
-    n, med = sh["titles"], len(sh["medium"])
+    n = sh["titles"]
+    duki = sum(1 for m in sh["medium"] if m["metal"] == "duki")
+    med = len(sh["medium"]) - duki
     if sh.get("spoof"):
         return "Behold: the most decorated loser in Das League history. Every trophy here was earned. Spiritually."
     if sh["manager"] == "winch":
@@ -378,6 +382,14 @@ def trophy_take(sh):
         return rng.choice(["Multiple titles. This is what a dynasty looks like.", "Rings on rings. Respect the shelf."])
     if n == 1:
         return rng.choice(["One ring. Earned it. Now do it again.", "A champion. Forever. Nobody can take that away. Except next season."])
+    if duki and not med:
+        lines = ["The Duki Cup. Ugly cup for an ugly season. It's the only thing on this shelf, and it earned its spot.",
+                 "Nothing shiny here. Just the Duki Cup, staring back. Every morning. As a reminder.",
+                 "One trophy, and it smells. Dead last gets you the Duki Cup and a group chat that never forgets."]
+        return lines[{"ricky": 0, "jacobo": 1, "joey": 2}.get(sh["manager"], rng.randrange(len(lines)))]
+    if duki:
+        return rng.choice(["Some real hardware, and also a Duki Cup. Range. Terrible, terrible range.",
+                           "From the podium to the Duki Cup. This shelf has seen things."])
     if med:
         return rng.choice(["Close. So close. Close doesn't get a parade.", "Plenty of hardware, zero rings. The shelf is begging."])
     if sh["small"]:

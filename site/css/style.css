@@ -750,3 +750,8 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   .tr.huge figcaption { max-width: 88px; }
   .tr.huge figcaption { font-size: 11px; }
 }
+
+/* red NEW tag on recently added tabs (owner, 2026-12-07) */
+.an-tabs button { position: relative; }
+.new-tag { position: absolute; top: -7px; right: -4px; background: #ff2d55; color: #fff; font: 800 9px/1 var(--head, sans-serif);
+  letter-spacing: .08em; padding: 3px 5px; border-radius: 6px; box-shadow: 0 0 10px rgba(255,45,85,.7); transform: rotate(6deg); pointer-events: none; }
