@@ -33415,6 +33415,20 @@
  },
  {
   "status": "pre_game",
+  "date": "2026-12-11",
+  "home": {
+   "rank": 4,
+   "team": "BOS"
+  },
+  "week": 8,
+  "game_id": "1436274171289038848",
+  "away": {
+   "rank": 4,
+   "team": "SAS"
+  }
+ },
+ {
+  "status": "pre_game",
   "date": "2026-12-14",
   "home": {
    "record": "11-10",
