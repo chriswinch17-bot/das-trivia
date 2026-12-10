@@ -12,8 +12,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1425394909833183232",
   "adds": {
    "2286": 2
@@ -43,8 +43,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1425393452417286144",
   "adds": {
    "1941": 2
@@ -66,8 +66,8 @@
   "created": 1794166872256,
   "settings": null,
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1425242798759710720",
   "adds": {
    "2280": 2
@@ -91,8 +91,8 @@
   "created": 1794154941320,
   "settings": null,
   "leg": 3,
-  "creator": "980153965616685056",
   "draft_picks": [],
+  "creator": "980153965616685056",
   "transaction_id": "1425192756787052544",
   "adds": {
    "2303": 12
@@ -116,8 +116,8 @@
   "created": 1794154575793,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1425191223655731200",
   "adds": {
    "1983": 6
@@ -139,8 +139,8 @@
   "created": 1794152055339,
   "settings": null,
   "leg": 3,
-  "creator": "979796017430237184",
   "draft_picks": [],
+  "creator": "979796017430237184",
   "transaction_id": "1425180652105465856",
   "adds": {
    "1779": 7
@@ -164,8 +164,8 @@
   "created": 1794151999413,
   "settings": null,
   "leg": 3,
-  "creator": "979796017430237184",
   "draft_picks": [],
+  "creator": "979796017430237184",
   "transaction_id": "1425180417534787584",
   "adds": {
    "1887": 7
@@ -192,8 +192,8 @@
    "waiver_bid": 11
   },
   "leg": 3,
-  "creator": "732826491003457536",
   "draft_picks": [],
+  "creator": "732826491003457536",
   "transaction_id": "1425168474258370560",
   "adds": {
    "2156": 1
@@ -222,8 +222,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "979796017430237184",
   "draft_picks": [],
+  "creator": "979796017430237184",
   "transaction_id": "1425150421407633408",
   "adds": {
    "2156": 7
@@ -245,8 +245,8 @@
   "created": 1794111051243,
   "settings": null,
   "leg": 3,
-  "creator": "944885363049463808",
   "draft_picks": [],
+  "creator": "944885363049463808",
   "transaction_id": "1425008668461498368",
   "adds": {
    "1178": 3
@@ -268,8 +268,8 @@
   "created": 1794111034936,
   "settings": null,
   "leg": 3,
-  "creator": "944885363049463808",
   "draft_picks": [],
+  "creator": "944885363049463808",
   "transaction_id": "1425008600065048576",
   "adds": null,
   "drops": {
@@ -291,8 +291,8 @@
   "created": 1794057435886,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424783789351092224",
   "adds": null,
   "drops": {
@@ -320,8 +320,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1424684677427376128",
   "adds": {
    "2494": 2
@@ -351,8 +351,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1424681243710087168",
   "adds": {
    "4875": 2
@@ -374,8 +374,8 @@
   "created": 1794020384089,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424628382850727936",
   "adds": {
    "1950": 6
@@ -397,8 +397,8 @@
   "created": 1794020361575,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424628288424345600",
   "adds": null,
   "drops": {
@@ -420,8 +420,8 @@
   "created": 1794012955586,
   "settings": null,
   "leg": 3,
-  "creator": "980153965616685056",
   "draft_picks": [],
+  "creator": "980153965616685056",
   "transaction_id": "1424597225450778624",
   "adds": {
    "2831": 12
@@ -445,8 +445,8 @@
   "created": 1793997249682,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424531350119055360",
   "adds": {
    "1932": 6
@@ -468,8 +468,8 @@
   "created": 1793997198736,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424531136435990528",
   "adds": {
    "4821": 6
@@ -491,8 +491,8 @@
   "created": 1793997111849,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424530772005564416",
   "adds": null,
   "drops": {
@@ -519,8 +519,8 @@
    "waiver_bid": 1
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1424434741167304704",
   "adds": {
    "1779": 2
@@ -546,7 +546,6 @@
    "is_counter": 1
   },
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [
    {
     "round": 2,
@@ -557,6 +556,7 @@
     "previous_owner_id": 9
    }
   ],
+  "creator": "741014999002152960",
   "transaction_id": "1424426751634759680",
   "adds": {
    "1074": 9,
@@ -589,8 +589,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "862193547003187200",
   "draft_picks": [],
+  "creator": "862193547003187200",
   "transaction_id": "1424342472431022080",
   "adds": {
    "1779": 2
@@ -617,8 +617,8 @@
    "waiver_bid": 15
   },
   "leg": 3,
-  "creator": "979807557940293632",
   "draft_picks": [],
+  "creator": "979807557940293632",
   "transaction_id": "1424084105942806528",
   "adds": {
    "1081": 10
@@ -647,8 +647,8 @@
    "waiver_bid": 1
   },
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1424067981570273280",
   "adds": {
    "1081": 6
@@ -676,8 +676,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423942163695230976",
   "adds": {
    "4757": 5
@@ -704,8 +704,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "979796017430237184",
   "draft_picks": [],
+  "creator": "979796017430237184",
   "transaction_id": "1423937824897376256",
   "adds": {
    "1081": 7
@@ -732,8 +732,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "979796017430237184",
   "draft_picks": [],
+  "creator": "979796017430237184",
   "transaction_id": "1423937724611612672",
   "adds": {
    "2302": 7
@@ -761,8 +761,8 @@
    "waiver_bid": 0
   },
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423929238595121152",
   "adds": {
    "4923": 5
@@ -784,8 +784,8 @@
   "created": 1793830550971,
   "settings": null,
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423832165048754176",
   "adds": null,
   "drops": {
@@ -807,8 +807,8 @@
   "created": 1793798436288,
   "settings": null,
   "leg": 3,
-  "creator": "741014999002152960",
   "draft_picks": [],
+  "creator": "741014999002152960",
   "transaction_id": "1423697466301128704",
   "adds": null,
   "drops": {
@@ -830,8 +830,8 @@
   "created": 1793765071493,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423557524212264960",
   "adds": {
    "2771": 9
@@ -853,8 +853,8 @@
   "created": 1793765049463,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423557431807533056",
   "adds": null,
   "drops": {
@@ -876,8 +876,8 @@
   "created": 1793747873119,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423485389003333632",
   "adds": {
    "4787": 9
@@ -899,8 +899,8 @@
   "created": 1793747861711,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423485341150490624",
   "adds": null,
   "drops": {
@@ -927,8 +927,8 @@
    "waiver_bid": 24
   },
   "leg": 3,
-  "creator": "980153965616685056",
   "draft_picks": [],
+  "creator": "980153965616685056",
   "transaction_id": "1423378807389159424",
   "adds": {
    "2752": 12
@@ -952,8 +952,8 @@
   "created": 1793664680044,
   "settings": null,
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423136451951861760",
   "adds": {
    "2521": 5
@@ -977,8 +977,8 @@
   "created": 1793664547602,
   "settings": null,
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423135896454037504",
   "adds": {
    "2617": 5
@@ -1000,8 +1000,8 @@
   "created": 1793664518992,
   "settings": null,
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423135776455016448",
   "adds": null,
   "drops": {
@@ -1023,8 +1023,8 @@
   "created": 1793661964376,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423125061618896896",
   "adds": {
    "4949": 9
@@ -1046,8 +1046,8 @@
   "created": 1793661682357,
   "settings": null,
   "leg": 3,
-  "creator": "1013619147659485184",
   "draft_picks": [],
+  "creator": "1013619147659485184",
   "transaction_id": "1423123878741286912",
   "adds": null,
   "drops": {
@@ -1069,8 +1069,8 @@
   "created": 1793655924809,
   "settings": null,
   "leg": 3,
-  "creator": "979794682534297600",
   "draft_picks": [],
+  "creator": "979794682534297600",
   "transaction_id": "1423099729838874624",
   "adds": null,
   "drops": {
@@ -1092,8 +1092,8 @@
   "created": 1793653387931,
   "settings": null,
   "leg": 3,
-  "creator": "723039017997791232",
   "draft_picks": [],
+  "creator": "723039017997791232",
   "transaction_id": "1423089089401327616",
   "adds": {
    "1999": 5
@@ -1117,8 +1117,8 @@
   "created": 1793634287629,
   "settings": null,
   "leg": 3,
-  "creator": "979825730563469312",
   "draft_picks": [],
+  "creator": "979825730563469312",
   "transaction_id": "1423008976924049408",
   "adds": null,
   "drops": {

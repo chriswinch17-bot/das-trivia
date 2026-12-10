@@ -60,6 +60,7 @@
  "season": "2026",
  "season_type": "regular",
  "sport": "nba",
+ "last_message_id": "1436569646105923584",
  "scoring_settings": {
   "ast": 2.0,
   "blk": 4.0,
@@ -80,17 +81,16 @@
   "to": -2.0,
   "tpm": 1.0
  },
- "last_message_id": "1436245477078089728",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
  "last_author_id": "166666666666666666",
  "last_author_is_bot": true,
  "last_message_attachment": null,
  "last_message_text_map": null,
- "last_message_time": 1796790115188,
+ "last_message_time": 1796867403107,
  "last_pinned_message_id": null,
- "draft_id": "1375319805531291648",
  "last_read_id": null,
+ "draft_id": "1375319805531291648",
  "previous_league_id": "1212546169230602240",
  "roster_positions": [
   "PG",
