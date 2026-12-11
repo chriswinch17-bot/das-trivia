@@ -32535,7 +32535,7 @@
   "week": 8,
   "game_id": "1393723970573828096",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -32543,7 +32543,7 @@
   "status": "pre_game",
   "date": "2026-12-12",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 8,
@@ -32619,7 +32619,7 @@
   "week": 8,
   "game_id": "1393723974927515648",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -32633,7 +32633,7 @@
   "week": 8,
   "game_id": "1393723975263059968",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -32641,7 +32641,7 @@
   "status": "pre_game",
   "date": "2026-12-13",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 8,
@@ -33720,7 +33720,7 @@
   }
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-10",
   "home": {
    "on_court": [
@@ -33730,8 +33730,8 @@
     "2444",
     "2258"
    ],
-   "points": 113,
-   "record": "18-5",
+   "points": 119,
+   "record": "18-6",
    "scoring": [
     {
      "number": 1,
@@ -33753,7 +33753,7 @@
     },
     {
      "number": 4,
-     "points": 12,
+     "points": 18,
      "sequence": 4,
      "type": "quarter"
     }
@@ -33772,13 +33772,13 @@
   "away": {
    "on_court": [
     "2580",
-    "2053",
     "1752",
     "4882",
+    "1583",
     "4758"
    ],
-   "points": 111,
-   "record": "6-18",
+   "points": 120,
+   "record": "7-18",
    "scoring": [
     {
      "number": 1,
@@ -33800,7 +33800,7 @@
     },
     {
      "number": 4,
-     "points": 24,
+     "points": 33,
      "sequence": 4,
      "type": "quarter"
     }
@@ -33912,18 +33912,18 @@
   }
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-10",
   "home": {
    "on_court": [
-    "1739",
+    "2152",
     "2456",
     "2050",
     "4921",
     "4891"
    ],
-   "points": 107,
-   "record": "2-20",
+   "points": 109,
+   "record": "3-20",
    "scoring": [
     {
      "number": 1,
@@ -33945,7 +33945,7 @@
     },
     {
      "number": 4,
-     "points": 34,
+     "points": 36,
      "sequence": 4,
      "type": "quarter"
     }
@@ -33964,13 +33964,13 @@
   "away": {
    "on_court": [
     "1350",
+    "1640",
     "2303",
     "2135",
-    "2306",
     "2255"
    ],
-   "points": 104,
-   "record": "18-6",
+   "points": 106,
+   "record": "18-7",
    "scoring": [
     {
      "number": 1,
@@ -33992,7 +33992,7 @@
     },
     {
      "number": 4,
-     "points": 23,
+     "points": 25,
      "sequence": 4,
      "type": "quarter"
     }
@@ -34008,18 +34008,18 @@
   }
  },
  {
-  "status": "in_game",
+  "status": "complete",
   "date": "2026-12-10",
   "home": {
    "on_court": [
     "4881",
     "4787",
-    "1691",
-    "4913",
-    "1999"
+    "1736",
+    "1698",
+    "4913"
    ],
-   "points": 85,
-   "record": "5-17",
+   "points": 113,
+   "record": "5-18",
    "scoring": [
     {
      "number": 1,
@@ -34041,7 +34041,7 @@
     },
     {
      "number": 4,
-     "points": 3,
+     "points": 31,
      "sequence": 4,
      "type": "quarter"
     }
@@ -34059,14 +34059,14 @@
   "game_id": "1432302946560794624",
   "away": {
    "on_court": [
+    "2193",
     "2445",
-    "2308",
-    "1546",
-    "1871",
-    "2574"
+    "4904",
+    "2779",
+    "1541"
    ],
-   "points": 95,
-   "record": "18-5",
+   "points": 127,
+   "record": "19-5",
    "scoring": [
     {
      "number": 1,
@@ -34088,7 +34088,7 @@
     },
     {
      "number": 4,
-     "points": 2,
+     "points": 34,
      "sequence": 4,
      "type": "quarter"
     }
@@ -34609,7 +34609,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 9,
@@ -34623,13 +34623,13 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 9,
   "game_id": "1393723983379038208",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -34651,7 +34651,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 9,
@@ -34699,7 +34699,7 @@
   "week": 9,
   "game_id": "1393723989406253056",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -34811,7 +34811,7 @@
   "week": 9,
   "game_id": "1393723996213608448",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -34839,7 +34839,7 @@
   "week": 9,
   "game_id": "1393723998046519297",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -34847,7 +34847,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 9,
@@ -34861,13 +34861,13 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 9,
   "game_id": "1393723999510331392",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -34937,7 +34937,7 @@
   "week": 9,
   "game_id": "1393724002421178368",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -34993,7 +34993,7 @@
   "week": 9,
   "game_id": "1393724006468681728",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -35021,7 +35021,7 @@
   "week": 9,
   "game_id": "1393724008863629312",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -35029,13 +35029,13 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 9,
   "game_id": "1393724010818174976",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -35049,7 +35049,7 @@
   "week": 9,
   "game_id": "1393724010944004096",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -35133,7 +35133,7 @@
   "week": 9,
   "game_id": "1393724016417570816",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -35161,7 +35161,7 @@
   "week": 9,
   "game_id": "1393724017696833536",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -35189,7 +35189,7 @@
   "week": 9,
   "game_id": "1393724019508772864",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -35203,7 +35203,7 @@
   "week": 9,
   "game_id": "1393724020649623552",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -35267,7 +35267,7 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 9,
@@ -35295,7 +35295,7 @@
   "status": "pre_game",
   "date": "2026-12-25",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 10,
@@ -35323,7 +35323,7 @@
   "status": "pre_game",
   "date": "2026-12-25",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 10,
@@ -35371,7 +35371,7 @@
   "week": 10,
   "game_id": "1393724025850560512",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -35421,7 +35421,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 10,
@@ -35463,7 +35463,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 10,
@@ -35477,7 +35477,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 10,
@@ -35609,7 +35609,7 @@
   "week": 10,
   "game_id": "1393724041457565696",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -35637,7 +35637,7 @@
   "week": 10,
   "game_id": "1393724042803937280",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -35665,7 +35665,7 @@
   "week": 10,
   "game_id": "1393724044192251904",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -35701,7 +35701,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 10,
@@ -35715,7 +35715,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 10,
@@ -35729,7 +35729,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 10,
@@ -35771,7 +35771,7 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 10,
@@ -35841,7 +35841,7 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 10,
@@ -35855,7 +35855,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 10,
@@ -35869,13 +35869,13 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 10,
   "game_id": "1393724059186888704",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -35987,7 +35987,7 @@
   "week": 10,
   "game_id": "1393724065318961153",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -35995,7 +35995,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 10,
@@ -36009,7 +36009,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 10,
@@ -36071,7 +36071,7 @@
   "week": 11,
   "game_id": "1393724070482149376",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -36085,7 +36085,7 @@
   "week": 11,
   "game_id": "1393724070511509504",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -36163,7 +36163,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 11,
@@ -36191,13 +36191,13 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 11,
   "game_id": "1393724076442255360",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -36247,7 +36247,7 @@
   "status": "pre_game",
   "date": "2026-12-30",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 11,
@@ -36281,7 +36281,7 @@
   "week": 11,
   "game_id": "1393724081592860672",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -36309,7 +36309,7 @@
   "week": 11,
   "game_id": "1393724083002146816",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -36345,7 +36345,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 11,
@@ -36359,7 +36359,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 11,
@@ -36379,7 +36379,7 @@
   "week": 11,
   "game_id": "1393724087372611584",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -36435,7 +36435,7 @@
   "week": 11,
   "game_id": "1393724090178600960",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -36471,7 +36471,7 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 11,
@@ -36499,7 +36499,7 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 11,
@@ -36547,7 +36547,7 @@
   "week": 11,
   "game_id": "1393724096646217728",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -36575,7 +36575,7 @@
   "week": 11,
   "game_id": "1393724098005172224",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -36589,7 +36589,7 @@
   "week": 11,
   "game_id": "1393724098340716544",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -36617,7 +36617,7 @@
   "week": 11,
   "game_id": "1393724100421091328",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -36681,7 +36681,7 @@
   "status": "pre_game",
   "date": "2027-01-03",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 11,
@@ -36701,7 +36701,7 @@
   "week": 11,
   "game_id": "1393724105299066880",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -36715,7 +36715,7 @@
   "week": 11,
   "game_id": "1393724106649632768",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -36723,7 +36723,7 @@
   "status": "pre_game",
   "date": "2027-01-03",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 11,
@@ -36743,7 +36743,7 @@
   "week": 11,
   "game_id": "1393724108730007552",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -36793,7 +36793,7 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 12,
@@ -36855,7 +36855,7 @@
   "week": 12,
   "game_id": "1393724114312626176",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -36883,7 +36883,7 @@
   "week": 12,
   "game_id": "1393724116485275648",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -36919,13 +36919,13 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 12,
   "game_id": "1393724118632759296",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -36933,7 +36933,7 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 12,
@@ -36967,7 +36967,7 @@
   "week": 12,
   "game_id": "1393724121367445504",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -37093,7 +37093,7 @@
   "week": 12,
   "game_id": "1393724129156268032",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -37121,7 +37121,7 @@
   "week": 12,
   "game_id": "1393724130938847232",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -37143,7 +37143,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 12,
@@ -37171,7 +37171,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 12,
@@ -37185,7 +37185,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 12,
@@ -37219,7 +37219,7 @@
   "week": 12,
   "game_id": "1393724137796534272",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -37233,7 +37233,7 @@
   "week": 12,
   "game_id": "1393724138111107072",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -37269,7 +37269,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 12,
@@ -37297,7 +37297,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 12,
@@ -37331,7 +37331,7 @@
   "week": 12,
   "game_id": "1393724144192847872",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -37381,7 +37381,7 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 12,
@@ -37485,7 +37485,7 @@
   "week": 12,
   "game_id": "1393724152271077376",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -37493,7 +37493,7 @@
   "status": "pre_game",
   "date": "2027-01-10",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 12,
@@ -37569,7 +37569,7 @@
   "week": 13,
   "game_id": "1393724156612182016",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -37591,7 +37591,7 @@
   "status": "pre_game",
   "date": "2027-01-11",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 13,
@@ -37605,13 +37605,13 @@
   "status": "pre_game",
   "date": "2027-01-11",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 13,
   "game_id": "1393724160835846144",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -37689,7 +37689,7 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 13,
@@ -37723,7 +37723,7 @@
   "week": 13,
   "game_id": "1393724167605452800",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -37779,7 +37779,7 @@
   "week": 13,
   "game_id": "1393724170868621312",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -37807,7 +37807,7 @@
   "week": 13,
   "game_id": "1393724172324044800",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -37877,7 +37877,7 @@
   "week": 13,
   "game_id": "1393724176442851328",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -37885,7 +37885,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 13,
@@ -37899,7 +37899,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 13,
@@ -37927,13 +37927,13 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 13,
   "game_id": "1393724181543124992",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -38003,7 +38003,7 @@
   "week": 13,
   "game_id": "1393724185024397317",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -38011,7 +38011,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 13,
@@ -38031,7 +38031,7 @@
   "week": 13,
   "game_id": "1393724187197046784",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -38045,7 +38045,7 @@
   "week": 13,
   "game_id": "1393724188480503808",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -38053,7 +38053,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 13,
@@ -38109,7 +38109,7 @@
   "status": "pre_game",
   "date": "2027-01-16",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 13,
@@ -38179,13 +38179,13 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 13,
   "game_id": "1393724196177051648",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -38221,7 +38221,7 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 13,
@@ -38269,7 +38269,7 @@
   "week": 14,
   "game_id": "1393346168863350784",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -38283,7 +38283,7 @@
   "week": 14,
   "game_id": "1393346169203089408",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -38319,7 +38319,7 @@
   "status": "pre_game",
   "date": "2027-01-18",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 14,
@@ -38403,13 +38403,13 @@
   "status": "pre_game",
   "date": "2027-01-19",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 14,
   "game_id": "1393724207031910400",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -38423,7 +38423,7 @@
   "week": 14,
   "game_id": "1393724207937880064",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -38501,13 +38501,13 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 14,
   "game_id": "1393724213403058176",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -38515,13 +38515,13 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 14,
   "game_id": "1393724213545664512",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -38557,7 +38557,7 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 14,
@@ -38619,7 +38619,7 @@
   "week": 14,
   "game_id": "1393724221187686400",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -38633,7 +38633,7 @@
   "week": 14,
   "game_id": "1393724221263183872",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -38717,7 +38717,7 @@
   "week": 14,
   "game_id": "1393724226170519552",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -38731,7 +38731,7 @@
   "week": 14,
   "game_id": "1393724228305420288",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -38739,13 +38739,13 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 14,
   "game_id": "1393724228326391808",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -38753,7 +38753,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 14,
@@ -38885,7 +38885,7 @@
   "week": 14,
   "game_id": "1393724236970852352",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -38899,7 +38899,7 @@
   "week": 14,
   "game_id": "1393724239617458176",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -38907,7 +38907,7 @@
   "status": "pre_game",
   "date": "2027-01-24",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 14,
@@ -38927,7 +38927,7 @@
   "week": 14,
   "game_id": "1393724241664278528",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -38941,7 +38941,7 @@
   "week": 14,
   "game_id": "1393724241702027266",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -38969,7 +38969,7 @@
   "week": 15,
   "game_id": "1393724244273135616",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -39025,7 +39025,7 @@
   "week": 15,
   "game_id": "1393724248274501633",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -39067,7 +39067,7 @@
   "week": 15,
   "game_id": "1393724252003237888",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -39123,7 +39123,7 @@
   "week": 15,
   "game_id": "1393724255631310848",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -39131,7 +39131,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 15,
@@ -39145,7 +39145,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 15,
@@ -39179,7 +39179,7 @@
   "week": 15,
   "game_id": "1393724259083223040",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -39221,7 +39221,7 @@
   "week": 15,
   "game_id": "1393724261805326336",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -39257,7 +39257,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 15,
@@ -39271,7 +39271,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 15,
@@ -39319,7 +39319,7 @@
   "week": 15,
   "game_id": "1393724269229244416",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -39333,7 +39333,7 @@
   "week": 15,
   "game_id": "1393724269283770368",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -39383,7 +39383,7 @@
   "status": "pre_game",
   "date": "2027-01-28",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 15,
@@ -39445,7 +39445,7 @@
   "week": 15,
   "game_id": "1393724276758020096",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -39467,7 +39467,7 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 15,
@@ -39481,7 +39481,7 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 15,
@@ -39571,7 +39571,7 @@
   "week": 15,
   "game_id": "1393724286769823744",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -39599,7 +39599,7 @@
   "week": 15,
   "game_id": "1393724288590151680",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -39607,7 +39607,7 @@
   "status": "pre_game",
   "date": "2027-01-30",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 15,
@@ -39649,7 +39649,7 @@
   "status": "pre_game",
   "date": "2027-01-31",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 15,
@@ -39683,7 +39683,7 @@
   "week": 15,
   "game_id": "1393724295397507072",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -39711,7 +39711,7 @@
   "week": 15,
   "game_id": "1393724297666625536",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -39789,7 +39789,7 @@
   "status": "pre_game",
   "date": "2027-02-01",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 16,
@@ -39893,7 +39893,7 @@
   "week": 16,
   "game_id": "1393724308576010240",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -39901,7 +39901,7 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 16,
@@ -39921,7 +39921,7 @@
   "week": 16,
   "game_id": "1393724310438281216",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -39985,7 +39985,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 16,
@@ -39999,13 +39999,13 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 16,
   "game_id": "1393724316419358720",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -40075,7 +40075,7 @@
   "week": 16,
   "game_id": "1393724320986955776",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -40111,13 +40111,13 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 16,
   "game_id": "1393724323272851456",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -40201,7 +40201,7 @@
   "week": 16,
   "game_id": "1393724328666726400",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -40215,7 +40215,7 @@
   "week": 16,
   "game_id": "1393724330034069504",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -40243,7 +40243,7 @@
   "week": 16,
   "game_id": "1393724332575817728",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -40251,7 +40251,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 16,
@@ -40341,7 +40341,7 @@
   "week": 16,
   "game_id": "1393724339710328832",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -40349,7 +40349,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 16,
@@ -40391,13 +40391,13 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 16,
   "game_id": "1393724343069966336",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -40425,7 +40425,7 @@
   "week": 16,
   "game_id": "1393724344940625921",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -40461,13 +40461,13 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 16,
   "game_id": "1393724348572893184",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -40551,7 +40551,7 @@
   "week": 17,
   "game_id": "1393724354960818176",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -40621,7 +40621,7 @@
   "week": 17,
   "game_id": "1393724359058653184",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -40677,7 +40677,7 @@
   "week": 17,
   "game_id": "1393724363022270464",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -40685,13 +40685,13 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 17,
   "game_id": "1393724364586745856",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -40699,7 +40699,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 17,
@@ -40797,13 +40797,13 @@
   "status": "pre_game",
   "date": "2027-02-10",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 17,
   "game_id": "1393724371859668992",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -40831,7 +40831,7 @@
   "week": 17,
   "game_id": "1393724373981986816",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -40867,13 +40867,13 @@
   "status": "pre_game",
   "date": "2027-02-11",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 17,
   "game_id": "1393724375751983104",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -40971,7 +40971,7 @@
   "week": 17,
   "game_id": "1393724382496423936",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -40985,7 +40985,7 @@
   "week": 17,
   "game_id": "1393724382504812544",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -40999,7 +40999,7 @@
   "week": 17,
   "game_id": "1393724384429998080",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -41007,7 +41007,7 @@
   "status": "pre_game",
   "date": "2027-02-12",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 17,
@@ -41027,7 +41027,7 @@
   "week": 17,
   "game_id": "1393724385935753216",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -41111,7 +41111,7 @@
   "week": 17,
   "game_id": "1393724391182827523",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -41175,7 +41175,7 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 17,
@@ -41195,7 +41195,7 @@
   "week": 17,
   "game_id": "1393724396463456256",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -41237,7 +41237,7 @@
   "week": 18,
   "game_id": "1393361258400468992",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -41315,7 +41315,7 @@
   "status": "pre_game",
   "date": "2027-02-15",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 18,
@@ -41357,7 +41357,7 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 18,
@@ -41399,13 +41399,13 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 18,
   "game_id": "1393724405065973760",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -41517,7 +41517,7 @@
   "week": 18,
   "game_id": "1393724411655225344",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -41553,7 +41553,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 18,
@@ -41567,7 +41567,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 18,
@@ -41581,7 +41581,7 @@
   "status": "pre_game",
   "date": "2027-02-18",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 18,
@@ -41623,13 +41623,13 @@
   "status": "pre_game",
   "date": "2027-02-18",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 18,
   "game_id": "1393724419204972544",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -41657,7 +41657,7 @@
   "week": 19,
   "game_id": "1393724421767692288",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -41749,13 +41749,13 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 19,
   "game_id": "1393724429527154688",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -41819,7 +41819,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 19,
@@ -41833,7 +41833,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 19,
@@ -41853,7 +41853,7 @@
   "week": 19,
   "game_id": "1393724434921029632",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -41875,7 +41875,7 @@
   "status": "pre_game",
   "date": "2027-02-27",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 19,
@@ -41909,7 +41909,7 @@
   "week": 19,
   "game_id": "1393724438263889920",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -41979,7 +41979,7 @@
   "week": 19,
   "game_id": "1393724444647620608",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -42021,7 +42021,7 @@
   "week": 19,
   "game_id": "1393724446405033984",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -42029,7 +42029,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 19,
@@ -42057,7 +42057,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 19,
@@ -42071,7 +42071,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 19,
@@ -42119,7 +42119,7 @@
   "week": 20,
   "game_id": "1393724453392744448",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -42127,7 +42127,7 @@
   "status": "pre_game",
   "date": "2027-03-01",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 20,
@@ -42175,7 +42175,7 @@
   "week": 20,
   "game_id": "1393724456513306624",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -42245,7 +42245,7 @@
   "week": 20,
   "game_id": "1393724460808273920",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -42253,7 +42253,7 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 20,
@@ -42287,7 +42287,7 @@
   "week": 20,
   "game_id": "1393724464356655104",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -42343,7 +42343,7 @@
   "week": 20,
   "game_id": "1393724467942785024",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -42351,7 +42351,7 @@
   "status": "pre_game",
   "date": "2027-03-03",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 20,
@@ -42399,7 +42399,7 @@
   "week": 20,
   "game_id": "1393724471080124416",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -42463,7 +42463,7 @@
   "status": "pre_game",
   "date": "2027-03-04",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 20,
@@ -42491,7 +42491,7 @@
   "status": "pre_game",
   "date": "2027-03-04",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 20,
@@ -42511,7 +42511,7 @@
   "week": 20,
   "game_id": "1393724479468732416",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -42567,7 +42567,7 @@
   "week": 20,
   "game_id": "1393724484086661120",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -42575,7 +42575,7 @@
   "status": "pre_game",
   "date": "2027-03-05",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 20,
@@ -42637,7 +42637,7 @@
   "week": 20,
   "game_id": "1393724487974780928",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -42645,7 +42645,7 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 20,
@@ -42673,13 +42673,13 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 20,
   "game_id": "1393724491783208960",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -42707,7 +42707,7 @@
   "week": 20,
   "game_id": "1393724493880360960",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -42749,7 +42749,7 @@
   "week": 20,
   "game_id": "1393724496157868032",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -42757,7 +42757,7 @@
   "status": "pre_game",
   "date": "2027-03-07",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 20,
@@ -42777,7 +42777,7 @@
   "week": 21,
   "game_id": "1393724497772675072",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -42813,7 +42813,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 21,
@@ -42855,7 +42855,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 21,
@@ -42869,13 +42869,13 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 21,
   "game_id": "1393724505343393792",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -43023,13 +43023,13 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 21,
   "game_id": "1393724514545696768",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -43037,7 +43037,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 21,
@@ -43051,7 +43051,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 21,
@@ -43065,7 +43065,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 21,
@@ -43191,7 +43191,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 21,
@@ -43219,7 +43219,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 21,
@@ -43261,13 +43261,13 @@
   "status": "pre_game",
   "date": "2027-03-12",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 21,
   "game_id": "1393724531708788736",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -43289,7 +43289,7 @@
   "status": "pre_game",
   "date": "2027-03-12",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 21,
@@ -43331,7 +43331,7 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 21,
@@ -43387,7 +43387,7 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 21,
@@ -43407,7 +43407,7 @@
   "week": 21,
   "game_id": "1393724540953034752",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -43457,7 +43457,7 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 21,
@@ -43485,7 +43485,7 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 21,
@@ -43499,7 +43499,7 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 21,
@@ -43603,7 +43603,7 @@
   "week": 22,
   "game_id": "1393724554651631616",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -43631,7 +43631,7 @@
   "week": 22,
   "game_id": "1393724556501319680",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -43667,7 +43667,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 22,
@@ -43701,7 +43701,7 @@
   "week": 22,
   "game_id": "1393724560263610368",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -43709,7 +43709,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 22,
@@ -43743,7 +43743,7 @@
   "week": 22,
   "game_id": "1393724564134952960",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -43765,7 +43765,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 22,
@@ -43779,7 +43779,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 22,
@@ -43821,7 +43821,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 22,
@@ -43933,13 +43933,13 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 22,
   "game_id": "1393724576751419392",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -43947,7 +43947,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 22,
@@ -43967,7 +43967,7 @@
   "week": 22,
   "game_id": "1393724578982789120",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -43981,7 +43981,7 @@
   "week": 22,
   "game_id": "1393724579142172672",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -44003,7 +44003,7 @@
   "status": "pre_game",
   "date": "2027-03-19",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 22,
@@ -44129,7 +44129,7 @@
   "status": "pre_game",
   "date": "2027-03-20",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 22,
@@ -44163,7 +44163,7 @@
   "week": 22,
   "game_id": "1393724592912072704",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -44185,7 +44185,7 @@
   "status": "pre_game",
   "date": "2027-03-21",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 22,
@@ -44227,7 +44227,7 @@
   "status": "pre_game",
   "date": "2027-03-21",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 22,
@@ -44261,7 +44261,7 @@
   "week": 23,
   "game_id": "1393724599065116672",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -44303,7 +44303,7 @@
   "week": 23,
   "game_id": "1393724601879494656",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -44311,7 +44311,7 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 23,
@@ -44339,7 +44339,7 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 23,
@@ -44387,7 +44387,7 @@
   "week": 23,
   "game_id": "1393724606514200576",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -44395,7 +44395,7 @@
   "status": "pre_game",
   "date": "2027-03-23",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 23,
@@ -44471,7 +44471,7 @@
   "week": 23,
   "game_id": "1393724611694166016",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -44507,7 +44507,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 23,
@@ -44549,7 +44549,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 23,
@@ -44577,7 +44577,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 23,
@@ -44597,7 +44597,7 @@
   "week": 23,
   "game_id": "1393724618472161280",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -44611,7 +44611,7 @@
   "week": 23,
   "game_id": "1393724619944361984",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -44639,7 +44639,7 @@
   "week": 23,
   "game_id": "1393724621785661440",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -44703,7 +44703,7 @@
   "status": "pre_game",
   "date": "2027-03-26",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 23,
@@ -44723,7 +44723,7 @@
   "week": 23,
   "game_id": "1393724626214846464",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -44793,7 +44793,7 @@
   "week": 23,
   "game_id": "1393724629855502336",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -44821,7 +44821,7 @@
   "week": 23,
   "game_id": "1393724631877156864",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -44857,7 +44857,7 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 23,
@@ -44899,13 +44899,13 @@
   "status": "pre_game",
   "date": "2027-03-28",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 23,
   "game_id": "1393724636532834304",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -44933,7 +44933,7 @@
   "week": 23,
   "game_id": "1393724638181195776",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -44955,7 +44955,7 @@
   "status": "pre_game",
   "date": "2027-03-28",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 23,
@@ -45003,7 +45003,7 @@
   "week": 24,
   "game_id": "1393724643063365632",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -45017,7 +45017,7 @@
   "week": 24,
   "game_id": "1393724643130474496",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -45095,7 +45095,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 24,
@@ -45143,7 +45143,7 @@
   "week": 24,
   "game_id": "1393724650860576768",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -45165,7 +45165,7 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 24,
@@ -45185,7 +45185,7 @@
   "week": 24,
   "game_id": "1393724652563464192",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -45213,7 +45213,7 @@
   "week": 24,
   "game_id": "1393724654438318080",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -45277,13 +45277,13 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 24,
   "game_id": "1393724659286933504",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -45325,7 +45325,7 @@
   "week": 24,
   "game_id": "1393724661526691840",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -45381,7 +45381,7 @@
   "week": 24,
   "game_id": "1393724664680808448",
   "away": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   }
  },
@@ -45417,7 +45417,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 24,
@@ -45479,7 +45479,7 @@
   "week": 24,
   "game_id": "1393724670661885952",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -45507,7 +45507,7 @@
   "week": 24,
   "game_id": "1393724672897449984",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
@@ -45515,7 +45515,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 24,
@@ -45543,7 +45543,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 24,
@@ -45647,7 +45647,7 @@
   "week": 24,
   "game_id": "1393724681420275712",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -45669,7 +45669,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 24,
@@ -45683,7 +45683,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 24,
@@ -45697,7 +45697,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 24,
@@ -45725,7 +45725,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 24,
@@ -45753,7 +45753,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 24,
@@ -45857,7 +45857,7 @@
   "week": 25,
   "game_id": "1393724694674276352",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -45893,7 +45893,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 25,
@@ -45921,7 +45921,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 25,
@@ -45935,13 +45935,13 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 25,
   "game_id": "1393724700978315264",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -46047,13 +46047,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 25,
   "game_id": "1393724707265576960",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -46075,13 +46075,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 25,
   "game_id": "1393724709538889728",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -46123,7 +46123,7 @@
   "week": 25,
   "game_id": "1393724713456369664",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -46131,7 +46131,7 @@
   "status": "pre_game",
   "date": "2027-04-08",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 25,
@@ -46271,7 +46271,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   },
   "week": 25,
@@ -46299,13 +46299,13 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   },
   "week": 25,
   "game_id": "1393724722662866944",
   "away": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   }
  },
@@ -46313,13 +46313,13 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 25,
   "game_id": "1393724724101513216",
   "away": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   }
  },
@@ -46327,7 +46327,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   },
   "week": 25,
@@ -46467,13 +46467,13 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "5-17",
+   "record": "5-18",
    "team": "LAC"
   },
   "week": 25,
   "game_id": "1393724733014409216",
   "away": {
-   "record": "2-20",
+   "record": "3-20",
    "team": "SAC"
   }
  },
@@ -46509,7 +46509,7 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "18-5",
+   "record": "18-6",
    "team": "LAL"
   },
   "week": 25,
@@ -46523,13 +46523,13 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "18-6",
+   "record": "18-7",
    "team": "MIN"
   },
   "week": 25,
   "game_id": "1393724735933644800",
   "away": {
-   "record": "18-5",
+   "record": "19-5",
    "team": "HOU"
   }
  },
@@ -46543,7 +46543,7 @@
   "week": 25,
   "game_id": "1393724737221296128",
   "away": {
-   "record": "6-18",
+   "record": "7-18",
    "team": "UTA"
   }
  },
