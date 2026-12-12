@@ -3,6 +3,29 @@
   "status": "complete",
   "type": "free_agent",
   "metadata": null,
+  "created": 1797086156859,
+  "settings": null,
+  "leg": 8,
+  "draft_picks": [],
+  "creator": "980153965616685056",
+  "transaction_id": "1437487165842923520",
+  "adds": null,
+  "consenter_ids": [
+   12
+  ],
+  "drops": {
+   "1941": 12
+  },
+  "roster_ids": [
+   12
+  ],
+  "status_updated": 1797086156859,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
   "created": 1797032887478,
   "settings": null,
   "leg": 8,

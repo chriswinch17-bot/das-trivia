@@ -54,8 +54,8 @@
   "daily_waivers_last_ran": 11
  },
  "avatar": "7ce9f97322fa539a3dff86b3a900c509",
- "company_id": null,
  "league_id": "1344343390740819968",
+ "company_id": null,
  "shard": 358,
  "season": "2026",
  "season_type": "regular",
@@ -80,20 +80,21 @@
   "to": -2.0,
   "tpm": 1.0
  },
- "last_message_id": "1437263738318102528",
+ "last_message_id": "1437487165977165824",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
  "last_author_id": "166666666666666666",
  "last_author_is_bot": true,
  "last_message_attachment": null,
  "last_message_text_map": null,
- "last_message_time": 1797032887586,
+ "last_message_time": 1797086156890,
  "last_pinned_message_id": null,
  "last_read_id": null,
  "draft_id": "1375319805531291648",
  "previous_league_id": "1212546169230602240",
  "bracket_id": null,
  "bracket_overrides_id": null,
+ "group_id": null,
  "roster_positions": [
   "PG",
   "SG",
@@ -111,7 +112,6 @@
   "BN",
   "BN"
  ],
- "group_id": null,
  "loser_bracket_id": null,
  "loser_bracket_overrides_id": null,
  "total_rosters": 12
