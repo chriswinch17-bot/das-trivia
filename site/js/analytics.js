@@ -986,7 +986,7 @@
       <h4 class="mg-h">Every game</h4>
       <ul class="rc-games">${r.games.map((g) => `<li>
         <div class="rc-score"><span class="w${g.winner === me ? " me" : ""}">${esc(fullName(g.winner))} <b>${num(g.wp, r.estimated)}</b></span>
-          <span class="l${g.loser === me ? " me" : ""}">${esc(fullName(g.loser))} <b>${num(g.lp, r.estimated)}</b></span></div>
+          <span class="${g.tie ? "w" : "l"}${g.loser === me ? " me" : ""}">${esc(fullName(g.loser))} <b>${num(g.lp, r.estimated)}</b></span></div>
         <p>${esc(g.text)}</p></li>`).join("")}</ul>
       ${r.notes.length ? `<div class="rc-notes">${r.notes.map((n) => `<p>📈 ${esc(n)}</p>`).join("")}</div>` : ""}
       <div class="rc-foot"><span>— EquipoGPT</span>
