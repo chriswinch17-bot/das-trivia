@@ -211,5 +211,35 @@ class History(unittest.TestCase):
             self.assertEqual(places, list(range(1, len(s["standings"]) + 1)), s["season"])
 
 
+
+class DasCup(unittest.TestCase):
+    """Das Cup (owner, 2026-12-14): weeks 4-11 the lowest scorer still alive goes home; Final Four weeks 12-13."""
+
+    def setUp(self):
+        self.cup = A["cup"]
+        games = [m for m in json.loads((SITE / "matchups.json").read_text(encoding="utf-8")) if m["season"] == self.cup["season"]]
+        self.score = {}
+        for g in games:
+            self.score[(g["week"], g["winner"])] = g["winner_points"]
+            self.score[(g["week"], g["loser"])] = g["loser_points"]
+
+    def test_week_4_owner_check(self):
+        first = self.cup["cuts"][0]
+        self.assertEqual((first["week"], first["out"], first["pts"]), (4, "joey", 352.0))
+
+    def test_each_cut_is_the_lowest_score_still_alive(self):
+        alive = set(A["rivalries"]["names"])
+        for c in self.cup["cuts"]:
+            low = min(self.score[(c["week"], m)] for m in alive)
+            self.assertEqual(self.score[(c["week"], c["out"])], low, c["week"])
+            alive.discard(c["out"])
+        self.assertEqual(sorted(alive), sorted(self.cup["alive"]))
+
+    def test_one_team_out_per_cut_week(self):
+        outs = [c["out"] for c in self.cup["cuts"]]
+        self.assertEqual(len(outs), len(set(outs)))
+        self.assertEqual(len(self.cup["alive"]) + len(outs), 12)
+
+
 if __name__ == "__main__":
     unittest.main()

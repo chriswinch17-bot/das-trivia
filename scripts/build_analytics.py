@@ -27,6 +27,7 @@ import analytics_model
 import analytics_more
 import analytics_odds
 import analytics_recap
+import analytics_cup
 from daily import eastern_now
 from pathlib import Path
 
@@ -332,6 +333,8 @@ def main():
     trophies = analytics_recap.build_trophies(seasons, ids, load(SITE / "trades.json"), matchups, names,
                                               {s["manager"]: s["team_name"] for s in current["standings"]})
 
+    cup = analytics_cup.build_cup(label, season_games, names, team_now)
+
     names_by_season = {(se["season"], t["manager"]): t["team_name"] for se in seasons for t in se["standings"]}
     trades, traders, profiles, rivalries, lg = analytics_more.build(
         load(ROOT / "data" / "managers.json")["managers"], seasons, matchups, load(SITE / "trades.json"), history,
@@ -344,7 +347,7 @@ def main():
         "history": {"seasons": [s["season"] for s in seasons], "teams": history},
         "trades": trades, "traders": traders, "managers": profiles, "rivalries": rivalries,
         "ledger": ledger, "odds": odds, "lockin": analytics_lockin.build(managers_file, team_now),
-        "recaps": recaps, "trophies": trophies,
+        "recaps": recaps, "trophies": trophies, "cup": cup,
         "sources": ["site/data/matchups.json", "site/data/seasons.json", f"data/raw/sleeper/{folder.name}/matchups"],
     }
     # --- what changed since yesterday's last build ---

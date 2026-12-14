@@ -1,0 +1,12 @@
+{
+  "_note": "Das Cup, the in-season tournament (owner, 2026-12-14). Edit by hand. From start_week through last_cut_week the lowest scorer among the teams still alive is eliminated each week. The last 4 make the Final Four: seeded by total Cup points (start_week through last_cut_week), #1 vs #4 and #2 vs #3 on semis_week scores, winners meet on final_week. Scores are each team's official weekly score from Sleeper. Ties are the owner's call: add rulings as \"<week>\": \"<manager id who goes OUT>\" (for a tied cut, or the loser of a tied semifinal/final).",
+  "seasons": {
+    "2026-2027": {
+      "start_week": 4,
+      "last_cut_week": 11,
+      "semis_week": 12,
+      "final_week": 13,
+      "rulings": {}
+    }
+  }
+}

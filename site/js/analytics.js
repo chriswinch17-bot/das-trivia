@@ -684,6 +684,7 @@
     if (tab === "power") flash($(`pr-${item}`));
     if (tab === "picks") flash($(`pk-${item}`));
     if (tab === "trophies") flash($(`tc-${item}`));
+    if (tab === "cup") flash($(`cup-${item}`));
     if (tab === "recap") {
       const i = (data.recaps || []).findIndex((r) => String(r.week) === String(item));
       if (i >= 0) { recapWeek = i; setupRecap(); flash($(`rc-${item}`)); }
@@ -786,6 +787,16 @@
       return { kicker: `Weekly Recap · week ${r.week}`, title: r.headline,
         lines: r.awards.slice(0, 5).map((a) => `${a.icon} ${short[a.key] || a.title}: ${nameOf(a.manager)}${a.player ? ` (${a.player})` : a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}`),
         take: (r.awards.find((a) => a.key === "bum") || r.awards[0]).line, link: itemLink("recap", String(r.week)) };
+    }
+    if (kind === "cup") {
+      const C = data.cup, B = C.bracket;
+      const alive = C.teams.filter((t) => t.alive);
+      const last = C.cuts[C.cuts.length - 1];
+      return { kicker: `Das Cup · after week ${C.through_week}`, title: B.champion ? `${nameOf(B.champion)} wins the Das Cup` : "Das Cup: who's still alive",
+        big: B.champion ? "🏆" : `${alive.length} LEFT`, bigLabel: B.champion ? "" : C.cuts_left ? `${C.cuts_left} cuts to the Final Four` : "Final Four",
+        lines: [`Alive: ${alive.map((t) => t.name).join(", ")}`,
+          ...C.cuts.slice().reverse().slice(0, 4).map((c) => `❌ Wk ${c.week}: ${nameOf(c.out)} (${cupPts(c.pts)}, missed by ${cupPts(c.margin)})`)],
+        take: last ? last.line : "The Cup is coming.", link: itemLink("cup", String(C.through_week)) };
     }
     if (kind === "trophies") {
       const sh = data.trophies.shelves.find((x) => x.manager === item);
@@ -1098,8 +1109,139 @@
     }).join("");
   }
 
+  /* ---------- Das Cup: in-season survival tournament (scripts/analytics_cup.py, rules in data/das_cup.json) ---------- */
+  let cupLive = null;   // {week, scores: {manager: points}} while a Cup week is being played, from Sleeper
+  async function loadCupLive(C) {
+    await loadState();
+    const wk = sleeperState && Number(sleeperState.week);
+    if (!wk || wk <= C.through_week || wk < C.start_week || wk > C.final_week || !data.odds || !data.odds.league_id) return;
+    try {
+      const r = await fetch(`https://api.sleeper.app/v1/league/${data.odds.league_id}/matchups/${wk}`, { cache: "no-store" });
+      if (!r.ok) return;
+      const rows = await r.json();
+      const scores = Object.fromEntries(rows.map((e) => [data.odds.roster_manager[String(e.roster_id)], e.points || 0]));
+      cupLive = { week: wk, scores, waiting: !Object.values(scores).some((x) => x > 0) };
+    } catch (e) { /* no live block; the rest of the page still works */ }
+  }
+
+  const cupName = (m) => `${esc(teamOf(m) || nameOf(m))} <span class="pr-mgr">(${esc(nameOf(m))})</span>`;
+  const cupPts = (x) => (x == null ? "–" : (Math.round(x * 10) / 10).toString());
+
+  async function setupCup() {
+    const C = data.cup;
+    const box = $("cup-body");
+    if (!C) { box.innerHTML = '<p class="an-note">No Das Cup this season.</p>'; return; }
+    const draw = () => { box.innerHTML = cupHTML(C); };
+    draw();
+    await loadCupLive(C);
+    if (cupLive) draw();
+  }
+
+  function cupHTML(C) {
+    const left = C.alive.length;
+    const B = C.bracket;
+    const status = B.champion ? `🏆 ${esc(nameOf(B.champion))} won the Das Cup`
+      : C.stage === "final" ? `Final: week ${C.final_week}`
+      : C.stage === "semis" ? `Final Four: semifinals in week ${C.semis_week}, final in week ${C.final_week}`
+      : C.stage === "upcoming" ? `Starts week ${C.start_week}`
+      : `${left} teams alive · ${C.cuts_left} more cut${C.cuts_left === 1 ? "" : "s"} until the Final Four`;
+
+    // week-by-week road: every cut week, then the semis and the final
+    const road = [];
+    for (let w = C.start_week; w <= C.final_week; w++) {
+      const cut = C.cuts.find((c) => c.week === w);
+      const live = cupLive && cupLive.week === w && !cupLive.waiting;
+      const now = cupLive && cupLive.week === w;
+      let label, cls;
+      if (w <= C.last_cut_week) {
+        label = cut ? `<i>❌</i>${esc(nameOf(cut.out))}` : live ? "🔴 LIVE" : now ? "this week" : w === C.next_cut ? "next cut" : "cut";
+        cls = cut ? "done" : live ? "live" : now ? "now" : "";
+      } else {
+        label = w === C.semis_week ? "Semis" : "Final";
+        cls = (w === C.semis_week && B.semis.length && B.semis.every((g) => g.winner)) || (w === C.final_week && B.champion) ? "done ko" : live ? "live ko" : "ko";
+      }
+      road.push(`<li class="${cls}"><small>Wk ${w}</small><span>${label}</span></li>`);
+    }
+
+    // live chopping block during a cut week
+    let liveBlock = "";
+    if (cupLive && cupLive.waiting) {
+      liveBlock = `<div class="cup-live waiting"><span class="live-dot"></span> Week ${cupLive.week} is up next. The live chopping block shows up here once games tip off.</div>`;
+    } else if (cupLive && cupLive.week <= C.last_cut_week && !C.pending) {
+      const order = C.alive.map((m) => [m, cupLive.scores[m] || 0]).sort((a, b) => a[1] - b[1]);
+      const share = weekPlayed(cupLive.week);
+      const gap = order.length > 1 ? order[1][1] - order[0][1] : 0;
+      liveBlock = `<div class="cup-live">
+        <div class="cup-live-head"><span class="live-dot"></span><b>Week ${cupLive.week} chopping block</b>
+          <small>${share != null ? `${Math.round(share * 100)}% of the week played · ` : ""}live from Sleeper, lock-ins still changing</small></div>
+        <ol>${order.map(([m, p], i) => `<li class="${i === 0 ? "axe" : ""}${m === me ? " me" : ""}">
+          <span class="cup-rank">${i === 0 ? "🪓" : order.length - i}</span><span class="cup-who">${cupName(m)}</span>
+          <b>${cupPts(p)}</b>${i === 0 ? `<em>going home right now${gap ? ` · ${cupPts(gap)} behind ${esc(nameOf(order[1][0]))}` : ""}</em>` : ""}</li>`).join("")}</ol></div>`;
+    }
+
+    const pending = C.pending ? `<p class="cup-pending">⚖️ Week ${C.pending.week}: ${C.pending.teams.map(nameOf).join(" and ")} tied for the lowest score (${cupPts(C.pending.pts)}).
+      The commissioner decides who goes home. The Cup is paused until then.</p>` : "";
+
+    // the Final Four: real seeds once the cuts are over, otherwise "if it ended today"
+    const seeds = B.seeds.length ? B.seeds
+      : C.teams.filter((t) => t.alive).sort((a, b) => b.total - a.total).slice(0, 4).map((t, i) => ({ seed: i + 1, manager: t.manager, total: t.total }));
+    const seedOf = (m) => (seeds.find((s) => s.manager === m) || {}).seed;
+    const slot = (m, pts, won, w) => {
+      if (!m) return `<div class="bk-slot tbd"><span>?</span></div>`;
+      const live = pts == null && cupLive && cupLive.week === w && !cupLive.waiting ? cupLive.scores[m] : null;
+      return `<div class="bk-slot${won === true ? " win" : won === false ? " lose" : ""}${m === me ? " me" : ""}">
+        <i>${seedOf(m) || ""}</i><span>${esc(nameOf(m))}</span><b>${pts != null ? cupPts(pts) : live != null ? `${cupPts(live)}<sup>LIVE</sup>` : ""}</b></div>`;
+    };
+    const game = (g, a, b, w) => `<div class="bk-game">${slot(a, g && g.a_pts, g && g.winner ? g.winner === a : null, w)}${slot(b, g && g.b_pts, g && g.winner ? g.winner === b : null, w)}</div>`;
+    const s1 = B.semis[0], s2 = B.semis[1], F = B.final;
+    const proj = !B.seeds.length;
+    const bracket = `<div class="cup-bracket${proj ? " proj" : ""}">
+      <h3 class="cup-h">Final Four${proj ? ' <small>if the cuts ended today (seeded by Cup points)</small>' : ""}</h3>
+      <div class="bk">
+        <div class="bk-col"><small>Semis · week ${C.semis_week}</small>
+          ${game(s1, s1 ? s1.a : seeds[0] && seeds[0].manager, s1 ? s1.b : seeds[3] && seeds[3].manager, C.semis_week)}
+          ${game(s2, s2 ? s2.a : seeds[1] && seeds[1].manager, s2 ? s2.b : seeds[2] && seeds[2].manager, C.semis_week)}</div>
+        <div class="bk-col"><small>Final · week ${C.final_week}</small>${game(F, F ? F.a : s1 && s1.winner, F ? F.b : s2 && s2.winner, C.final_week)}</div>
+        <div class="bk-col bk-champ"><small>Champion</small>${cupSVG("gold", "star", "CUP", "bk-cup")}
+          <span>${B.champion ? esc(nameOf(B.champion)) : "?"}</span></div>
+      </div></div>`;
+
+    // survivors board: alive teams glowing, eliminated ones crossed out
+    const tiles = C.teams.map((t) => `<div class="cup-tile${t.alive ? " alive" : " out"}${t.manager === me ? " me" : ""}">
+        ${t.alive ? "" : `<span class="cup-x">OUT · WK ${t.out_week}</span>`}
+        <b>${esc(t.team)}</b><small>${esc(t.name)}</small>
+        <div class="cup-tile-nums"><span><em>${cupPts(t.total)}</em>Cup pts</span><span><em>${cupPts(t.avg)}</em>per week</span></div>
+        <p>${t.alive ? (t.closest != null ? `😰 Closest call: survived by ${cupPts(t.closest)}` : "😎 Never in danger")
+          : `Went home with ${cupPts(t.out_pts)}`}${t.best ? ` · best ${cupPts(t.best.pts)} (wk ${t.best.week})` : ""}</p></div>`).join("");
+
+    // elimination log, newest first
+    const log = C.cuts.slice().reverse().map((c) => `<article class="cup-cut" id="cup-${c.week}">
+        <header><span class="cup-wk">WEEK ${c.week}</span><span class="cup-left">${c.alive_before} → ${c.alive_before - 1} left</span></header>
+        <div class="cup-out"><span>❌ ${cupName(c.out)}</span><b>${c.estimated ? "≈" : ""}${cupPts(c.pts)}</b></div>
+        <div class="cup-safe"><span>Next lowest: ${cupName(c.next)}</span><b>${cupPts(c.next_pts)} <small>(+${cupPts(c.margin)})</small></b></div>
+        ${c.tie ? '<p class="cup-ruling">⚖️ Tied for lowest; commissioner\'s ruling.</p>' : ""}
+        <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span>${esc(c.line)}</p>
+        <details><summary>Every Cup score that week</summary><ol class="cup-scores">${c.scores.map((x) =>
+          `<li class="${x.manager === c.out ? "axe" : ""}${x.manager === me ? " me" : ""}"><span>${esc(nameOf(x.manager))}</span><b>${cupPts(x.pts)}</b></li>`).join("")}</ol></details>
+      </article>`).join("");
+
+    return `<div class="cup-hero">
+        <div class="cup-hero-top"><span class="cup-flame" aria-hidden="true">🔥</span>
+          <div><p class="cup-eyebrow">${esc(C.season)} · in-season tournament</p><h2 class="cup-title">DAS CUP</h2></div>
+          <button type="button" class="share-btn" data-share="cup|${C.through_week}" aria-label="Share the Das Cup standings">📤</button></div>
+        <p class="cup-status">${status}</p>
+        <p class="cup-rules">Weeks ${C.start_week}–${C.last_cut_week}: the lowest score among the teams still alive goes home.
+          Weeks ${C.semis_week}–${C.final_week}: Final Four, head to head, seeded by Cup points (#1 v #4, #2 v #3).</p>
+        <ol class="cup-road">${road.join("")}</ol>
+      </div>
+      ${pending}${liveBlock}${bracket}
+      <h3 class="cup-h">Survivors</h3><div class="cup-board">${tiles}</div>
+      ${log ? `<h3 class="cup-h">Elimination log</h3>${log}` : ""}
+      <p class="an-note">Scores are each team's official weekly score from Sleeper. Updated every night.</p>`;
+  }
+
   /* ---------- tabs ---------- */
-  const TABS = ["power", "recap", "seasons", "trades", "managers", "trophies", "rivals", "picks", "odds", "lockin", "ask"];
+  const TABS = ["power", "cup", "recap", "seasons", "trades", "managers", "trophies", "rivals", "picks", "odds", "lockin", "ask"];
   function openTab(name) {
     if (!TABS.includes(name)) name = "power";
     for (const b of $("an-tabs").querySelectorAll("button")) {
@@ -1304,6 +1446,7 @@
     setupLockin();
     setupRecap();
     setupTrophies();
+    setupCup();
     $("ask-form").onsubmit = (event) => {   // the owner's joke: every question hits the paywall
       event.preventDefault();
       openTab("ask");

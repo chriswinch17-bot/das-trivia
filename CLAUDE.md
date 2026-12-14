@@ -146,6 +146,15 @@ The owner has essentially no coding or web development experience.
   Copy text.
   **Ask EquipoGPT** tab (`tab=ask`) is the owner's joke: a blurred fake chat whose every question hits a paywall
   ("EquipoGPT Pro, $99.99/month, reach out to Co-Founder Jacobo at 305-JACOBO"). No AI, nothing sold or collected.
+- **Das Cup** (`tab=cup`, red tab right after Power Rankings, `scripts/analytics_cup.py`; owner, 2026-12-14): the league's
+  in-season survival tournament. Rules in `data/das_cup.json` (per season, edit by hand): weeks 4-11 the lowest official
+  weekly score among teams still alive is eliminated; the last 4 make the Final Four, seeded by total Cup points (weeks
+  4-11), #1 v #4 and #2 v #3 on week 12 scores, winners meet on week 13 scores (owner chose this seeding). Ties at the
+  bottom (or in a semi/final) are NOT guessed: the Cup pauses with a notice until the owner's ruling is added to
+  `rulings` ("<week>": "<manager who goes OUT>"). Owner's check: week 4 = Joey out with 352. Page: week-by-week road,
+  live "chopping block" during a cut week (Sleeper live scores in the browser; says games are still being locked),
+  Final Four bracket ("if the cuts ended today" until week 11 is done), Survivors board, elimination log with an
+  EquipoGPT line per cut (no line repeats in a season), share card. Tests: `DasCup` in tests/test_analytics.py.
 - **Weekly Recap** (`tab=recap`, `scripts/analytics_recap.py` build_recaps; owner, 2026-12-07: "cut throat and outright
   disrespectful", or glaze whoever earned it, in EquipoGPT's own voice): one recap per finished week of the current season,
   newest first. Headline, awards (Manager/Bum of the week, Robbed, Luckiest win, Upset, Nail-biter, Blowout, Carry job,
@@ -154,7 +163,7 @@ The owner has essentially no coding or web development experience.
 - **Trophy Case** (`tab=trophies`, build_trophies): a shelf per manager worked out from seasons.json (dynasty-era titles,
   runner-up, 3rd place, #1 seeds, and an ugly 'Duki Cup' for each finished season's last place (owner, 2026-12-07)) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
   extras live in `data/trophies_custom.json` (edit by hand): Winch's three pre-dynasty titles (2022, 2023, 2023 baseball)
-  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Recap and Trophy Case tab buttons carry a red NEW tag (`.new-tag` in index.html); remove it once they're not new.
+  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Das Cup, Recap and Trophy Case tab buttons carry a NEW tag (`.new-tag` in index.html); remove it once they're not new.
 - **Lock-in Report** (Analytics `tab=lockin`, `scripts/analytics_lockin.py`): per manager, points a week gained by
   locking good games (locked score minus the player's average game that week, over the 10 starters) and best-game rate.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per
