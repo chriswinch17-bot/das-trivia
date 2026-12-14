@@ -33224,86 +33224,590 @@
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "8-15",
+   "on_court": [
+    "2275",
+    "1535",
+    "2285",
+    "4743",
+    "4871"
+   ],
+   "points": 105,
+   "record": "8-16",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 29,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 26,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 22,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 28,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2275",
+    "1535",
+    "2285",
+    "4743",
+    "4871"
+   ],
    "team": "BKN"
   },
   "week": 8,
   "game_id": "1393723972192829440",
   "away": {
-   "record": "16-8",
+   "on_court": [
+    "4752",
+    "1200",
+    "1830",
+    "2721",
+    "2329"
+   ],
+   "points": 115,
+   "record": "18-8",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 23,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 24,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 44,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 24,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2412",
+    "2608",
+    "1887",
+    "1822",
+    "1830"
+   ],
    "team": "BOS"
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "12-12",
+   "on_court": [
+    "2772",
+    "2713",
+    "1801",
+    "1946",
+    "1957"
+   ],
+   "points": 116,
+   "record": "13-12",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 27,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 32,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 26,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 31,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2772",
+    "4888",
+    "2713",
+    "1801",
+    "1957"
+   ],
    "team": "OKC"
   },
   "week": 8,
   "game_id": "1393723973597921280",
   "away": {
-   "record": "10-13",
+   "on_court": [
+    "2289",
+    "2723",
+    "2831",
+    "2157",
+    "1718"
+   ],
+   "points": 110,
+   "record": "10-14",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 26,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 28,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 34,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 22,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2289",
+    "2723",
+    "2001",
+    "2157",
+    "1718"
+   ],
    "team": "TOR"
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "9-15",
+   "on_court": [
+    "2461",
+    "1697",
+    "1716",
+    "1604",
+    "2144"
+   ],
+   "points": 122,
+   "record": "10-15",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 23,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 41,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 29,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 29,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2461",
+    "4896",
+    "1697",
+    "1716",
+    "2144"
+   ],
    "team": "IND"
   },
   "week": 8,
   "game_id": "1393723973639864320",
   "away": {
-   "record": "15-8",
+   "on_court": [
+    "2867",
+    "4867",
+    "2836",
+    "4776",
+    "2780"
+   ],
+   "points": 108,
+   "record": "15-9",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 24,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 29,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 28,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 27,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2566",
+    "1961",
+    "1809",
+    "2125",
+    "2776"
+   ],
    "team": "DET"
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "9-14",
+   "on_court": [
+    "2032",
+    "2145",
+    "2313",
+    "2120",
+    "2835"
+   ],
+   "points": 115,
+   "record": "10-14",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 25,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 30,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 35,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 25,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2313",
+    "2156",
+    "1707",
+    "2120",
+    "2835"
+   ],
    "team": "CHI"
   },
   "week": 8,
   "game_id": "1393723974927515648",
   "away": {
-   "record": "19-5",
+   "on_court": [
+    "2445",
+    "1717",
+    "2308",
+    "1433",
+    "2574"
+   ],
+   "points": 107,
+   "record": "19-6",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 29,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 24,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 36,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 18,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2445",
+    "1717",
+    "2308",
+    "1433",
+    "2574"
+   ],
    "team": "HOU"
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "20-5",
+   "on_court": [
+    "4908",
+    "4753",
+    "2577",
+    "2722",
+    "2146"
+   ],
+   "points": 111,
+   "record": "21-6",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 15,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 29,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 26,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 27,
+     "sequence": 4,
+     "type": "quarter"
+    },
+    {
+     "number": 1,
+     "points": 14,
+     "sequence": 5,
+     "type": "overtime"
+    }
+   ],
+   "starters": [
+    "2577",
+    "1092",
+    "2722",
+    "2494",
+    "2146"
+   ],
    "team": "SAS"
   },
   "week": 8,
   "game_id": "1393723975263059968",
   "away": {
-   "record": "5-18",
+   "on_court": [
+    "2020",
+    "1698",
+    "2007",
+    "1178",
+    "1999"
+   ],
+   "points": 106,
+   "record": "5-19",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 36,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 26,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 15,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 20,
+     "sequence": 4,
+     "type": "quarter"
+    },
+    {
+     "number": 1,
+     "points": 9,
+     "sequence": 5,
+     "type": "overtime"
+    }
+   ],
+   "starters": [
+    "1736",
+    "2020",
+    "1698",
+    "2007",
+    "1178"
+   ],
    "team": "LAC"
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-13",
   "home": {
-   "record": "3-20",
+   "on_court": [
+    "2050",
+    "4921",
+    "1526",
+    "4891",
+    "4793"
+   ],
+   "points": 110,
+   "record": "3-21",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 27,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 27,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 24,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 32,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "1739",
+    "2050",
+    "2644",
+    "1526",
+    "4891"
+   ],
    "team": "SAC"
   },
   "week": 8,
   "game_id": "1393723976533934080",
   "away": {
-   "record": "7-18",
+   "on_court": [
+    "4750",
+    "1988",
+    "2054",
+    "2286",
+    "4751"
+   ],
+   "points": 122,
+   "record": "8-18",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 27,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 41,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 24,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 30,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "4750",
+    "1988",
+    "2054",
+    "2720",
+    "2309"
+   ],
    "team": "NOP"
   }
  },
@@ -35263,13 +35767,13 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 9,
   "game_id": "1393723978190684160",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -35283,7 +35787,7 @@
   "week": 9,
   "game_id": "1393723978194878465",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -35291,7 +35795,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 9,
@@ -35333,7 +35837,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 9,
@@ -35347,7 +35851,7 @@
   "status": "pre_game",
   "date": "2026-12-14",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 9,
@@ -35395,7 +35899,7 @@
   "week": 9,
   "game_id": "1393723985522327552",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -35409,7 +35913,7 @@
   "week": 9,
   "game_id": "1393723987451707392",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -35437,7 +35941,7 @@
   "week": 9,
   "game_id": "1393723989406253056",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -35445,7 +35949,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 9,
@@ -35473,7 +35977,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 9,
@@ -35487,7 +35991,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 9,
@@ -35501,7 +36005,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 9,
@@ -35515,13 +36019,13 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 9,
   "game_id": "1393723994246479872",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -35529,7 +36033,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 9,
@@ -35543,13 +36047,13 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 9,
   "game_id": "1393723996213608448",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -35571,7 +36075,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 9,
@@ -35585,7 +36089,7 @@
   "status": "pre_game",
   "date": "2026-12-16",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 9,
@@ -35613,7 +36117,7 @@
   "status": "pre_game",
   "date": "2026-12-17",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 9,
@@ -35675,7 +36179,7 @@
   "week": 9,
   "game_id": "1393724002421178368",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -35689,7 +36193,7 @@
   "week": 9,
   "game_id": "1393724004249894912",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -35697,7 +36201,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 9,
@@ -35711,7 +36215,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 9,
@@ -35725,7 +36229,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 9,
@@ -35739,7 +36243,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 9,
@@ -35753,13 +36257,13 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 9,
   "game_id": "1393724008863629312",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -35787,7 +36291,7 @@
   "week": 9,
   "game_id": "1393724010944004096",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -35809,13 +36313,13 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 9,
   "game_id": "1393724012722388992",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -35857,7 +36361,7 @@
   "week": 9,
   "game_id": "1393724016019111936",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -35879,7 +36383,7 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 9,
@@ -35893,13 +36397,13 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 9,
   "game_id": "1393724017696833536",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -35941,7 +36445,7 @@
   "week": 9,
   "game_id": "1393724020649623552",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -35955,7 +36459,7 @@
   "week": 9,
   "game_id": "1393724021010333696",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -35963,13 +36467,13 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 9,
   "game_id": "1393724022553837568",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -35991,13 +36495,13 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 9,
   "game_id": "1393724024097341440",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -36005,13 +36509,13 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 9,
   "game_id": "1393724024177033216",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -36025,7 +36529,7 @@
   "week": 10,
   "game_id": "1392938578354376704",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -36047,7 +36551,7 @@
   "status": "pre_game",
   "date": "2026-12-25",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 10,
@@ -36067,7 +36571,7 @@
   "week": 10,
   "game_id": "1392938581860814848",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -36109,7 +36613,7 @@
   "week": 10,
   "game_id": "1393724025850560512",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -36137,7 +36641,7 @@
   "week": 10,
   "game_id": "1393724027150794752",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -36145,7 +36649,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 10,
@@ -36173,7 +36677,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 10,
@@ -36187,7 +36691,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 10,
@@ -36207,7 +36711,7 @@
   "week": 10,
   "game_id": "1393724031848415232",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -36215,7 +36719,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 10,
@@ -36235,7 +36739,7 @@
   "week": 10,
   "game_id": "1393724033450639360",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -36243,13 +36747,13 @@
   "status": "pre_game",
   "date": "2026-12-22",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 10,
   "game_id": "1393724033463222272",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -36277,7 +36781,7 @@
   "week": 10,
   "game_id": "1393724036168548352",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -36319,7 +36823,7 @@
   "week": 10,
   "game_id": "1393724040140554240",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -36327,13 +36831,13 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 10,
   "game_id": "1393724040144748545",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -36355,7 +36859,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 10,
@@ -36375,7 +36879,7 @@
   "week": 10,
   "game_id": "1393724042803937280",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -36383,13 +36887,13 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 10,
   "game_id": "1393724043378556928",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -36417,7 +36921,7 @@
   "week": 10,
   "game_id": "1393724044699762688",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -36431,7 +36935,7 @@
   "week": 10,
   "game_id": "1393724046016774144",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -36453,7 +36957,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 10,
@@ -36467,7 +36971,7 @@
   "status": "pre_game",
   "date": "2026-12-23",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 10,
@@ -36515,7 +37019,7 @@
   "week": 10,
   "game_id": "1393724052731854848",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -36523,13 +37027,13 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 10,
   "game_id": "1393724053969174528",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -36543,7 +37047,7 @@
   "week": 10,
   "game_id": "1393724053973368833",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -36565,13 +37069,13 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 10,
   "game_id": "1393724055802085376",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -36579,7 +37083,7 @@
   "status": "pre_game",
   "date": "2026-12-26",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 10,
@@ -36593,13 +37097,13 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 10,
   "game_id": "1393724058037649408",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -36607,7 +37111,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 10,
@@ -36655,7 +37159,7 @@
   "week": 10,
   "game_id": "1393724060910747648",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -36677,7 +37181,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 10,
@@ -36691,7 +37195,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 10,
@@ -36711,7 +37215,7 @@
   "week": 10,
   "game_id": "1393724063897092096",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -36747,7 +37251,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 10,
@@ -36761,13 +37265,13 @@
   "status": "pre_game",
   "date": "2026-12-28",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 11,
   "game_id": "1393724067118317568",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -36775,7 +37279,7 @@
   "status": "pre_game",
   "date": "2026-12-28",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 11,
@@ -36803,13 +37307,13 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 11,
   "game_id": "1393724070482149376",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -36851,7 +37355,7 @@
   "week": 11,
   "game_id": "1393724071912407040",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -36879,7 +37383,7 @@
   "week": 11,
   "game_id": "1393724073372024832",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -36887,7 +37391,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 11,
@@ -36901,7 +37405,7 @@
   "status": "pre_game",
   "date": "2026-12-29",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 11,
@@ -36921,7 +37425,7 @@
   "week": 11,
   "game_id": "1393724076358369280",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -36935,7 +37439,7 @@
   "week": 11,
   "game_id": "1393724076442255360",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -36943,13 +37447,13 @@
   "status": "pre_game",
   "date": "2026-12-30",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 11,
   "game_id": "1393724077847347200",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -36957,7 +37461,7 @@
   "status": "pre_game",
   "date": "2026-12-30",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 11,
@@ -36971,13 +37475,13 @@
   "status": "pre_game",
   "date": "2026-12-30",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 11,
   "game_id": "1393724080082911232",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -37019,7 +37523,7 @@
   "week": 11,
   "game_id": "1393724081592860672",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -37033,7 +37537,7 @@
   "week": 11,
   "game_id": "1393724082884706304",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -37047,7 +37551,7 @@
   "week": 11,
   "game_id": "1393724083002146816",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -37069,7 +37573,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 11,
@@ -37083,13 +37587,13 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 11,
   "game_id": "1393724085741027328",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -37111,7 +37615,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 11,
@@ -37125,7 +37629,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 11,
@@ -37159,7 +37663,7 @@
   "week": 11,
   "game_id": "1393724088890949632",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -37167,13 +37671,13 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 11,
   "game_id": "1393724090178600960",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -37181,7 +37685,7 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 11,
@@ -37209,7 +37713,7 @@
   "status": "pre_game",
   "date": "2027-01-01",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 11,
@@ -37243,7 +37747,7 @@
   "week": 11,
   "game_id": "1393724093374660608",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -37265,7 +37769,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 11,
@@ -37279,7 +37783,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 11,
@@ -37307,7 +37811,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 11,
@@ -37321,7 +37825,7 @@
   "status": "pre_game",
   "date": "2027-01-02",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 11,
@@ -37341,7 +37845,7 @@
   "week": 11,
   "game_id": "1393724100093935616",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -37355,7 +37859,7 @@
   "week": 11,
   "game_id": "1393724100421091328",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -37369,7 +37873,7 @@
   "week": 11,
   "game_id": "1393724101960400896",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -37383,7 +37887,7 @@
   "week": 11,
   "game_id": "1393724101972983808",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -37419,7 +37923,7 @@
   "status": "pre_game",
   "date": "2027-01-03",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 11,
@@ -37433,7 +37937,7 @@
   "status": "pre_game",
   "date": "2027-01-03",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 11,
@@ -37453,7 +37957,7 @@
   "week": 11,
   "game_id": "1393724106649632768",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -37467,7 +37971,7 @@
   "week": 11,
   "game_id": "1393724106666409984",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -37475,13 +37979,13 @@
   "status": "pre_game",
   "date": "2027-01-03",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 11,
   "game_id": "1393724108730007552",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -37489,13 +37993,13 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 12,
   "game_id": "1393724108855836672",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -37517,7 +38021,7 @@
   "status": "pre_game",
   "date": "2027-01-04",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 12,
@@ -37537,7 +38041,7 @@
   "week": 12,
   "game_id": "1393724111628271616",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -37551,7 +38055,7 @@
   "week": 12,
   "game_id": "1393724111754100736",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -37607,7 +38111,7 @@
   "week": 12,
   "game_id": "1393724114685919232",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -37621,7 +38125,7 @@
   "week": 12,
   "game_id": "1393724116485275648",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -37643,7 +38147,7 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 12,
@@ -37657,7 +38161,7 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 12,
@@ -37671,13 +38175,13 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 12,
   "game_id": "1393724119932993536",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -37699,7 +38203,7 @@
   "status": "pre_game",
   "date": "2027-01-06",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 12,
@@ -37719,7 +38223,7 @@
   "week": 12,
   "game_id": "1393724121371639808",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -37727,7 +38231,7 @@
   "status": "pre_game",
   "date": "2027-01-06",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 12,
@@ -37741,13 +38245,13 @@
   "status": "pre_game",
   "date": "2027-01-06",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 12,
   "game_id": "1393724123598815232",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -37789,7 +38293,7 @@
   "week": 12,
   "game_id": "1393724127793119232",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -37817,7 +38321,7 @@
   "week": 12,
   "game_id": "1393724129139490816",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -37825,7 +38329,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 12,
@@ -37839,7 +38343,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 12,
@@ -37859,7 +38363,7 @@
   "week": 12,
   "game_id": "1393724130938847232",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -37881,7 +38385,7 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 12,
@@ -37901,7 +38405,7 @@
   "week": 12,
   "game_id": "1393724133849694208",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -37909,13 +38413,13 @@
   "status": "pre_game",
   "date": "2027-01-07",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 12,
   "game_id": "1393724134638223360",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -37929,7 +38433,7 @@
   "week": 12,
   "game_id": "1393724136148172800",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -37965,7 +38469,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 12,
@@ -37979,7 +38483,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 12,
@@ -37993,7 +38497,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 12,
@@ -38007,7 +38511,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 12,
@@ -38041,7 +38545,7 @@
   "week": 12,
   "game_id": "1393724142670315520",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -38063,13 +38567,13 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 12,
   "game_id": "1393724144192847872",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -38077,7 +38581,7 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 12,
@@ -38097,7 +38601,7 @@
   "week": 12,
   "game_id": "1393724145585356800",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -38119,13 +38623,13 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 12,
   "game_id": "1393724147011420160",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -38139,7 +38643,7 @@
   "week": 12,
   "game_id": "1393724147451822080",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -38147,7 +38651,7 @@
   "status": "pre_game",
   "date": "2027-01-10",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 12,
@@ -38167,7 +38671,7 @@
   "week": 12,
   "game_id": "1393724149016297472",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -38195,7 +38699,7 @@
   "week": 12,
   "game_id": "1393724150635298816",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -38209,7 +38713,7 @@
   "week": 12,
   "game_id": "1393724152254300160",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -38217,7 +38721,7 @@
   "status": "pre_game",
   "date": "2027-01-10",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 12,
@@ -38231,7 +38735,7 @@
   "status": "pre_game",
   "date": "2027-01-10",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 12,
@@ -38245,13 +38749,13 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 13,
   "game_id": "1393346165566627840",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -38259,13 +38763,13 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 13,
   "game_id": "1393346165616959488",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -38287,13 +38791,13 @@
   "status": "pre_game",
   "date": "2027-01-11",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 13,
   "game_id": "1393724156607987712",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -38301,13 +38805,13 @@
   "status": "pre_game",
   "date": "2027-01-11",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 13,
   "game_id": "1393724156612182016",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -38343,7 +38847,7 @@
   "status": "pre_game",
   "date": "2027-01-11",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 13,
@@ -38363,7 +38867,7 @@
   "week": 13,
   "game_id": "1393724160873594880",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -38385,13 +38889,13 @@
   "status": "pre_game",
   "date": "2027-01-12",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 13,
   "game_id": "1393724163260153856",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -38433,7 +38937,7 @@
   "week": 13,
   "game_id": "1393724166061948928",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -38461,7 +38965,7 @@
   "week": 13,
   "game_id": "1393724167605452800",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -38469,7 +38973,7 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 13,
@@ -38497,7 +39001,7 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 13,
@@ -38511,13 +39015,13 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 13,
   "game_id": "1393724170868621312",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -38525,7 +39029,7 @@
   "status": "pre_game",
   "date": "2027-01-13",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 13,
@@ -38567,7 +39071,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 13,
@@ -38587,7 +39091,7 @@
   "week": 13,
   "game_id": "1393724174660272128",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -38609,7 +39113,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 13,
@@ -38665,13 +39169,13 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 13,
   "game_id": "1393724181543124992",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -38679,7 +39183,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 13,
@@ -38707,7 +39211,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 13,
@@ -38735,7 +39239,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 13,
@@ -38749,7 +39253,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 13,
@@ -38769,7 +39273,7 @@
   "week": 13,
   "game_id": "1393724187197046784",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -38791,7 +39295,7 @@
   "status": "pre_game",
   "date": "2027-01-15",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 13,
@@ -38805,13 +39309,13 @@
   "status": "pre_game",
   "date": "2027-01-16",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 13,
   "game_id": "1393724189910761472",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -38847,13 +39351,13 @@
   "status": "pre_game",
   "date": "2027-01-16",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 13,
   "game_id": "1393724191794003968",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -38881,7 +39385,7 @@
   "week": 13,
   "game_id": "1393724193366867969",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -38889,7 +39393,7 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 13,
@@ -38903,13 +39407,13 @@
   "status": "pre_game",
   "date": "2027-01-17",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 13,
   "game_id": "1393724196160274432",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -38923,7 +39427,7 @@
   "week": 13,
   "game_id": "1393724196177051648",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -38979,7 +39483,7 @@
   "week": 14,
   "game_id": "1393346167177240576",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -39021,7 +39525,7 @@
   "week": 14,
   "game_id": "1393346169203089408",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -39035,7 +39539,7 @@
   "week": 14,
   "game_id": "1393724199847067648",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -39049,7 +39553,7 @@
   "week": 14,
   "game_id": "1393724201440903168",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -39057,7 +39561,7 @@
   "status": "pre_game",
   "date": "2027-01-18",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 14,
@@ -39077,7 +39581,7 @@
   "week": 14,
   "game_id": "1393724202976018433",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -39099,13 +39603,13 @@
   "status": "pre_game",
   "date": "2027-01-19",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 14,
   "game_id": "1393724204360138752",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -39141,7 +39645,7 @@
   "status": "pre_game",
   "date": "2027-01-19",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 14,
@@ -39183,13 +39687,13 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 14,
   "game_id": "1393724209925980160",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -39197,13 +39701,13 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 14,
   "game_id": "1393724210068586496",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -39217,7 +39721,7 @@
   "week": 14,
   "game_id": "1393724211339460608",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -39225,13 +39729,13 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 14,
   "game_id": "1393724211427540992",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -39245,7 +39749,7 @@
   "week": 14,
   "game_id": "1393724213403058176",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -39259,7 +39763,7 @@
   "week": 14,
   "game_id": "1393724213545664512",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -39281,7 +39785,7 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 14,
@@ -39295,7 +39799,7 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 14,
@@ -39309,7 +39813,7 @@
   "status": "pre_game",
   "date": "2027-01-21",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 14,
@@ -39323,7 +39827,7 @@
   "status": "pre_game",
   "date": "2027-01-21",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 14,
@@ -39371,7 +39875,7 @@
   "week": 14,
   "game_id": "1393724221263183872",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -39407,13 +39911,13 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 14,
   "game_id": "1393724224320831488",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -39421,7 +39925,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 14,
@@ -39435,7 +39939,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 14,
@@ -39463,7 +39967,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 14,
@@ -39483,7 +39987,7 @@
   "week": 14,
   "game_id": "1393724228326391808",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -39491,7 +39995,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 14,
@@ -39519,7 +40023,7 @@
   "status": "pre_game",
   "date": "2027-01-23",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 14,
@@ -39533,13 +40037,13 @@
   "status": "pre_game",
   "date": "2027-01-23",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 14,
   "game_id": "1393724231472119808",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -39547,7 +40051,7 @@
   "status": "pre_game",
   "date": "2027-01-23",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 14,
@@ -39603,7 +40107,7 @@
   "status": "pre_game",
   "date": "2027-01-24",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 14,
@@ -39631,7 +40135,7 @@
   "status": "pre_game",
   "date": "2027-01-24",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 14,
@@ -39665,7 +40169,7 @@
   "week": 14,
   "game_id": "1393724241664278528",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -39679,7 +40183,7 @@
   "week": 14,
   "game_id": "1393724241702027266",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -39693,7 +40197,7 @@
   "week": 14,
   "game_id": "1393724244273135617",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -39707,7 +40211,7 @@
   "week": 15,
   "game_id": "1393724244273135616",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -39715,13 +40219,13 @@
   "status": "pre_game",
   "date": "2027-01-25",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 15,
   "game_id": "1393724246630334464",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -39743,7 +40247,7 @@
   "status": "pre_game",
   "date": "2027-01-25",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 15,
@@ -39771,7 +40275,7 @@
   "status": "pre_game",
   "date": "2027-01-25",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 15,
@@ -39785,7 +40289,7 @@
   "status": "pre_game",
   "date": "2027-01-25",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 15,
@@ -39805,7 +40309,7 @@
   "week": 15,
   "game_id": "1393724252003237888",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -39813,13 +40317,13 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 15,
   "game_id": "1393724252020015104",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -39827,7 +40331,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 15,
@@ -39855,13 +40359,13 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 15,
   "game_id": "1393724255631310848",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -39889,7 +40393,7 @@
   "week": 15,
   "game_id": "1393724257455833088",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -39917,7 +40421,7 @@
   "week": 15,
   "game_id": "1393724259083223040",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -39931,7 +40435,7 @@
   "week": 15,
   "game_id": "1393724259154526208",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -39939,7 +40443,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 15,
@@ -39953,13 +40457,13 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 15,
   "game_id": "1393724261805326336",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -39967,7 +40471,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 15,
@@ -39981,7 +40485,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 15,
@@ -39995,13 +40499,13 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 15,
   "game_id": "1393724265089466368",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -40051,7 +40555,7 @@
   "status": "pre_game",
   "date": "2027-01-28",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 15,
@@ -40071,7 +40575,7 @@
   "week": 15,
   "game_id": "1393724269283770368",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -40085,7 +40589,7 @@
   "week": 15,
   "game_id": "1393724270852440064",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -40093,7 +40597,7 @@
   "status": "pre_game",
   "date": "2027-01-28",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 15,
@@ -40107,7 +40611,7 @@
   "status": "pre_game",
   "date": "2027-01-28",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 15,
@@ -40149,7 +40653,7 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 15,
@@ -40163,7 +40667,7 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 15,
@@ -40177,13 +40681,13 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 15,
   "game_id": "1393724276758020096",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -40197,7 +40701,7 @@
   "week": 15,
   "game_id": "1393724278179889152",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -40205,7 +40709,7 @@
   "status": "pre_game",
   "date": "2027-01-29",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 15,
@@ -40247,7 +40751,7 @@
   "status": "pre_game",
   "date": "2027-01-30",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 15,
@@ -40267,7 +40771,7 @@
   "week": 15,
   "game_id": "1393724282843955200",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -40275,7 +40779,7 @@
   "status": "pre_game",
   "date": "2027-01-30",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 15,
@@ -40295,7 +40799,7 @@
   "week": 15,
   "game_id": "1393724284609757184",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -40331,13 +40835,13 @@
   "status": "pre_game",
   "date": "2027-01-31",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 15,
   "game_id": "1393724288590151680",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -40365,7 +40869,7 @@
   "week": 15,
   "game_id": "1393724290481782784",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -40373,13 +40877,13 @@
   "status": "pre_game",
   "date": "2027-01-31",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 15,
   "game_id": "1393724290628583424",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -40401,13 +40905,13 @@
   "status": "pre_game",
   "date": "2027-01-31",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 15,
   "game_id": "1393724293682036737",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -40449,7 +40953,7 @@
   "week": 15,
   "game_id": "1393724297666625536",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -40477,7 +40981,7 @@
   "week": 16,
   "game_id": "1393724299470176256",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -40485,7 +40989,7 @@
   "status": "pre_game",
   "date": "2027-02-01",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 16,
@@ -40499,7 +41003,7 @@
   "status": "pre_game",
   "date": "2027-02-01",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 16,
@@ -40547,7 +41051,7 @@
   "week": 16,
   "game_id": "1393724302875951104",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -40561,7 +41065,7 @@
   "week": 16,
   "game_id": "1393724304427843584",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -40569,13 +41073,13 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 16,
   "game_id": "1393724304444620800",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -40603,7 +41107,7 @@
   "week": 16,
   "game_id": "1393724306256560128",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -40617,7 +41121,7 @@
   "week": 16,
   "game_id": "1393724308563427328",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -40625,7 +41129,7 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 16,
@@ -40639,13 +41143,13 @@
   "status": "pre_game",
   "date": "2027-02-02",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 16,
   "game_id": "1393724310400532480",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -40667,7 +41171,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 16,
@@ -40681,7 +41185,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 16,
@@ -40723,7 +41227,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 16,
@@ -40737,7 +41241,7 @@
   "status": "pre_game",
   "date": "2027-02-03",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 16,
@@ -40757,7 +41261,7 @@
   "week": 16,
   "game_id": "1393724317891559424",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -40771,7 +41275,7 @@
   "week": 16,
   "game_id": "1393724318139023360",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -40785,7 +41289,7 @@
   "week": 16,
   "game_id": "1393724319539920896",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -40807,7 +41311,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 16,
@@ -40821,7 +41325,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 16,
@@ -40835,13 +41339,13 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 16,
   "game_id": "1393724322614345728",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -40849,7 +41353,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 16,
@@ -40897,7 +41401,7 @@
   "week": 16,
   "game_id": "1393724326481494016",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -40911,7 +41415,7 @@
   "week": 16,
   "game_id": "1393724326858981376",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -40939,7 +41443,7 @@
   "week": 16,
   "game_id": "1393724328666726400",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -40953,7 +41457,7 @@
   "week": 16,
   "game_id": "1393724330034069504",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -40961,13 +41465,13 @@
   "status": "pre_game",
   "date": "2027-02-05",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 16,
   "game_id": "1393724330575134720",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -41017,7 +41521,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 16,
@@ -41045,7 +41549,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 16,
@@ -41059,13 +41563,13 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 16,
   "game_id": "1393724339156680704",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -41073,7 +41577,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 16,
@@ -41087,7 +41591,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 16,
@@ -41101,7 +41605,7 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 16,
@@ -41143,7 +41647,7 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 16,
@@ -41163,7 +41667,7 @@
   "week": 16,
   "game_id": "1393724344940625921",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -41171,7 +41675,7 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 16,
@@ -41191,7 +41695,7 @@
   "week": 16,
   "game_id": "1393724347083915264",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -41199,13 +41703,13 @@
   "status": "pre_game",
   "date": "2027-02-07",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 16,
   "game_id": "1393724348572893184",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -41233,7 +41737,7 @@
   "week": 17,
   "game_id": "1393724350632296448",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -41241,13 +41745,13 @@
   "status": "pre_game",
   "date": "2027-02-08",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 17,
   "game_id": "1393724350661656576",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -41261,7 +41765,7 @@
   "week": 17,
   "game_id": "1393724352108691456",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -41331,7 +41835,7 @@
   "week": 17,
   "game_id": "1393724357301239808",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -41339,7 +41843,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 17,
@@ -41353,7 +41857,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 17,
@@ -41367,7 +41871,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 17,
@@ -41387,7 +41891,7 @@
   "week": 17,
   "game_id": "1393724361105473536",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -41395,7 +41899,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 17,
@@ -41415,7 +41919,7 @@
   "week": 17,
   "game_id": "1393724363022270464",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -41429,7 +41933,7 @@
   "week": 17,
   "game_id": "1393724364586745856",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -41437,13 +41941,13 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 17,
   "game_id": "1393724364666437632",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -41457,7 +41961,7 @@
   "week": 17,
   "game_id": "1393724366050557953",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -41479,7 +41983,7 @@
   "status": "pre_game",
   "date": "2027-02-10",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 17,
@@ -41493,7 +41997,7 @@
   "status": "pre_game",
   "date": "2027-02-10",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 17,
@@ -41527,7 +42031,7 @@
   "week": 17,
   "game_id": "1393724370135810049",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -41541,7 +42045,7 @@
   "week": 17,
   "game_id": "1393724371859668992",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -41563,7 +42067,7 @@
   "status": "pre_game",
   "date": "2027-02-11",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 17,
@@ -41605,13 +42109,13 @@
   "status": "pre_game",
   "date": "2027-02-11",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 17,
   "game_id": "1393724375751983104",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -41625,7 +42129,7 @@
   "week": 17,
   "game_id": "1393724377387761664",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -41633,13 +42137,13 @@
   "status": "pre_game",
   "date": "2027-02-11",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 17,
   "game_id": "1393724377756860416",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -41681,7 +42185,7 @@
   "week": 17,
   "game_id": "1393724380416049152",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -41689,7 +42193,7 @@
   "status": "pre_game",
   "date": "2027-02-12",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 17,
@@ -41709,7 +42213,7 @@
   "week": 17,
   "game_id": "1393724382496423936",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -41717,7 +42221,7 @@
   "status": "pre_game",
   "date": "2027-02-12",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 17,
@@ -41731,13 +42235,13 @@
   "status": "pre_game",
   "date": "2027-02-12",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 17,
   "game_id": "1393724384429998080",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -41759,13 +42263,13 @@
   "status": "pre_game",
   "date": "2027-02-13",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 17,
   "game_id": "1393724385935753216",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -41793,7 +42297,7 @@
   "week": 17,
   "game_id": "1393724387881910272",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -41801,7 +42305,7 @@
   "status": "pre_game",
   "date": "2027-02-13",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 17,
@@ -41821,7 +42325,7 @@
   "week": 17,
   "game_id": "1393724389425414145",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -41849,7 +42353,7 @@
   "week": 17,
   "game_id": "1393724391182827523",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -41871,13 +42375,13 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 17,
   "game_id": "1393724393141567488",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -41891,7 +42395,7 @@
   "week": 17,
   "game_id": "1393724393326116864",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -41913,7 +42417,7 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 17,
@@ -41927,13 +42431,13 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 17,
   "game_id": "1393724396463456256",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -41947,7 +42451,7 @@
   "week": 17,
   "game_id": "1393724396476039168",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -41989,7 +42493,7 @@
   "week": 18,
   "game_id": "1393361260296294400",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -42003,7 +42507,7 @@
   "week": 18,
   "game_id": "1393361260942217216",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -42039,7 +42543,7 @@
   "status": "pre_game",
   "date": "2027-02-15",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 18,
@@ -42059,7 +42563,7 @@
   "week": 18,
   "game_id": "1393724400053780480",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -42087,7 +42591,7 @@
   "week": 18,
   "game_id": "1393724401538564096",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -42101,7 +42605,7 @@
   "week": 18,
   "game_id": "1393724402935267328",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -42115,7 +42619,7 @@
   "week": 18,
   "game_id": "1393724403329531904",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -42129,7 +42633,7 @@
   "week": 18,
   "game_id": "1393724405053390848",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -42137,13 +42641,13 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 18,
   "game_id": "1393724405065973760",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -42151,7 +42655,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 18,
@@ -42221,7 +42725,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 18,
@@ -42241,7 +42745,7 @@
   "week": 18,
   "game_id": "1393724411625865216",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -42263,13 +42767,13 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 18,
   "game_id": "1393724413513302016",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -42283,7 +42787,7 @@
   "week": 18,
   "game_id": "1393724413513302017",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -42291,13 +42795,13 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 18,
   "game_id": "1393724415195217920",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -42305,13 +42809,13 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 18,
   "game_id": "1393724415358795776",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -42325,7 +42829,7 @@
   "week": 18,
   "game_id": "1393724417485307904",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -42339,7 +42843,7 @@
   "week": 18,
   "game_id": "1393724417766326272",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -42353,7 +42857,7 @@
   "week": 18,
   "game_id": "1393724419200778240",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -42367,7 +42871,7 @@
   "week": 18,
   "game_id": "1393724419204972544",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -42375,7 +42879,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 19,
@@ -42395,7 +42899,7 @@
   "week": 19,
   "game_id": "1393724421767692288",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -42417,7 +42921,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 19,
@@ -42437,7 +42941,7 @@
   "week": 19,
   "game_id": "1393724425580314624",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -42445,7 +42949,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 19,
@@ -42459,7 +42963,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 19,
@@ -42487,7 +42991,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 19,
@@ -42515,7 +43019,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 19,
@@ -42529,7 +43033,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 19,
@@ -42543,7 +43047,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 19,
@@ -42563,7 +43067,7 @@
   "week": 19,
   "game_id": "1393724433029398528",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -42571,7 +43075,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 19,
@@ -42627,13 +43131,13 @@
   "status": "pre_game",
   "date": "2027-02-27",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 19,
   "game_id": "1393724437928345600",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -42647,7 +43151,7 @@
   "week": 19,
   "game_id": "1393724438263889920",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -42655,13 +43159,13 @@
   "status": "pre_game",
   "date": "2027-02-27",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 19,
   "game_id": "1393724440193269760",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -42683,7 +43187,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 19,
@@ -42703,7 +43207,7 @@
   "week": 19,
   "game_id": "1393724442634354689",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -42725,13 +43229,13 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 19,
   "game_id": "1393724444672786432",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -42759,7 +43263,7 @@
   "week": 19,
   "game_id": "1393724446405033984",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -42773,7 +43277,7 @@
   "week": 19,
   "game_id": "1393724447801737216",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -42795,7 +43299,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 19,
@@ -42809,7 +43313,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 19,
@@ -42837,13 +43341,13 @@
   "status": "pre_game",
   "date": "2027-03-01",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 20,
   "game_id": "1393724451664691201",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -42851,7 +43355,7 @@
   "status": "pre_game",
   "date": "2027-03-01",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 20,
@@ -42865,7 +43369,7 @@
   "status": "pre_game",
   "date": "2027-03-01",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 20,
@@ -42885,7 +43389,7 @@
   "week": 20,
   "game_id": "1393724455141769216",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -42921,13 +43425,13 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 20,
   "game_id": "1393724457058566144",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -42955,7 +43459,7 @@
   "week": 20,
   "game_id": "1393724458597875712",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -42977,7 +43481,7 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 20,
@@ -42991,7 +43495,7 @@
   "status": "pre_game",
   "date": "2027-03-02",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 20,
@@ -43011,7 +43515,7 @@
   "week": 20,
   "game_id": "1393724462938980352",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -43025,7 +43529,7 @@
   "week": 20,
   "game_id": "1393724464356655104",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -43039,7 +43543,7 @@
   "week": 20,
   "game_id": "1393724464440541184",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -43067,7 +43571,7 @@
   "week": 20,
   "game_id": "1393724466109874176",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -43089,13 +43593,13 @@
   "status": "pre_game",
   "date": "2027-03-03",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 20,
   "game_id": "1393724468219609089",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -43109,7 +43613,7 @@
   "week": 20,
   "game_id": "1393724469628895232",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -43123,7 +43627,7 @@
   "week": 20,
   "game_id": "1393724469654061056",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -43151,7 +43655,7 @@
   "week": 20,
   "game_id": "1393724471298228224",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -43201,13 +43705,13 @@
   "status": "pre_game",
   "date": "2027-03-04",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 20,
   "game_id": "1393724475131822080",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -43229,13 +43733,13 @@
   "status": "pre_game",
   "date": "2027-03-04",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 20,
   "game_id": "1393724477296082944",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -43257,13 +43761,13 @@
   "status": "pre_game",
   "date": "2027-03-05",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 20,
   "game_id": "1393724479493898240",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -43271,7 +43775,7 @@
   "status": "pre_game",
   "date": "2027-03-05",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 20,
@@ -43285,7 +43789,7 @@
   "status": "pre_game",
   "date": "2027-03-05",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 20,
@@ -43313,13 +43817,13 @@
   "status": "pre_game",
   "date": "2027-03-05",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 20,
   "game_id": "1393724484757749760",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -43333,7 +43837,7 @@
   "week": 20,
   "game_id": "1393724486091538432",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -43341,7 +43845,7 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 20,
@@ -43389,7 +43893,7 @@
   "week": 20,
   "game_id": "1393724489593782272",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -43403,7 +43907,7 @@
   "week": 20,
   "game_id": "1393724489631531008",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -43411,13 +43915,13 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 20,
   "game_id": "1393724491783208960",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -43425,7 +43929,7 @@
   "status": "pre_game",
   "date": "2027-03-07",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 20,
@@ -43453,7 +43957,7 @@
   "status": "pre_game",
   "date": "2027-03-07",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 20,
@@ -43467,7 +43971,7 @@
   "status": "pre_game",
   "date": "2027-03-07",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 20,
@@ -43487,7 +43991,7 @@
   "week": 20,
   "game_id": "1393724496157868032",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -43501,7 +44005,7 @@
   "week": 20,
   "game_id": "1393724497441325057",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -43537,7 +44041,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 21,
@@ -43557,7 +44061,7 @@
   "week": 21,
   "game_id": "1393724500868071424",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -43579,7 +44083,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 21,
@@ -43593,7 +44097,7 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 21,
@@ -43607,13 +44111,13 @@
   "status": "pre_game",
   "date": "2027-03-08",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 21,
   "game_id": "1393724505343393792",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -43635,7 +44139,7 @@
   "status": "pre_game",
   "date": "2027-03-09",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 21,
@@ -43649,13 +44153,13 @@
   "status": "pre_game",
   "date": "2027-03-09",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 21,
   "game_id": "1393724507075641344",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -43663,7 +44167,7 @@
   "status": "pre_game",
   "date": "2027-03-09",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 21,
@@ -43691,7 +44195,7 @@
   "status": "pre_game",
   "date": "2027-03-09",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 21,
@@ -43725,7 +44229,7 @@
   "week": 21,
   "game_id": "1393724512184303616",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -43747,13 +44251,13 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 21,
   "game_id": "1393724514520530944",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -43767,7 +44271,7 @@
   "week": 21,
   "game_id": "1393724514545696768",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -43789,7 +44293,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 21,
@@ -43803,7 +44307,7 @@
   "status": "pre_game",
   "date": "2027-03-10",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 21,
@@ -43837,7 +44341,7 @@
   "week": 21,
   "game_id": "1393724520547745792",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -43845,7 +44349,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 21,
@@ -43859,7 +44363,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 21,
@@ -43873,7 +44377,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 21,
@@ -43901,7 +44405,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 21,
@@ -43921,7 +44425,7 @@
   "week": 21,
   "game_id": "1393724525832568832",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -43943,13 +44447,13 @@
   "status": "pre_game",
   "date": "2027-03-12",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 21,
   "game_id": "1393724528110075904",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -43957,7 +44461,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 21,
@@ -43985,13 +44489,13 @@
   "status": "pre_game",
   "date": "2027-03-12",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 21,
   "game_id": "1393724530265948160",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -44005,7 +44509,7 @@
   "week": 21,
   "game_id": "1393724531708788736",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -44041,13 +44545,13 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 21,
   "game_id": "1393724534359588864",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -44069,13 +44573,13 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 21,
   "game_id": "1393724535856955392",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -44083,7 +44587,7 @@
   "status": "pre_game",
   "date": "2027-03-13",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 21,
@@ -44117,7 +44621,7 @@
   "week": 21,
   "game_id": "1393724539224981504",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -44145,7 +44649,7 @@
   "week": 21,
   "game_id": "1393724540953034752",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -44159,7 +44663,7 @@
   "week": 21,
   "game_id": "1393724541007560704",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -44167,13 +44671,13 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 21,
   "game_id": "1393724542492344320",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -44181,13 +44685,13 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 21,
   "game_id": "1393724542802722816",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -44195,7 +44699,7 @@
   "status": "pre_game",
   "date": "2027-03-14",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 21,
@@ -44257,7 +44761,7 @@
   "week": 22,
   "game_id": "1393724548473421824",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -44265,13 +44769,13 @@
   "status": "pre_game",
   "date": "2027-03-15",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 22,
   "game_id": "1393724548586668032",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -44279,7 +44783,7 @@
   "status": "pre_game",
   "date": "2027-03-15",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 22,
@@ -44335,13 +44839,13 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 22,
   "game_id": "1393724554651631616",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -44349,7 +44853,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 22,
@@ -44363,7 +44867,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 22,
@@ -44391,13 +44895,13 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 22,
   "game_id": "1393724558711717888",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -44405,13 +44909,13 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 22,
   "game_id": "1393724558824964096",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -44447,7 +44951,7 @@
   "status": "pre_game",
   "date": "2027-03-16",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 22,
@@ -44467,7 +44971,7 @@
   "week": 22,
   "game_id": "1393724562524340224",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -44481,7 +44985,7 @@
   "week": 22,
   "game_id": "1393724564134952960",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -44489,7 +44993,7 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 22,
@@ -44517,13 +45021,13 @@
   "status": "pre_game",
   "date": "2027-03-17",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 22,
   "game_id": "1393724566060138496",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -44573,13 +45077,13 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 22,
   "game_id": "1393724569134563328",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -44601,7 +45105,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 22,
@@ -44621,7 +45125,7 @@
   "week": 22,
   "game_id": "1393724572875882496",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -44629,7 +45133,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 22,
@@ -44657,13 +45161,13 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 22,
   "game_id": "1393724575031754752",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -44685,7 +45189,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 22,
@@ -44699,13 +45203,13 @@
   "status": "pre_game",
   "date": "2027-03-19",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 22,
   "game_id": "1393724578982789120",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -44713,13 +45217,13 @@
   "status": "pre_game",
   "date": "2027-03-19",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 22,
   "game_id": "1393724579142172672",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -44727,7 +45231,7 @@
   "status": "pre_game",
   "date": "2027-03-19",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 22,
@@ -44817,7 +45321,7 @@
   "week": 22,
   "game_id": "1393724587757273088",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -44825,7 +45329,7 @@
   "status": "pre_game",
   "date": "2027-03-20",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 22,
@@ -44845,7 +45349,7 @@
   "week": 22,
   "game_id": "1393724589166559232",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -44859,7 +45363,7 @@
   "week": 22,
   "game_id": "1393724589623738368",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -44867,7 +45371,7 @@
   "status": "pre_game",
   "date": "2027-03-20",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 22,
@@ -44881,13 +45385,13 @@
   "status": "pre_game",
   "date": "2027-03-21",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 22,
   "game_id": "1393724591070773248",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -44895,13 +45399,13 @@
   "status": "pre_game",
   "date": "2027-03-21",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 22,
   "game_id": "1393724592912072704",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -44929,7 +45433,7 @@
   "week": 22,
   "game_id": "1393724595336380416",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -44957,7 +45461,7 @@
   "week": 22,
   "game_id": "1393724597316091904",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -44985,7 +45489,7 @@
   "week": 23,
   "game_id": "1393724598633103360",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -44999,7 +45503,7 @@
   "week": 23,
   "game_id": "1393724599065116672",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -45035,13 +45539,13 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 23,
   "game_id": "1393724601879494656",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -45055,7 +45559,7 @@
   "week": 23,
   "game_id": "1393724602294730752",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -45077,7 +45581,7 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 23,
@@ -45097,7 +45601,7 @@
   "week": 23,
   "game_id": "1393724605218160640",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -45105,13 +45609,13 @@
   "status": "pre_game",
   "date": "2027-03-23",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 23,
   "game_id": "1393724605507567616",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -45153,7 +45657,7 @@
   "week": 23,
   "game_id": "1393724608036732928",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -45167,7 +45671,7 @@
   "week": 23,
   "game_id": "1393724608351305728",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -45181,7 +45685,7 @@
   "week": 23,
   "game_id": "1393724609328578560",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -45209,7 +45713,7 @@
   "week": 23,
   "game_id": "1393724611694166016",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -45217,7 +45721,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 23,
@@ -45231,13 +45735,13 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 23,
   "game_id": "1393724613451579392",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -45259,7 +45763,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 23,
@@ -45279,7 +45783,7 @@
   "week": 23,
   "game_id": "1393724615066386432",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -45287,7 +45791,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 23,
@@ -45315,7 +45819,7 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 23,
@@ -45329,13 +45833,13 @@
   "status": "pre_game",
   "date": "2027-03-25",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 23,
   "game_id": "1393724618472161280",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -45357,13 +45861,13 @@
   "status": "pre_game",
   "date": "2027-03-25",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 23,
   "game_id": "1393724619944361985",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -45385,7 +45889,7 @@
   "status": "pre_game",
   "date": "2027-03-25",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 23,
@@ -45405,7 +45909,7 @@
   "week": 23,
   "game_id": "1393724623031369728",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -45419,7 +45923,7 @@
   "week": 23,
   "game_id": "1393724623350136832",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -45455,13 +45959,13 @@
   "status": "pre_game",
   "date": "2027-03-26",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 23,
   "game_id": "1393724626214846464",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -45475,7 +45979,7 @@
   "week": 23,
   "game_id": "1393724626550390784",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -45511,13 +46015,13 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 23,
   "game_id": "1393724629482209280",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -45553,13 +46057,13 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 23,
   "game_id": "1393724631877156864",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -45573,7 +46077,7 @@
   "week": 23,
   "game_id": "1393724633068339200",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -45595,13 +46099,13 @@
   "status": "pre_game",
   "date": "2027-03-27",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 23,
   "game_id": "1393724634892861440",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -45623,7 +46127,7 @@
   "status": "pre_game",
   "date": "2027-03-28",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 23,
@@ -45637,7 +46141,7 @@
   "status": "pre_game",
   "date": "2027-03-28",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 23,
@@ -45679,13 +46183,13 @@
   "status": "pre_game",
   "date": "2027-03-28",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 23,
   "game_id": "1393724639523373056",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -45699,7 +46203,7 @@
   "week": 23,
   "game_id": "1393724639707922432",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -45713,7 +46217,7 @@
   "week": 23,
   "game_id": "1393724641092042752",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -45749,13 +46253,13 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 24,
   "game_id": "1393724643130474496",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -45777,7 +46281,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 24,
@@ -45791,13 +46295,13 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 24,
   "game_id": "1393724646368477184",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -45819,7 +46323,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 24,
@@ -45833,7 +46337,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 24,
@@ -45889,13 +46393,13 @@
   "status": "pre_game",
   "date": "2027-03-30",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 24,
   "game_id": "1393724651208704000",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -45909,7 +46413,7 @@
   "week": 24,
   "game_id": "1393724652525715456",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -45923,7 +46427,7 @@
   "week": 24,
   "game_id": "1393724652563464192",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -45931,13 +46435,13 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 24,
   "game_id": "1393724654316683264",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -45951,7 +46455,7 @@
   "week": 24,
   "game_id": "1393724654438318080",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -45965,7 +46469,7 @@
   "week": 24,
   "game_id": "1393724656711630848",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -45987,7 +46491,7 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 24,
@@ -46007,7 +46511,7 @@
   "week": 24,
   "game_id": "1393724658355798016",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -46021,7 +46525,7 @@
   "week": 24,
   "game_id": "1393724659286933504",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -46029,7 +46533,7 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 24,
@@ -46063,7 +46567,7 @@
   "week": 24,
   "game_id": "1393724661526691840",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -46077,7 +46581,7 @@
   "week": 24,
   "game_id": "1393724662784983040",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -46085,7 +46589,7 @@
   "status": "pre_game",
   "date": "2027-04-01",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 24,
@@ -46113,7 +46617,7 @@
   "status": "pre_game",
   "date": "2027-04-01",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 24,
@@ -46141,7 +46645,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 24,
@@ -46169,7 +46673,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 24,
@@ -46197,13 +46701,13 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 24,
   "game_id": "1393724669307125760",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -46217,7 +46721,7 @@
   "week": 24,
   "game_id": "1393724670661885952",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -46225,7 +46729,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 24,
@@ -46253,7 +46757,7 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 24,
@@ -46281,13 +46785,13 @@
   "status": "pre_game",
   "date": "2027-04-02",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 24,
   "game_id": "1393724674415788032",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -46295,13 +46799,13 @@
   "status": "pre_game",
   "date": "2027-04-03",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 24,
   "game_id": "1393724675787325440",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -46329,7 +46833,7 @@
   "week": 24,
   "game_id": "1393724677351800832",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -46365,7 +46869,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 24,
@@ -46393,13 +46897,13 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 24,
   "game_id": "1393724681462218752",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -46407,13 +46911,13 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 24,
   "game_id": "1393724683798446080",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -46421,7 +46925,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 24,
@@ -46463,7 +46967,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 24,
@@ -46483,7 +46987,7 @@
   "week": 24,
   "game_id": "1393724687602679808",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -46497,7 +47001,7 @@
   "week": 24,
   "game_id": "1393724689888575488",
   "away": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   }
  },
@@ -46511,7 +47015,7 @@
   "week": 25,
   "game_id": "1393724689917935616",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -46533,7 +47037,7 @@
   "status": "pre_game",
   "date": "2027-04-05",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 25,
@@ -46553,7 +47057,7 @@
   "week": 25,
   "game_id": "1393724692942028800",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -46561,7 +47065,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 25,
@@ -46581,7 +47085,7 @@
   "week": 25,
   "game_id": "1393724694565224448",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -46589,13 +47093,13 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 25,
   "game_id": "1393724694674276352",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -46609,7 +47113,7 @@
   "week": 25,
   "game_id": "1393724696964366336",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -46637,7 +47141,7 @@
   "week": 25,
   "game_id": "1393724698579173376",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -46651,7 +47155,7 @@
   "week": 25,
   "game_id": "1393724698855997440",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -46673,7 +47177,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 25,
@@ -46701,13 +47205,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   },
   "week": 25,
   "game_id": "1393724702395990016",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -46721,7 +47225,7 @@
   "week": 25,
   "game_id": "1393724703507480576",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -46729,7 +47233,7 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 25,
@@ -46743,7 +47247,7 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 25,
@@ -46757,13 +47261,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   },
   "week": 25,
   "game_id": "1393724705319419904",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -46785,13 +47289,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 25,
   "game_id": "1393724707265576960",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -46861,7 +47365,7 @@
   "week": 25,
   "game_id": "1393724713456369664",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -46875,7 +47379,7 @@
   "week": 25,
   "game_id": "1393724713661890560",
   "away": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   }
  },
@@ -46883,7 +47387,7 @@
   "status": "pre_game",
   "date": "2027-04-08",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 25,
@@ -46903,7 +47407,7 @@
   "week": 25,
   "game_id": "1393724715205394433",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -46917,7 +47421,7 @@
   "week": 25,
   "game_id": "1393724716589514752",
   "away": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   }
  },
@@ -46925,7 +47429,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   },
   "week": 25,
@@ -46945,7 +47449,7 @@
   "week": 25,
   "game_id": "1393724718082686976",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -46959,7 +47463,7 @@
   "week": 25,
   "game_id": "1393724718099464192",
   "away": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   }
  },
@@ -46967,7 +47471,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   },
   "week": 25,
@@ -46995,7 +47499,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   },
   "week": 25,
@@ -47009,7 +47513,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   },
   "week": 25,
@@ -47023,7 +47527,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 25,
@@ -47043,7 +47547,7 @@
   "week": 25,
   "game_id": "1393724722662866944",
   "away": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   }
  },
@@ -47065,7 +47569,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   },
   "week": 25,
@@ -47093,13 +47597,13 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "7-18",
+   "record": "8-18",
    "team": "NOP"
   },
   "week": 25,
   "game_id": "1393724726165110784",
   "away": {
-   "record": "9-14",
+   "record": "10-14",
    "team": "CHI"
   }
  },
@@ -47113,7 +47617,7 @@
   "week": 25,
   "game_id": "1393724727704420352",
   "away": {
-   "record": "9-15",
+   "record": "10-15",
    "team": "IND"
   }
  },
@@ -47121,13 +47625,13 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "8-15",
+   "record": "8-16",
    "team": "BKN"
   },
   "week": 25,
   "game_id": "1393724728287428608",
   "away": {
-   "record": "10-13",
+   "record": "10-14",
    "team": "TOR"
   }
  },
@@ -47135,7 +47639,7 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "16-8",
+   "record": "18-8",
    "team": "BOS"
   },
   "week": 25,
@@ -47155,7 +47659,7 @@
   "week": 25,
   "game_id": "1393724729667354624",
   "away": {
-   "record": "15-8",
+   "record": "15-9",
    "team": "DET"
   }
  },
@@ -47205,13 +47709,13 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "5-18",
+   "record": "5-19",
    "team": "LAC"
   },
   "week": 25,
   "game_id": "1393724733014409216",
   "away": {
-   "record": "3-20",
+   "record": "3-21",
    "team": "SAC"
   }
  },
@@ -47225,7 +47729,7 @@
   "week": 25,
   "game_id": "1393724734293671936",
   "away": {
-   "record": "12-12",
+   "record": "13-12",
    "team": "OKC"
   }
  },
@@ -47267,7 +47771,7 @@
   "week": 25,
   "game_id": "1393724735933644800",
   "away": {
-   "record": "19-5",
+   "record": "19-6",
    "team": "HOU"
   }
  },
@@ -47289,7 +47793,7 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "20-5",
+   "record": "21-6",
    "team": "SAS"
   },
   "week": 25,
