@@ -36806,30 +36806,194 @@
   }
  },
  {
-  "status": "pre_game",
+  "status": "complete",
   "date": "2026-12-15",
   "home": {
-   "record": "10-15",
+   "on_court": [
+    "2139",
+    "1787",
+    "1240",
+    "1845",
+    "2259"
+   ],
+   "points": 113,
+   "record": "10-16",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 34,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 25,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 28,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 26,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2139",
+    "1787",
+    "1240",
+    "1845",
+    "2259"
+   ],
    "team": "CLE"
   },
   "week": 9,
   "game_id": "1393723987451707392",
   "away": {
-   "record": "21-5",
+   "on_court": [
+    "4753",
+    "2577",
+    "2722",
+    "2494",
+    "2146"
+   ],
+   "points": 117,
+   "record": "22-6",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 34,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 31,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 24,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 28,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "4753",
+    "2577",
+    "2722",
+    "2494",
+    "2146"
+   ],
    "team": "SAS"
   }
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-15",
   "home": {
+   "on_court": [
+    "2613",
+    "2181",
+    "2622",
+    "2040",
+    "2620"
+   ],
+   "points": 103,
    "record": "15-10",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 26,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 19,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 28,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 30,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2613",
+    "4855",
+    "2181",
+    "2040",
+    "2728"
+   ],
    "team": "POR"
   },
   "week": 9,
   "game_id": "1393723987464290304",
   "away": {
+   "on_court": [
+    "1585",
+    "2091",
+    "1747",
+    "2457",
+    "1658"
+   ],
+   "points": 115,
    "record": "13-10",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 24,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 32,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 34,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 25,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "1585",
+    "2091",
+    "1747",
+    "2457",
+    "1658"
+   ],
    "team": "DEN"
   }
  },
@@ -36871,7 +37035,7 @@
   "week": 9,
   "game_id": "1393723990966534144",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -36927,7 +37091,7 @@
   "week": 9,
   "game_id": "1393723994246479872",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -37151,7 +37315,7 @@
   "week": 9,
   "game_id": "1393724008846852096",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -37215,7 +37379,7 @@
   "status": "pre_game",
   "date": "2026-12-18",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 9,
@@ -37327,7 +37491,7 @@
   "status": "pre_game",
   "date": "2026-12-20",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 9,
@@ -37375,7 +37539,7 @@
   "week": 9,
   "game_id": "1393724022553837568",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -37431,7 +37595,7 @@
   "week": 10,
   "game_id": "1392938578354376704",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -37523,7 +37687,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 10,
@@ -37579,7 +37743,7 @@
   "status": "pre_game",
   "date": "2026-12-21",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 10,
@@ -37697,7 +37861,7 @@
   "week": 10,
   "game_id": "1393724037854658560",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -37739,7 +37903,7 @@
   "week": 10,
   "game_id": "1393724040144748545",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -38027,7 +38191,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 10,
@@ -38083,7 +38247,7 @@
   "status": "pre_game",
   "date": "2026-12-27",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 10,
@@ -38181,13 +38345,13 @@
   "status": "pre_game",
   "date": "2026-12-28",
   "home": {
-   "record": "18-8",
+   "record": "19-8",
    "team": "BOS"
   },
   "week": 11,
   "game_id": "1393724068477272064",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -38285,7 +38449,7 @@
   "week": 11,
   "game_id": "1393724073372024832",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -38439,7 +38603,7 @@
   "week": 11,
   "game_id": "1393724082884706304",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -38447,7 +38611,7 @@
   "status": "pre_game",
   "date": "2026-12-31",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 11,
@@ -38565,7 +38729,7 @@
   "week": 11,
   "game_id": "1393724088890949632",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -38635,7 +38799,7 @@
   "week": 11,
   "game_id": "1393724093353689088",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -38831,7 +38995,7 @@
   "week": 11,
   "game_id": "1393724105059991552",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -38873,7 +39037,7 @@
   "week": 11,
   "game_id": "1393724106666409984",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -39007,7 +39171,7 @@
   "status": "pre_game",
   "date": "2027-01-05",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 12,
@@ -39147,7 +39311,7 @@
   "status": "pre_game",
   "date": "2027-01-06",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 12,
@@ -39209,7 +39373,7 @@
   "week": 12,
   "game_id": "1393724127830867968",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -39385,7 +39549,7 @@
   "status": "pre_game",
   "date": "2027-01-08",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 12,
@@ -39455,7 +39619,7 @@
   "status": "pre_game",
   "date": "2027-01-09",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 12,
@@ -39545,7 +39709,7 @@
   "week": 12,
   "game_id": "1393724147451822080",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -39651,7 +39815,7 @@
   "status": "pre_game",
   "date": "2027-01-14",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 13,
@@ -39671,7 +39835,7 @@
   "week": 13,
   "game_id": "1393346165616959488",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -39741,7 +39905,7 @@
   "week": 13,
   "game_id": "1393724158927437824",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -39895,7 +40059,7 @@
   "week": 13,
   "game_id": "1393724169232842752",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -40133,7 +40297,7 @@
   "week": 13,
   "game_id": "1393724184659492864",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -40245,7 +40409,7 @@
   "week": 13,
   "game_id": "1393724191332630528",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -40379,7 +40543,7 @@
   "status": "pre_game",
   "date": "2027-01-18",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 14,
@@ -40687,7 +40851,7 @@
   "status": "pre_game",
   "date": "2027-01-20",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 14,
@@ -40721,7 +40885,7 @@
   "week": 14,
   "game_id": "1393724217198903297",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -40869,7 +41033,7 @@
   "status": "pre_game",
   "date": "2027-01-22",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 14,
@@ -40973,7 +41137,7 @@
   "week": 14,
   "game_id": "1393724233137258496",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -41009,7 +41173,7 @@
   "status": "pre_game",
   "date": "2027-01-24",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 14,
@@ -41183,7 +41347,7 @@
   "week": 15,
   "game_id": "1393724250208075776",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -41261,7 +41425,7 @@
   "status": "pre_game",
   "date": "2027-01-26",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 15,
@@ -41331,7 +41495,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 15,
@@ -41373,7 +41537,7 @@
   "status": "pre_game",
   "date": "2027-01-27",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 15,
@@ -41561,7 +41725,7 @@
   "week": 15,
   "game_id": "1393724274400821248",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -41673,7 +41837,7 @@
   "week": 15,
   "game_id": "1393724282843955200",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -41695,7 +41859,7 @@
   "status": "pre_game",
   "date": "2027-01-30",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 15,
@@ -41939,7 +42103,7 @@
   "week": 16,
   "game_id": "1393724302838202368",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -41953,7 +42117,7 @@
   "week": 16,
   "game_id": "1393724302875951104",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -42051,7 +42215,7 @@
   "week": 16,
   "game_id": "1393724310400532480",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -42121,7 +42285,7 @@
   "week": 16,
   "game_id": "1393724314091520000",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -42227,7 +42391,7 @@
   "status": "pre_game",
   "date": "2027-02-04",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 16,
@@ -42275,7 +42439,7 @@
   "week": 16,
   "game_id": "1393724325009293312",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -42437,7 +42601,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 16,
@@ -42479,7 +42643,7 @@
   "status": "pre_game",
   "date": "2027-02-06",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 16,
@@ -42731,7 +42895,7 @@
   "status": "pre_game",
   "date": "2027-02-09",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 17,
@@ -42793,7 +42957,7 @@
   "week": 17,
   "game_id": "1393724361105473536",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -42891,7 +43055,7 @@
   "week": 17,
   "game_id": "1393724368202235904",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -43045,7 +43209,7 @@
   "week": 17,
   "game_id": "1393724377756860416",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -43101,7 +43265,7 @@
   "week": 17,
   "game_id": "1393724380990668800",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -43227,7 +43391,7 @@
   "week": 17,
   "game_id": "1393724389425414145",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -43305,7 +43469,7 @@
   "status": "pre_game",
   "date": "2027-02-14",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 17,
@@ -43395,7 +43559,7 @@
   "week": 18,
   "game_id": "1393361260296294400",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -43473,7 +43637,7 @@
   "status": "pre_game",
   "date": "2027-02-16",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 18,
@@ -43585,7 +43749,7 @@
   "status": "pre_game",
   "date": "2027-02-17",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 18,
@@ -43647,7 +43811,7 @@
   "week": 18,
   "game_id": "1393724411625865216",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -43731,7 +43895,7 @@
   "week": 18,
   "game_id": "1393724417485307904",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -43795,7 +43959,7 @@
   "status": "pre_game",
   "date": "2027-02-25",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 19,
@@ -43935,13 +44099,13 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "18-8",
+   "record": "19-8",
    "team": "BOS"
   },
   "week": 19,
   "game_id": "1393724431225847808",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -43949,7 +44113,7 @@
   "status": "pre_game",
   "date": "2027-02-26",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 19,
@@ -44089,7 +44253,7 @@
   "status": "pre_game",
   "date": "2027-02-28",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 19,
@@ -44229,7 +44393,7 @@
   "status": "pre_game",
   "date": "2027-03-01",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 20,
@@ -44515,7 +44679,7 @@
   "week": 20,
   "game_id": "1393724469628895232",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -44565,7 +44729,7 @@
   "status": "pre_game",
   "date": "2027-03-04",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 20,
@@ -44725,7 +44889,7 @@
   "week": 20,
   "game_id": "1393724484757749760",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -44761,7 +44925,7 @@
   "status": "pre_game",
   "date": "2027-03-06",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 20,
@@ -44873,7 +45037,7 @@
   "status": "pre_game",
   "date": "2027-03-07",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 20,
@@ -45069,7 +45233,7 @@
   "status": "pre_game",
   "date": "2027-03-09",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 21,
@@ -45103,7 +45267,7 @@
   "week": 21,
   "game_id": "1393724510577885184",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -45279,7 +45443,7 @@
   "status": "pre_game",
   "date": "2027-03-11",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 21,
@@ -45369,7 +45533,7 @@
   "week": 21,
   "game_id": "1393724528143630336",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -45439,7 +45603,7 @@
   "week": 21,
   "game_id": "1393724533621391360",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -45579,7 +45743,7 @@
   "week": 21,
   "game_id": "1393724542492344320",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -45607,7 +45771,7 @@
   "week": 21,
   "game_id": "1393724544165871616",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -45817,7 +45981,7 @@
   "week": 22,
   "game_id": "1393724558824964096",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -45831,7 +45995,7 @@
   "week": 22,
   "game_id": "1393724560192307200",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -46055,7 +46219,7 @@
   "week": 22,
   "game_id": "1393724574897537024",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -46063,7 +46227,7 @@
   "status": "pre_game",
   "date": "2027-03-18",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 22,
@@ -46133,7 +46297,7 @@
   "status": "pre_game",
   "date": "2027-03-19",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 22,
@@ -46217,7 +46381,7 @@
   "status": "pre_game",
   "date": "2027-03-20",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 22,
@@ -46363,7 +46527,7 @@
   "week": 22,
   "game_id": "1393724597316091904",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -46399,7 +46563,7 @@
   "status": "pre_game",
   "date": "2027-03-22",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 23,
@@ -46637,13 +46801,13 @@
   "status": "pre_game",
   "date": "2027-03-24",
   "home": {
-   "record": "18-8",
+   "record": "19-8",
    "team": "BOS"
   },
   "week": 23,
   "game_id": "1393724613451579392",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -46749,7 +46913,7 @@
   "status": "pre_game",
   "date": "2027-03-25",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 23,
@@ -46769,7 +46933,7 @@
   "week": 23,
   "game_id": "1393724619944361985",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -46923,7 +47087,7 @@
   "week": 23,
   "game_id": "1393724629482209280",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -47169,7 +47333,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 24,
@@ -47225,7 +47389,7 @@
   "status": "pre_game",
   "date": "2027-03-29",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 24,
@@ -47399,7 +47563,7 @@
   "week": 24,
   "game_id": "1393724657978310656",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -47435,7 +47599,7 @@
   "status": "pre_game",
   "date": "2027-03-31",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 24,
@@ -47477,13 +47641,13 @@
   "status": "pre_game",
   "date": "2027-04-01",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 24,
   "game_id": "1393724662784983040",
   "away": {
-   "record": "18-8",
+   "record": "19-8",
    "team": "BOS"
   }
  },
@@ -47693,7 +47857,7 @@
   "week": 24,
   "game_id": "1393724674415788032",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -47757,7 +47921,7 @@
   "status": "pre_game",
   "date": "2027-04-04",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 24,
@@ -47903,7 +48067,7 @@
   "week": 24,
   "game_id": "1393724689888575488",
   "away": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   }
  },
@@ -47911,7 +48075,7 @@
   "status": "pre_game",
   "date": "2027-04-05",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 25,
@@ -47995,7 +48159,7 @@
   "status": "pre_game",
   "date": "2027-04-06",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 25,
@@ -48135,13 +48299,13 @@
   "status": "pre_game",
   "date": "2027-04-07",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 25,
   "game_id": "1393724704019185664",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -48337,7 +48501,7 @@
   "week": 25,
   "game_id": "1393724716790841344",
   "away": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   }
  },
@@ -48429,7 +48593,7 @@
   "status": "pre_game",
   "date": "2027-04-09",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 25,
@@ -48583,7 +48747,7 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "10-15",
+   "record": "10-16",
    "team": "CLE"
   },
   "week": 25,
@@ -48695,7 +48859,7 @@
   "status": "pre_game",
   "date": "2027-04-11",
   "home": {
-   "record": "21-5",
+   "record": "22-6",
    "team": "SAS"
   },
   "week": 25,
