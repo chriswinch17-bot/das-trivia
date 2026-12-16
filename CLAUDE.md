@@ -182,6 +182,8 @@ The owner has essentially no coding or web development experience.
   60 s) -> build_data -> build_analytics -> tests, then commits `data` + `site/data` and republishes. If a step fails
   its changes are discarded. `site/data/health.json`: `last_ok`, `failed_step`, `warnings`; a failed run only warns
   if no run that same ET day worked. **The job commits to `main` every night, so always `git pull --rebase` before pushing.**
+- **Publishing retries** (owner, 2026-12-16): GitHub's deploy step sometimes fails with "No artifacts named github-pages" right
+  after a good upload (6 times 2026-12-05 to 12-16). Both workflows now try up to three times before giving up.
 - Tests: `python -m unittest discover tests`. On this Windows computer run scripts with `python -X utf8` (accented
   names otherwise crash the console printing).
 - Local preview: `python -m http.server 8123 --bind 127.0.0.1 --directory site`, then http://localhost:8123.
