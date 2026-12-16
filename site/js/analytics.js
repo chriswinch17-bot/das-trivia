@@ -1103,43 +1103,40 @@
   const treeOf = (id) => data.trees && data.trees.trades.find((t) => t.id === id);
 
   const assetName = (a) => `${a.pick ? "🎟️ " : ""}${esc(a.n)}${a.as ? ` <em>→ ${esc(a.as)}</em>` : ""}`;
+  const someOf = (xs, n) => xs.slice(0, n).map(esc).join(", ") + (xs.length > n ? ` +${xs.length - n} more` : "");
 
-  // one manager's branch: everything they got in this trade, and what each piece became
-  function treeBranch(t, mid, seen, depth) {
-    const side = t.sides.find((s) => s.m === mid);
-    const rows = side.got.map((a) => {
-      const fate = a.f === "kept" ? '<span class="tt-fate kept">🔒 still here</span>'
-        : a.f === "pending" ? '<span class="tt-fate pending">⏳ pick to come</span>'
-        : a.f === "dropped" ? `<span class="tt-fate dropped">✂️ dropped ${fmtDate(a.d)}</span>`
-        : a.f === "moved" ? '<span class="tt-fate">↪ left, no trade on record</span>' : "";
-      const score = a.pts ? `<b class="tt-pts">${pts(a.pts)} pts</b>` : "";
-      let hop = "";
-      if (a.f === "traded") {
-        const n = treeOf(a.next);
-        if (seen.has(a.next)) hop = `<p class="tt-same">🔁 Went to ${esc(nameOf(a.to))} in the ${fmtDate(a.d)} trade already shown in this tree</p>`;
-        else if (n) {
-          seen.add(a.next);
-          const extra = n.sides.flatMap((s) => s.got).filter((x) => x.from === mid && x.n !== a.n && x.n !== a.as).map((x) => x.n);
-          const back = n.sides.find((s) => s.m === mid);
-          const inner = back.got.length ? treeBranch(n, mid, seen, depth + 1)
-            : `<p class="tt-same">${back.faab ? `Got $${back.faab} of waiver money back` : "Got nothing back"}</p>`;
-          hop = `<details class="tt-hop"${depth < 1 ? " open" : ""}><summary>🔄 ${fmtDate(n.date)}: traded to ${esc(nameOf(a.to))}
-              ${extra.length ? `<small>together with ${extra.map(esc).join(", ")}</small>` : ""}</summary>
-            <p class="tt-got">${esc(nameOf(mid))} got back</p>${inner}</details>`;
-        }
+  // One step at a time: one manager's side, what they got, and a tap on a traded piece opens what they got back for it.
+  // path = the pieces tapped so far, so the trail shows how you got here and Back goes one step up.
+  function drawTree(box, t, mid, path) {
+    const last = path[path.length - 1];
+    const here = last ? treeOf(last.next) : t;
+    const side = here.sides.find((s) => s.m === mid);
+    const root = t.sides.find((s) => s.m === mid);
+    const name = esc(nameOf(mid));
+    const rows = side.got.map((a, i) => {
+      if (a.f === "traded" && treeOf(a.next)) {
+        const back = treeOf(a.next).sides.find((s) => s.m === mid);
+        const got = back.got.length ? someOf(back.got.map((x) => x.as || x.n), 2) : back.faab ? `$${back.faab} waiver money` : "nothing";
+        return `<li><button type="button" class="tt-row go" data-i="${i}"><span><b>${assetName(a)}</b><small>Traded to ${esc(nameOf(a.to))} for ${got}</small></span><i aria-hidden="true">›</i></button></li>`;
       }
-      return `<li class="tt-${a.f}"><div class="tt-asset"><span class="tt-name">${assetName(a)}</span>${score}${fate}</div>${hop}</li>`;
-    }).join("");
-    return `<ul class="tt-list">${rows}${side.faab && side.got.length ? `<li><div class="tt-asset"><span class="tt-name">💵 $${side.faab} waiver money</span></div></li>` : ""}</ul>`;
-  }
-
-  function treeBody(t) {
-    return t.sides.map((s) => `<section class="tt-side">
-        <h4>${esc(nameOf(s.m))} got</h4>
-        ${s.got.length ? treeBranch(t, s.m, new Set([t.id]), 0) : `<p class="tt-same">${s.faab ? `$${s.faab} waiver money` : "Nothing"}</p>`}
-        <p class="tt-today"><b>${s.trades ? `${s.trades} trade${s.trades === 1 ? "" : "s"} later` : "Today"}, what ${esc(nameOf(s.m))} still has:</b>
-          ${s.today.length ? s.today.map(esc).join(", ") : "nothing"}</p>
-      </section>`).join("");
+      const [tag, cls] = { kept: ["🔒 Still here", "kept"], pending: ["⏳ Future pick", "pending"], dropped: ["✂️ Dropped", "gone"] }[a.f] || ["↪ Gone", "gone"];
+      return `<li><div class="tt-row ${cls}"><span><b>${assetName(a)}</b>${a.pts ? `<small>${pts(a.pts)} pts</small>` : ""}</span><em class="tt-tag">${tag}</em></div></li>`;
+    }).join("") + (side.faab ? `<li><div class="tt-row"><span><b>💵 $${side.faab} waiver money</b></span></div></li>` : "");
+    const extra = last ? here.sides.flatMap((s) => s.got).filter((x) => x.from === mid && x.n !== last.n && x.n !== last.as).map((x) => x.n) : [];
+    box.innerHTML = `<div class="seg tt-sides" role="group" aria-label="Whose side">${t.sides.map((s) =>
+        `<button type="button" data-m="${s.m}" class="${s.m === mid ? "on" : ""}">${esc(nameOf(s.m))}'s side</button>`).join("")}</div>
+      ${last ? `<button type="button" class="tt-back">‹ Back</button>
+        <p class="tt-trail">${path.map((a) => `<span>${esc(a.as || a.n)}</span>`).join(" → ")}</p>` : ""}
+      <p class="tt-step">${last ? `<small>${fmtDate(here.date)}</small>` : ""}${last
+        ? `${name} sent <b>${esc(last.as || last.n)}</b>${extra.length ? ` (with ${someOf(extra, 3)})` : ""} to ${esc(nameOf(last.to))} and got:`
+        : `${name} got:`}</p>
+      <ul class="tt-rows">${rows || '<li><div class="tt-row"><span><b>Nothing</b></span></div></li>'}</ul>
+      ${!last && root.trades ? `<p class="tt-today"><b>${root.trades} trade${root.trades === 1 ? "" : "s"} later, ${name} still has:</b> ${root.today.length ? someOf(root.today, 6) : "nothing"}</p>` : ""}`;
+    const step = (next) => { drawTree(box, t, mid, next); if (box.getBoundingClientRect().top < 70) box.scrollIntoView({ block: "start" }); };
+    for (const b of box.querySelectorAll(".tt-sides button")) b.onclick = () => drawTree(box, t, b.dataset.m, []);
+    for (const b of box.querySelectorAll(".tt-row.go")) b.onclick = () => step([...path, side.got[Number(b.dataset.i)]]);
+    const back = box.querySelector(".tt-back");
+    if (back) back.onclick = () => step(path.slice(0, -1));
   }
 
   function renderTrees() {
@@ -1166,13 +1163,9 @@
     if (body.hidden || body.innerHTML) return;
     body.innerHTML = `<p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span><span>${esc(t.line)}</span>
         <button type="button" class="share-btn" data-share="trees|${t.id}" aria-label="Share this trade tree">📤</button></p>
-      ${t.grew ? '<button type="button" class="tt-all">Open every branch</button>' : ""}${treeBody(t)}`;
-    const all = body.querySelector(".tt-all");
-    if (all) all.onclick = () => {
-      const on = all.textContent.startsWith("Open");
-      body.querySelectorAll("details").forEach((d) => { d.open = on; });
-      all.textContent = on ? "Close every branch" : "Open every branch";
-    };
+      <div class="tt-view"></div>`;
+    const start = t.sides.find((s) => s.m === me && s.got.length) || t.sides.find((s) => s.got.length);
+    drawTree(body.querySelector(".tt-view"), t, start.m, []);
   }
 
   function showTree(id) {

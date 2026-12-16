@@ -165,7 +165,7 @@ The owner has essentially no coding or web development experience.
   unluckiest finished seasons below. Link to one board: `?tab=luck&item=2025-2026`. Tests: `DasLuck`.
 - **Trade Trees** (`tab=trees`, `scripts/analytics_trees.py`; owner, 2026-12-16): what every trade turned into. Each branch follows
   one manager: piece kept / dropped / pick pending / traded again, then what they got back, and so on. Trades are stored once and
-  joined by `next` (the page walks them; the same trade is shown once per branch). Extra pieces in a later trade are named, never
+  joined by `next` (opened one step at a time with a Back button, not as a nested tree: the owner found that too complicated). Extra pieces in a later trade are named, never
   split by guesswork. Headlines: biggest tree, longest chain, most traded player. Search by player, filter by manager,
   🌳 Tree button on every trade report card, link `?tab=trees&item=<trade id>`. Tests: `TradeTrees`.
 - **Fake trades are dropped everywhere** (owner, 2026-11-12 and 2026-12-16), in `build_data.py`: sent straight back the same day
