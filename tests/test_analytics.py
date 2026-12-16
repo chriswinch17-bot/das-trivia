@@ -86,7 +86,7 @@ class WhatChanged(unittest.TestCase):
     def test_changes_point_at_real_items(self):
         ids = {m["manager"] for m in A["managers"]} | {t["id"] for t in A["trades"]}
         for c in A.get("changes", []):
-            self.assertIn(c["tab"], {"power", "trades", "picks", "managers", "rivals", "odds"})
+            self.assertIn(c["tab"], {"power", "trades", "picks", "managers", "rivals"})
             self.assertTrue(c["item"] is None or c["item"] in ids, c)
             self.assertTrue(c["text"].strip())
 
@@ -186,17 +186,26 @@ class MatchupOdds(unittest.TestCase):
         self.assertEqual(sum(v["games"] for v in m["calibration"].values()), m["games"])
 
 
-    def test_probabilities_and_lines_agree(self):
-        for w in A["odds"]["weeks"]:
-            seen = set()
-            for g in w["games"]:
-                self.assertTrue(0 < g["a_prob"] < 100)
-                seen |= {g["a"], g["b"]}
-                if g["favorite"]:
-                    fav_ml = g["a_ml"] if g["favorite"] == g["a"] else g["b_ml"]
-                    self.assertTrue(fav_ml.startswith("-"), g)
-                    self.assertEqual(g["favorite"] == g["a"], g["a_proj"] >= g["b_proj"])
-            self.assertEqual(len(seen), len(w["games"]) * 2, "a team plays twice in one week")
+class DasLuck(unittest.TestCase):
+    def test_every_board_is_ranked_and_balances(self):
+        self.assertEqual([b["key"] for b in A["luck"]["boards"]], ["all"] + [s["season"] for s in reversed(SEASONS)])
+        for b in A["luck"]["boards"]:
+            lucks = [t["luck"] for t in b["teams"]]
+            self.assertEqual(lucks, sorted(lucks, reverse=True), b["key"])
+            self.assertEqual(len({t["manager"] for t in b["teams"]}), A["teams"])
+            self.assertAlmostEqual(sum(lucks), 0, delta=0.6, msg="one team's good luck is another's bad luck")
+
+    def test_records_match_the_standings(self):
+        for s in SEASONS[:-1]:
+            rec = {t["manager"]: t["record"] for b in A["luck"]["boards"] if b["key"] == s["season"] for t in b["teams"]}
+            for t in s["standings"]:
+                self.assertEqual(rec[t["manager"]], f"{t['wins']}-{t['losses']}" + (f"-{t['ties']}" if t["ties"] else ""))
+
+    def test_this_season_matches_the_power_rankings(self):
+        now = next(b for b in A["luck"]["boards"] if b["key"] == A["season"])
+        luck = {t["manager"]: t["luck"] for t in now["teams"]}
+        for r in A["rankings"]:
+            self.assertAlmostEqual(luck[r["manager"]], r["luck"], delta=0.051, msg=r["manager"])
 
 
 class History(unittest.TestCase):

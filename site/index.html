@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#03050c">
   <title>EquipoGPT Analytics</title>
-  <meta name="description" content="Das League stats and analytics by EquipoGPT: power rankings, trade report cards, rivalries, matchup odds and more.">
+  <meta name="description" content="Das League stats and analytics by EquipoGPT: power rankings, trade report cards, rivalries, luck rankings and more.">
 
   <!-- The picture and text shown when the link is pasted into a group chat.
        These must be the full web address of the published site. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EquipoGPT Analytics">
   <meta property="og:title" content="EquipoGPT Analytics · Das League">
-  <meta property="og:description" content="Power rankings, trade grades, rivalries, playoff odds and matchup lines for Das League. Updated every night.">
+  <meta property="og:description" content="Power rankings, trade grades, rivalries, playoff odds and luck rankings for Das League. Updated every night.">
   <meta property="og:url" content="https://chriswinch17-bot.github.io/das-trivia/">
   <meta property="og:image" content="https://chriswinch17-bot.github.io/das-trivia/images/link-preview.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=116">
+  <link rel="stylesheet" href="css/style.css?v=117">
 </head>
 <body>
   <!-- Load-in clip: EquipoGPT flies to EquipoLLC, then the site appears by itself (js/intro.js) -->
@@ -67,13 +67,13 @@
         <button type="button" data-tab="power">Power Rankings</button>
         <button type="button" data-tab="cup" class="tab-cup">🔥 Das Cup<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="recap">📰 Weekly Recap<span class="new-tag">NEW</span></button>
+        <button type="button" data-tab="luck" class="tab-luck">🍀 Das Luck<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="seasons">Season by Season</button>
         <button type="button" data-tab="trades">Trade Report Cards</button>
         <button type="button" data-tab="managers">Managers</button>
         <button type="button" data-tab="trophies">🏆 Trophy Case<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="rivals">⚔️ Rivalries</button>
         <button type="button" data-tab="picks">🧳 Pick Ledger</button>
-        <button type="button" data-tab="odds">🎲 Matchup Odds</button>
         <button type="button" data-tab="lockin">🔒 Lock-in Report</button>
         <button type="button" data-tab="ask" class="tab-ask">🤖 Ask EquipoGPT <span class="pro">PRO</span></button>
       </nav>
@@ -89,8 +89,8 @@
             Scores come from Sleeper's official season totals (exact from week 4; weeks 1-3 of 2026-27 are estimates matched
             to those totals). <b>🚨 FRAUD</b> = at least about one more win than the team's scoring has earned; <b>😤 ROBBED</b> = at least about
             one win fewer (both from week 3 on).</p>
-          <p><b>🎟️ Playoff odds</b>: EquipoGPT plays out the rest of the season 10,000 times with the Matchup Odds projections
-            (allowing for not knowing exactly how good each team is, less so as the season goes on). Top 6 make the playoffs,
+          <p><b>🎟️ Playoff odds</b>: EquipoGPT plays out the rest of the season 10,000 times from each team's roster strength
+            and scoring so far (allowing for not knowing exactly how good each team is, less so as the season goes on). Top 6 make the playoffs,
             top 2 get a bye, ties go to points scored. Title = winning the whole bracket.</p>
         </details>
         <div class="fraud-watch" id="fraud-watch" hidden></div>
@@ -107,6 +107,20 @@
         <p class="an-note">EquipoGPT's take on every week. Facts from the data, opinions entirely EquipoGPT's. No feelings were spared.</p>
         <div class="seg rc-weeks" id="rc-weeks" role="tablist"></div>
         <div id="rc-body"></div>
+      </section>
+
+      <section class="an-block luck-panel" data-panel="luck">
+        <h2 class="an-title">🍀 Das <i>Luck</i></h2>
+        <p class="an-note">Who the schedule loves, and who it hates.</p>
+        <details class="an-how">
+          <summary>How luck is worked out</summary>
+          <p>Every week your score is compared with all 11 other teams. Outscore 8 of the 11 and you <b>earned</b> 8/11 of a win,
+            whoever you happened to play. Add up the season: <b>luck = real wins minus earned wins</b>. +2.0 means two more wins
+            than the scoring deserved.</p>
+          <p><b>🍀 Lucky win</b>: won with a bottom-half score that week. <b>😤 Robbed</b>: lost with a top-half score.
+            Regular season only. It's the same luck number as Fraud Watch. Weeks 1-3 of 2026-27 use estimated scores.</p>
+        </details>
+        <div id="luck-body"></div>
       </section>
 
       <section class="an-block" data-panel="trophies">
@@ -191,30 +205,6 @@
         <div class="pk-list" id="pk-list"></div>
       </section>
 
-      <section class="an-block" data-panel="odds">
-        <h2 class="an-title">Matchup <i>Odds</i></h2>
-        <p class="an-note">EquipoGPT's lines for every matchup. Just for fun: nobody is taking bets (except maybe Jacobo).</p>
-        <div class="seg" id="od-weeks"></div>
-        <p class="an-note small" id="od-live"></p>
-        <div class="od-list" id="od-list"></div>
-        <div class="od-record" id="od-record"></div>
-        <details class="an-how">
-          <summary>How the odds are made</summary>
-          <p>Each team's projected score mixes two things, in the proportion that predicted past Das League games best:
-            <b>30%</b> its 10 best players who actually have a game this week, each at his usual weekly score, plus <b>60%</b> of
-            the next 5 (bench depth: in a lock-in league a bench player with an early game can be swapped in and locked), and <b>70%</b> the
-            team's real points per week so far. In Das League a player's week counts one game, so how many games he gets
-            matters little, but having none (or being hurt) matters a lot.</p>
-          <p>🩼 Players Sleeper lists as <b>Out</b> or on <b>IR</b> (or sitting in an IR slot) are left out. Weekly scores swing about
-            <b id="od-sd"></b> points, so the bigger the projected gap, the bigger the favourite.</p>
-          <p><b>Moneyline:</b> -150 means bet 150 to win 100 (favourite); +130 means bet 100 to win 130 (underdog).
-            <b>Spread:</b> the favourite has to win by more than this. <b>Total:</b> both teams' points added together, over or under.</p>
-          <p><b>Opening</b> lines are set before the week starts. <b>Live</b> lines use the current scores straight from Sleeper,
-            blended with the projection: early in the week they lean on the projection, by Sunday on the score itself.</p>
-          <p>The season record re-runs the model before each finished week, using only what was known then.</p>
-        </details>
-      </section>
-
       <section class="an-block" data-panel="lockin">
         <h2 class="an-title">Lock-in <i>Report</i></h2>
         <p class="an-note" id="lk-note"></p>
@@ -275,6 +265,6 @@
 
   </main>
 
-  <script src="js/analytics.js?v=116"></script>
+  <script src="js/analytics.js?v=117"></script>
 </body>
 </html>

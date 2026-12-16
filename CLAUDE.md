@@ -102,7 +102,9 @@ The owner has essentially no coding or web development experience.
   (3+ meetings). Flagged stat-correction games count for records but never for blowout/closest picks.
   **Pick Ledger** (`tab=picks`, `scripts/analytics_odds.py` build_ledger): owner of every rookie pick in the next 3 drafts from
   the current season's traded_picks.json (untraded picks stay with the original team); capital = 1st 3, 2nd 2, 3rd 1.
-  **Matchup Odds** (`tab=odds`, build_odds): this week (live scores as of the nightly refresh) and next week. Projected score =
+  **Matchup Odds: TAB REMOVED** (owner, 2026-12-15; last commit with it: `9f33c9f`). The model still runs in the build because the playoff odds and
+  the Weekly Recap's upsets use it; analytics.json keeps only `odds.league_id`, `roster_manager` (live Das Cup scores) and `model`.
+  The notes below (lines, live lines) describe the removed page. How it was (`tab=odds`, build_odds): this week (live scores as of the nightly refresh) and next week. Projected score =
   60% points/week + 40% top-10 roster strength (scaled); win chance from a normal curve with last season's weekly swing;
   moneyline with a small vig, half-point spread and total; season record re-runs the model before each finished week.
   Live lines are computed in the browser: it reads Sleeper's current week (`/state/nba`) and live scores
@@ -155,6 +157,11 @@ The owner has essentially no coding or web development experience.
   live "chopping block" during a cut week (Sleeper live scores in the browser; says games are still being locked),
   Final Four bracket ("if the cuts ended today" until week 11 is done), Survivors board, elimination log with an
   EquipoGPT line per cut (no line repeats in a season), share card. Tests: `DasCup` in tests/test_analytics.py.
+- **Das Luck** (`tab=luck`, green clover tab, `scripts/analytics_luck.py`; owner, 2026-12-15): all teams ranked luckiest to
+  unluckiest, one board per season plus an all-seasons total. Luck = real wins minus earned wins (share of the other 11 teams
+  outscored each week), the same number as Fraud Watch. Regular season only. Tap a team: lucky wins (won with a bottom-half
+  score), times robbed (lost with a top-half score), luckiest win / worst robbery, luck per season. Top 3 luckiest and
+  unluckiest finished seasons below. Link to one board: `?tab=luck&item=2025-2026`. Tests: `DasLuck`.
 - **Weekly Recap** (`tab=recap`, `scripts/analytics_recap.py` build_recaps; owner, 2026-12-07: "cut throat and outright
   disrespectful", or glaze whoever earned it, in EquipoGPT's own voice): one recap per finished week of the current season,
   newest first. Headline, awards (Manager/Bum of the week, Robbed, Luckiest win, Upset, Nail-biter, Blowout, Carry job,
@@ -163,7 +170,7 @@ The owner has essentially no coding or web development experience.
 - **Trophy Case** (`tab=trophies`, build_trophies): a shelf per manager worked out from seasons.json (dynasty-era titles,
   runner-up, 3rd place, #1 seeds, and an ugly 'Duki Cup' for each finished season's last place (owner, 2026-12-07)) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
   extras live in `data/trophies_custom.json` (edit by hand): Winch's three pre-dynasty titles (2022, 2023, 2023 baseball)
-  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Das Cup, Recap and Trophy Case tab buttons carry a NEW tag (`.new-tag` in index.html); remove it once they're not new.
+  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Das Cup, Recap, Das Luck and Trophy Case tab buttons carry a NEW tag (`.new-tag` in index.html); remove it once they're not new.
 - **Lock-in Report** (Analytics `tab=lockin`, `scripts/analytics_lockin.py`): per manager, points a week gained by
   locking good games (locked score minus the player's average game that week, over the 10 starters) and best-game rate.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per

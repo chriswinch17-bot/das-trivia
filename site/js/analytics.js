@@ -1,13 +1,11 @@
 /* EquipoGPT Analytics: the whole site. This season's power rankings, every team's history year by year,
-   trades, managers, rivalries, picks, matchup odds and the lock-in report. Everything comes from data/analytics.json, made by scripts/build_analytics.py
+   luck, trades, managers, rivalries, picks and the lock-in report. Everything comes from data/analytics.json, made by scripts/build_analytics.py
    (rebuilt every night). Nothing here is saved or sent anywhere. */
 (() => {
   "use strict";
 
   const params = new URLSearchParams(location.search);   // old links (?mode=analytics&tab=...) still work
   const PLAYER_KEY = "das-trivia:player";   // the "My team" pick, kept in this browser only
-  const TIME_ZONE = "America/New_York";
-  const todayET = () => new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -451,30 +449,7 @@
     }).join("");
   }
 
-  /* ---------- matchup odds ----------
-     "Opening" lines are set before the week (data/analytics.json). "Live" lines are worked out here from the
-     live scores, read straight from Sleeper when the page opens (falls back to last night's scores):
-     final margin = margin now + projected margin x share of the week still to play, and the uncertainty
-     shrinks as the week runs out. The share left is estimated from league-wide points scored vs projected. */
-  let oddsWeek = null;
-  const liveScores = {};   // week -> {manager: points}
-  const liveStarters = {}; // week -> {manager: [[player id, current points], ...]}
-  const liveBench = {};    // week -> {manager: [player ids not starting]}
-  const liveFetched = {};  // week -> "sleeper" | "nightly"
-  const erf = (x) => {     // Abramowitz-Stegun approximation, plenty for odds
-    const s = Math.sign(x); x = Math.abs(x);
-    const t = 1 / (1 + 0.3275911 * x);
-    return s * (1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x));
-  };
-  const phiN = (z) => 0.5 * (1 + erf(z / Math.SQRT2));
-  const americanOdds = (p) => {
-    p = Math.min(Math.max(p, 0.02), 0.98);
-    const line = Math.round((p >= 0.5 ? (-100 * p) / (1 - p) : (100 * (1 - p)) / p) / 5) * 5;
-    return line > 0 ? `+${line}` : String(line);
-  };
-  const halfPt = (x) => Math.floor(x) + 0.5;
-  const spreadText = (fav, me, n) => (!fav ? "PK" : fav === me ? `-${n}` : `+${n}`);
-
+  /* ---------- Sleeper's current week (for the live Das Cup scores) ---------- */
   let sleeperState = null;   // {week, season_start_date} from Sleeper, or null if it didn't answer
   async function loadState() {
     if (sleeperState !== null) return;
@@ -495,176 +470,9 @@
     return Math.min(1, Math.max(0, (Date.now() - start) / (end - start)));
   }
 
-  async function loadLive(W) {
-    if (liveFetched[W.week]) return;
-    const O = data.odds;
-    try {
-      const r = await fetch(`https://api.sleeper.app/v1/league/${O.league_id}/matchups/${W.week}`, { cache: "no-store" });
-      if (!r.ok) throw new Error(r.status);
-      const rows = await r.json();
-      liveScores[W.week] = Object.fromEntries(rows.map((e) => [O.roster_manager[String(e.roster_id)], e.points || 0]));
-      liveStarters[W.week] = Object.fromEntries(rows.map((e) => [O.roster_manager[String(e.roster_id)],
-        (e.starters || []).map((pid, i) => [pid, (e.starters_points || [])[i] || 0])]));
-      liveBench[W.week] = Object.fromEntries(rows.map((e) => [O.roster_manager[String(e.roster_id)],
-        (e.players || []).filter((pid) => !(e.starters || []).includes(pid))]));
-      liveFetched[W.week] = "sleeper";
-    } catch (e) {
-      const nightly = {};
-      for (const g of W.games) { nightly[g.a] = g.a_live || 0; nightly[g.b] = g.b_live || 0; }
-      liveScores[W.week] = nightly;
-      liveFetched[W.week] = "nightly";
-    }
-  }
-
-  // LOCK-IN: Sleeper doesn't say which games are locked, so a starter's current number can still change while his
-  // NBA team has games left. His final is projected as the better of his current game and his usual weekly score
-  // (a manager won't lock a bad game with more chances coming); with no games left, the current number is final.
-  function projectTeam(W, mid) {
-    const LM = data.odds.live_model;
-    const starters = (liveStarters[W.week] || {})[mid];
-    if (!LM || !starters) return null;
-    const today = todayET();
-    const lateTonight = Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", hourCycle: "h23" }).format(new Date())) >= 23;
-    const games = LM.games[String(W.week)] || {};
-    const gamesLeft = (pid) => LM.injured.includes(pid) ? 0
-      : (games[(LM.players[pid] || [])[1]] || []).filter((d) => d > today || (d === today && !lateTonight)).length;
-    // bench players who still have games, best first: they can be swapped into an empty (hurt / done, 0-point) spot
-    const bench = ((liveBench[W.week] || {})[mid] || []).filter((pid) => gamesLeft(pid) > 0)
-      .sort((x, y) => (LM.players[y] || [0])[0] - (LM.players[x] || [0])[0]);
-    let final = 0, variance = 0, left = 0;
-    for (const [pid, now] of starters) {
-      const usual = (LM.players[pid] || [0])[0];
-      let remaining = gamesLeft(pid);
-      let level = usual;
-      if (!remaining && now <= 0 && bench.length) {           // swap in the best bench player with games left
-        const sub = bench.shift();
-        remaining = gamesLeft(sub);
-        level = (LM.players[sub] || [0])[0];
-      }
-      left += remaining;
-      if (!remaining) { final += now; continue; }
-      final += Math.max(now, level * 0.92);
-      variance += Math.pow(level * 0.4, 2);
-    }
-    return { final, sd: Math.sqrt(variance), left };
-  }
-
-  function liveLines(W) {
-    const pts = liveScores[W.week] || {};
-    const scored = Object.values(pts).reduce((a, b) => a + b, 0);
-    if (!scored) return null;
-    if (data.odds.live_model && liveStarters[W.week]) {
-      const lines = {}, v = data.odds.vig;
-      let played = weekPlayed(W.week);
-      for (const g of W.games) {
-        const A = projectTeam(W, g.a), B = projectTeam(W, g.b);
-        if (!A || !B) return null;
-        const margin = A.final - B.final;
-        const sd = Math.max(4, Math.sqrt(A.sd * A.sd + B.sd * B.sd));
-        const p = Math.min(0.999, Math.max(0.001, phiN(margin / sd)));
-        lines[`${g.a}|${g.b}`] = {
-          a: pts[g.a] || 0, b: pts[g.b] || 0, p, a_proj: A.final, b_proj: B.final, a_left: A.left, b_left: B.left,
-          a_ml: americanOdds(Math.min(p + v, 0.98)), b_ml: americanOdds(Math.min(1 - p + v, 0.98)),
-          favorite: Math.abs(margin) >= 0.5 ? (margin > 0 ? g.a : g.b) : null, spread: halfPt(Math.abs(margin)),
-          total: halfPt(A.final + B.final),
-        };
-      }
-      return { lines, played: played == null ? 0.5 : played, byStarters: true };
-    }
-    const projected = W.games.reduce((a, g) => a + g.a_proj + g.b_proj, 0);
-    const byDate = weekPlayed(W.week);
-    const played = byDate != null ? byDate : Math.min(0.99, scored / projected);
-    const left = 1 - played;
-    const sd = data.odds.sd * Math.SQRT2 * Math.sqrt(left);
-    const lines = {};
-    for (const g of W.games) {
-      const a = pts[g.a] || 0, b = pts[g.b] || 0;
-      // Das League counts one game per player per week, so scores don't pile up: the final is a blend of the
-      // score now and the projection, leaning on the score more as the week runs out
-      const margin = played * (a - b) + left * (g.a_proj - g.b_proj);
-      const p = Math.min(0.999, Math.max(0.001, phiN(margin / Math.max(sd, 1))));
-      const v = data.odds.vig;
-      lines[`${g.a}|${g.b}`] = {
-        a, b, p, a_ml: americanOdds(Math.min(p + v, 0.98)), b_ml: americanOdds(Math.min(1 - p + v, 0.98)),
-        favorite: Math.abs(margin) >= 0.5 ? (margin > 0 ? g.a : g.b) : null, spread: halfPt(Math.abs(margin)),
-        total: halfPt(played * (a + b) + left * (g.a_proj + g.b_proj)),
-      };
-    }
-    return { lines, played };
-  }
-
-  async function setupOdds() {
-    const O = data.odds;
-    if (!O) return;
-    $("od-sd").textContent = Math.round(O.sd);
-    const r = O.record;
-    const M = O.model;
-    const cal = M ? Object.entries(M.calibration).map(([k, v]) => `<div class="cal-row"><span>${k}% favourites</span>
-        <span class="cal-bar"><span style="width:${(v.won / v.games * 100).toFixed(1)}%"></span></span><b>${Math.round(v.won / v.games * 100)}%</b><small>${v.games} games</small></div>`).join("") : "";
-    $("od-record").innerHTML = (r.right + r.wrong ? `<h3 class="an-sub-title">EquipoGPT's picks this season: ${r.right}-${r.wrong}</h3>
-      ${O.upsets.length ? `<p class="an-note small">Biggest upsets: ${O.upsets.map((u) => `week ${u.week}, ${esc(u.underdog_name)} beat ${esc(u.favorite_name)} (${u.prob}% favourite)`).join(" · ")}</p>` : ""}` : "") +
-      (M ? `<div class="od-model"><h3 class="an-sub-title">Tested on all of Das League history</h3>
-        <p class="an-note small">Re-predicting all ${M.games} past matchups with only what was known before each week, EquipoGPT picked
-          the winner <b>${Math.round(M.right / M.picks * 100)}%</b> of the time. When it calls a team a favourite, here's how often they actually won:</p>
-        ${cal}</div>` : "");
-    if (!O.weeks.length) {
-      $("od-weeks").hidden = true;
-      $("od-list").innerHTML = '<p class="an-note">No regular-season matchups left to set lines for. Back next season.</p>';
-      return;
-    }
-    await loadState();
-    const nowWeek = sleeperState && sleeperState.week ? sleeperState.week : O.weeks[0].week;
-    if (oddsWeek === null) oddsWeek = Math.max(0, O.weeks.findIndex((w) => w.week === nowWeek));
-    const label = (w) => (w.week < nowWeek ? "final" : w.week === nowWeek ? "live" : "next");
-    $("od-weeks").innerHTML = O.weeks.map((w, i) => `<button type="button" data-i="${i}" class="${i === oddsWeek ? "on" : ""}">Week ${w.week} · ${label(w)}</button>`).join("");
-    for (const b of $("od-weeks").querySelectorAll("button")) b.onclick = () => { oddsWeek = Number(b.dataset.i); setupOdds(); };
-    const W = O.weeks[oddsWeek];
-    const state = label(W);
-    if (state !== "next") await loadLive(W);
-    const live = state !== "next" ? liveLines(W) : null;
-    const src = liveFetched[W.week] === "sleeper" ? "Scores straight from Sleeper, refresh the page for the latest." : "Scores as of last night's refresh (Sleeper didn't answer).";
-    $("od-live").innerHTML = state === "final" ? `Final scores. ${src}`
-      : live && live.byStarters ? `<span class="od-dot"></span> Live. The big number is each team's score right now, but Sleeper doesn't say which games are locked, so starters with games left can still change it. `
-        + `"Final ~" is EquipoGPT's projection: each starter with games left counts as the better of his current game and his usual one. ${src}`
-      : live ? `<span class="od-dot"></span> Live: about ${Math.round(live.played * 100)}% of the week played. ${src}`
-      : state === "live" ? "This week has just started: no points yet, so the live lines match the opening lines."
-      : "Opening lines for next week. Live lines appear once it starts.";
-    const games = me ? [...W.games].sort((x, y) => (y.a === me || y.b === me) - (x.a === me || x.b === me)) : W.games;
-    $("od-list").innerHTML = games.map((g) => {
-      const L = live && live.lines[`${g.a}|${g.b}`];
-      const side = (k) => {
-        const me = g[k];
-        const pre = `<span class="od-cell"><small>Opening</small><b>${spreadText(g.favorite, me, g.spread)}</b><i>${g[`${k}_ml`]}</i></span>`;
-        const won = L && (k === "a" ? L.a > L.b : L.b > L.a);
-        const now = !L ? "" : state === "final"
-          ? `<span class="od-cell live final"><small>Final</small><b>${won ? "W" : "L"}</b><i>${won ? "+" : "−"}${Math.round(Math.abs(L.a - L.b))}</i></span>`
-          : `<span class="od-cell live"><small>Live</small><b>${spreadText(L.favorite, me, L.spread)}</b><i>${L[`${k}_ml`]}</i></span>`;
-        const fav = (L ? L.favorite : g.favorite) === me;
-        const out = (O.out && O.out[me]) || [];
-        return `<div class="od-row${fav ? " fav" : ""}">
-          <span class="od-team"><b>${esc(g[`${k}_team`])}</b><small>${esc(g[`${k}_name`])} · ${L && L[`${k}_proj`] != null && state !== "final"
-            ? `final ~${Math.round(L[`${k}_proj`])} · ${L[`${k}_left`]} game${L[`${k}_left`] === 1 ? "" : "s"} left` : `proj ${g[`${k}_proj`]}`}</small>
-            ${out.length ? `<small class="od-out" title="${esc(out.join(", "))}">🩼 Out: ${esc(out.map((n) => n.split(" ").filter((w) => !/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).slice(-1)[0]).join(", "))}</small>` : ""}</span>
-          ${L ? `<span class="od-live">${Math.round(L[k])}</span>` : ""}${pre}${now}
-        </div>`;
-      };
-      const pA = L ? L.p * 100 : g.a_prob;
-      return `<article class="od-game${g.a === me || g.b === me ? " mine" : ""}" id="od-${g.a}-${g.b}">
-        ${side("a")}${side("b")}
-        <div class="od-foot"><div class="tr-share od-bar" aria-hidden="true"><span style="width:${pA.toFixed(1)}%"></span></div>
-          ${state === "final" && L ? `<span>Final: ${esc(L.a > L.b ? g.a_name : g.b_name)} by ${Math.round(Math.abs(L.a - L.b))} · ${(g.favorite === (L.a > L.b ? g.a : g.b)) ? "favourite won" : "upset!"}</span>
-          <span>O/U ${g.total} → ${Math.round(L.a + L.b)} (${L.a + L.b > g.total ? "over" : "under"})</span>`
-          : `<span>${L ? "Live win chance" : "Win chance"}: ${esc(g.a_name)} ${Math.round(pA)}% · ${esc(g.b_name)} ${Math.round(100 - pA)}%</span>
-          <span>O/U ${g.total}${L ? ` → live ${L.total}` : ""}</span>`}
-          ${L ? `<span class="od-was">Before the week: ${esc(g.a_name)} ${Math.round(g.a_prob)}%</span>` : ""}
-          <button type="button" class="share-btn" data-share="odds|${W.week}~${g.a}~${g.b}" aria-label="Share this matchup">📤</button></div>
-      </article>`;
-    }).join("");
-  }
-
   /* ---------- links to one item, the What changed banner, share cards ----------
      A link looks like ?tab=trades&item=<id>. Items with two parts use "~":
-     rivals a~b, odds week~a~b. Share cards are drawn on a canvas (1080 x 1080) from the same data. */
+     rivals a~b. Share cards are drawn on a canvas (1080 x 1080) from the same data. */
   function itemLink(tab, item) {
     const url = new URL(location.origin + location.pathname);
     url.searchParams.set("tab", tab);
@@ -685,6 +493,7 @@
     if (tab === "picks") flash($(`pk-${item}`));
     if (tab === "trophies") flash($(`tc-${item}`));
     if (tab === "cup") flash($(`cup-${item}`));
+    if (tab === "luck") { luckKey = item; setupLuck(); }
     if (tab === "recap") {
       const i = (data.recaps || []).findIndex((r) => String(r.week) === String(item));
       if (i >= 0) { recapWeek = i; setupRecap(); flash($(`rc-${item}`)); }
@@ -696,11 +505,6 @@
     if (tab === "managers" && data.managers.some((m) => m.manager === item)) {
       manager = item; renderManagerChips(); renderProfile();
       $("mg-profile").scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-    if (tab === "odds") {
-      const [w, a, b] = item.split("~");
-      const i = data.odds.weeks.findIndex((x) => String(x.week) === w);
-      if (i >= 0) { oddsWeek = i; await setupOdds(); flash($(`od-${a}-${b}`) || $(`od-${b}-${a}`)); }
     }
   }
 
@@ -762,17 +566,6 @@
           `Draft grade ${m.drafts.grade} (#${m.drafts.rank})`],
         take: m.take, link: itemLink("managers", m.manager) };
     }
-    if (kind === "odds") {
-      const [w, a, b] = item.split("~");
-      const W = data.odds.weeks.find((x) => String(x.week) === w);
-      const g = W.games.find((x) => x.a === a && x.b === b);
-      const fav = g.favorite ? (g.favorite === g.a ? g.a_name : g.b_name) : null;
-      return { kicker: `Matchup Odds · week ${w}`, title: `${g.a_name} vs ${g.b_name}`,
-        lines: [`${g.a_team}: ${g.a_ml} · proj ${g.a_proj}`, `${g.b_team}: ${g.b_ml} · proj ${g.b_proj}`,
-          fav ? `${fav} -${g.spread} · O/U ${g.total}` : `Pick'em · O/U ${g.total}`,
-          `Win chance: ${g.a_name} ${Math.round(g.a_prob)}% · ${g.b_name} ${Math.round(100 - g.a_prob)}%`],
-        take: "Just for fun. Nobody is taking bets (except maybe Jacobo).", link: itemLink("odds", item) };
-    }
     if (kind === "picks") {
       const t = data.ledger.teams.find((x) => x.manager === item);
       return { kicker: "Future Pick Ledger", title: `${t.team} (${t.name})`, big: String(t.capital), bigLabel: "pick capital",
@@ -787,6 +580,13 @@
       return { kicker: `Weekly Recap · week ${r.week}`, title: r.headline,
         lines: r.awards.slice(0, 5).map((a) => `${a.icon} ${short[a.key] || a.title}: ${nameOf(a.manager)}${a.player ? ` (${a.player})` : a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}`),
         take: (r.awards.find((a) => a.key === "bum") || r.awards[0]).line, link: itemLink("recap", String(r.week)) };
+    }
+    if (kind === "luck") {
+      const b = data.luck.boards.find((x) => x.key === item), n = b.teams.length;
+      const row = (t) => `${t.rank}. ${t.name}: ${luckText(t.luck)} (${t.record}, earned ${t.earned})`;
+      return { kicker: `Das Luck · ${luckLabel(b)}`, title: `Luckiest: ${b.teams[0].name}. Unluckiest: ${b.teams[n - 1].name}.`,
+        lines: [...b.teams.slice(0, 3).map((t) => `🍀 ${row(t)}`), ...b.teams.slice(-3).map((t) => `💀 ${row(t)}`)],
+        take: b.teams[n - 1].line, link: itemLink("luck", b.key) };
     }
     if (kind === "cup") {
       const C = data.cup, B = C.bracket;
@@ -1240,8 +1040,54 @@
       <p class="an-note">Scores are each team's official weekly score from Sleeper. Updated every night.</p>`;
   }
 
+  /* ---------- Das Luck: luckiest to unluckiest (scripts/analytics_luck.py) ---------- */
+  let luckKey = "all";
+  const luckText = (x) => (x > 0 ? `+${x.toFixed(1)}` : x < 0 ? `−${Math.abs(x).toFixed(1)}` : "0.0");
+  const luckLabel = (b) => (b.key === "all" ? "all seasons" : `${b.key}${b.final ? "" : ` (through week ${b.weeks})`}`);
+  const luckTone = (x) => (x >= 0.05 ? "pos" : x <= -0.05 ? "neg" : "");
+
+  function setupLuck() {
+    const K = data.luck, box = $("luck-body");
+    if (!K) { box.innerHTML = '<p class="an-note">Luck starts once week 1 is finished.</p>'; return; }
+    const b = K.boards.find((x) => x.key === luckKey) || K.boards[0];
+    luckKey = b.key;
+    const all = b.key === "all", n = b.teams.length;
+    const most = Math.max(0.1, ...b.teams.map((t) => Math.abs(t.luck)));
+    const game = (g, text) => `<p class="lu-game">${text} ${all ? `${shortSeason(g.season)}, ` : ""}week ${g.week}: ${cupPts(g.points)}–${cupPts(g.opp_points)} vs ${esc(g.opponent)}, the ${ordinal(g.place)} best score of the week.</p>`;
+    const rows = b.teams.map((t) => `<li class="lu ${luckTone(t.luck)}${t.manager === me ? " mine" : ""}" id="lu-${t.manager}">
+        <button type="button" class="lu-top" aria-expanded="false">
+          <span class="lu-rank">${t.rank === 1 ? "🍀" : t.rank === n ? "💀" : t.rank}</span>
+          <span class="lu-main"><span class="lu-name">${esc(t.team)} <span class="pr-mgr">(${esc(t.name)})</span></span>
+            <span class="lu-meta">${esc(t.record)} for real · earned ${t.earned.toFixed(1)}</span>
+            <span class="lu-bar" aria-hidden="true"><i style="${t.luck >= 0 ? "left" : "right"}:50%;width:${(Math.abs(t.luck) / most * 50).toFixed(1)}%"></i></span></span>
+          <span class="lu-num"><b>${luckText(t.luck)}</b><small>wins</small></span>
+        </button>
+        <div class="lu-more" hidden>
+          <p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span><span>${esc(t.line)}</span></p>
+          <dl class="lu-stats"><div><dt>🍀 Lucky wins</dt><dd>${t.lucky_wins}</dd></div><div><dt>😤 Times robbed</dt><dd>${t.robbed}</dd></div></dl>
+          ${t.gift ? game(t.gift, "<b>🎁 Luckiest win:</b>") : ""}
+          ${t.heist ? game(t.heist, "<b>🔪 Worst robbery:</b>") : ""}
+          ${t.seasons ? `<div class="lu-seasons">${t.seasons.map((s) => `<span class="${luckTone(s.luck)}"><small>${shortSeason(s.season)}</small><b>${luckText(s.luck)}</b></span>`).join("")}</div>` : ""}
+        </div></li>`).join("");
+    const single = (list, icon, title) => `<div class="lu-ex"><h4>${icon} ${title}</h4><ol>${list.map((t) =>
+      `<li><span><b>${esc(t.team)}</b> (${esc(t.name)})<small>${esc(t.season)} · went ${esc(t.record)}, earned ${t.earned.toFixed(1)}</small></span><em class="${luckTone(t.luck)}">${luckText(t.luck)}</em></li>`).join("")}</ol></div>`;
+    box.innerHTML = `<div class="seg lu-pick" role="group" aria-label="Season">${K.boards.map((x) =>
+        `<button type="button" data-k="${x.key}" class="${x === b ? "on" : ""}">${x.key === "all" ? "All" : shortSeason(x.key)}</button>`).join("")}</div>
+      <div class="lu-head"><p>${all ? `<b>All seasons added up</b>, ${esc(K.boards[K.boards.length - 1].key)} to now` : `<b>${esc(b.key)}</b>${b.final ? "" : `, through week ${b.weeks}`}`}. Luckiest at the top. Tap a team for the evidence.</p>
+        <button type="button" class="share-btn" data-share="luck|${b.key}" aria-label="Share this luck ranking">📤</button></div>
+      <ol class="lu-list">${rows}</ol>
+      ${all && K.luckiest.length ? `<div class="lu-extremes">${single(K.luckiest, "🍀", "Luckiest seasons ever")}${single(K.unluckiest, "💀", "Unluckiest seasons ever")}</div>
+        <p class="an-note small">Finished seasons since Das League went dynasty.</p>` : ""}`;
+    for (const x of box.querySelectorAll(".lu-pick button")) x.onclick = () => { luckKey = x.dataset.k; setupLuck(); };
+    for (const x of box.querySelectorAll(".lu-top")) x.onclick = () => {
+      const more = x.nextElementSibling;
+      more.hidden = !more.hidden;
+      x.setAttribute("aria-expanded", String(!more.hidden));
+    };
+  }
+
   /* ---------- tabs ---------- */
-  const TABS = ["power", "cup", "recap", "seasons", "trades", "managers", "trophies", "rivals", "picks", "odds", "lockin", "ask"];
+  const TABS = ["power", "cup", "recap", "luck", "seasons", "trades", "managers", "trophies", "rivals", "picks", "lockin", "ask"];
   function openTab(name) {
     if (!TABS.includes(name)) name = "power";
     for (const b of $("an-tabs").querySelectorAll("button")) {
@@ -1442,7 +1288,7 @@
     setupTrades();
     setupRivalries();
     setupLedger();
-    setupOdds();
+    setupLuck();
     setupLockin();
     setupRecap();
     setupTrophies();
