@@ -163,6 +163,16 @@ The owner has essentially no coding or web development experience.
   "should be" (earned wins rounded to whole games, no ties; owner asked 2026-12-15). Regular season only. Tap a team: lucky wins (won with a bottom-half
   score), times robbed (lost with a top-half score), luckiest win / worst robbery, luck per season. Top 3 luckiest and
   unluckiest finished seasons below. Link to one board: `?tab=luck&item=2025-2026`. Tests: `DasLuck`.
+- **Trade Trees** (`tab=trees`, `scripts/analytics_trees.py`; owner, 2026-12-16): what every trade turned into. Each branch follows
+  one manager: piece kept / dropped / pick pending / traded again, then what they got back, and so on. Trades are stored once and
+  joined by `next` (the page walks them; the same trade is shown once per branch). Extra pieces in a later trade are named, never
+  split by guesswork. Headlines: biggest tree, longest chain, most traded player. Search by player, filter by manager,
+  🌳 Tree button on every trade report card, link `?tab=trees&item=<trade id>`. Tests: `TradeTrees`.
+- **Fake trades are dropped everywhere** (owner, 2026-11-12 and 2026-12-16), in `build_data.py`: sent straight back the same day
+  (`undone`), plus `void_trades`: every player back with the sender within 3 days through the same managers or a commissioner move
+  (e.g. Giannis for Sengun 2024-01-30, Butler 2024-09-22, Edwards/Haliburton and Wembanyama 2024-12-22), the trades that only
+  carried things back, picks-only trades that never took effect (Joey/Papo 2023-10-06), and FAAB swapped for FAAB. Their ids are in
+  `data/derived/undone_trades.json`; build_data prints each with its reason. (2026-12-16: 199 raw trades, 23 fake, 176 counted.)
 - **Weekly Recap** (`tab=recap`, `scripts/analytics_recap.py` build_recaps; owner, 2026-12-07: "cut throat and outright
   disrespectful", or glaze whoever earned it, in EquipoGPT's own voice): one recap per finished week of the current season,
   newest first. Headline, awards (Manager/Bum of the week, Robbed, Luckiest win, Upset, Nail-biter, Blowout, Carry job,
@@ -171,7 +181,7 @@ The owner has essentially no coding or web development experience.
 - **Trophy Case** (`tab=trophies`, build_trophies): a shelf per manager worked out from seasons.json (dynasty-era titles,
   runner-up, 3rd place, #1 seeds, and an ugly 'Duki Cup' for each finished season's last place (owner, 2026-12-07)) plus league records (most wins/losses, most/fewest trades, highest week). Owner-supplied
   extras live in `data/trophies_custom.json` (edit by hand): Winch's three pre-dynasty titles (2022, 2023, 2023 baseball)
-  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Das Cup, Recap, Das Luck and Trophy Case tab buttons carry a NEW tag (`.new-tag` in index.html); remove it once they're not new.
+  with "3X CHAMP (source: EquipoGPT)"; the 2022 one has EquipoGPT's winking face on top (`site/images/face-wink.png`, his face from host.webp with the human eye closed, drawn in the browser), and Victor's spoof shelf (owner joke: he's the worst). Trophies are drawn in SVG. The Das Cup, Recap, Das Luck, Trade Trees and Trophy Case tab buttons carry a NEW tag (`.new-tag` in index.html); remove it once they're not new.
 - **Lock-in Report** (Analytics `tab=lockin`, `scripts/analytics_lockin.py`): per manager, points a week gained by
   locking good games (locked score minus the player's average game that week, over the 10 starters) and best-game rate.
   Finished seasons only; needs `data/raw/sleeper/<season>/gamelogs.json` from `scripts/fetch_gamelogs.py` (run once per

@@ -41,6 +41,55 @@ def season_label(year):
     return f"{year}-{int(year) + 1}"
 
 
+UNDO_WINDOW = 3 * 86400 * 1000      # a trade taken back within three days never really happened
+
+
+def void_trades(trades, moves, used):
+    """Fake trades: {trade id: reason}. The owner wants them left out everywhere (2026-11-12, 2026-12-16).
+
+    - Reversed: within three days every player (and pick) was back with the manager who sent it, through trades between
+      the same managers or a commissioner move. The trades that only carried things back are dropped too. Commissioner
+      moves list players only, so when the commissioner sent the players back the picks count as returned.
+    - Never took effect: a picks-only trade where every pick was still its sender's afterwards (they traded it or
+      drafted with it themselves), so Sleeper had put it back without listing a trade.
+    - FAAB only: both sides sent nothing but waiver money (the league's $2-for-$2 jokes).
+    """
+    counted = {t["id"] for t in trades}
+    moves = sorted((m for m in moves if m["type"] == "commissioner" or m["id"] in counted), key=lambda m: m["when"])
+    void = {}
+    for i, t in enumerate(moves):
+        if t["type"] != "trade" or t["id"] in void:
+            continue
+        if not t["went"]:
+            if t["faab_senders"] > 1:
+                void[t["id"]] = "only FAAB changed hands"
+            continue
+        if all(isinstance(x, tuple) for x, _, _ in t["went"]):
+            def next_owner(pick):
+                return next((frm for later in moves[i + 1:] for y, frm, _ in later["went"] if y == pick), used.get(pick))
+            if all(next_owner(x) == frm for x, frm, _ in t["went"]):
+                void[t["id"]] = "never took effect"
+                continue
+        people = {m for _, a, b in t["went"] for m in (a, b)}
+        home, by_commissioner, carriers = set(), False, []
+        for later in moves[i + 1:]:
+            if later["when"] - t["when"] > UNDO_WINDOW:
+                break
+            if later["type"] == "trade" and not {m for _, a, b in later["went"] for m in (a, b)} <= people:
+                continue
+            back = {x for x, frm, _ in t["went"] for y, _, to in later["went"] if x == y and to == frm} - home
+            if back:
+                home |= back
+                by_commissioner |= later["type"] == "commissioner"
+                if later["type"] == "trade" and len(back) == len(later["went"]):
+                    carriers.append(later["id"])
+        away = {x for x, _, _ in t["went"]} - home
+        if home and (not away or (by_commissioner and all(isinstance(x, tuple) for x in away))):
+            void[t["id"]] = "reversed by the commissioner" if by_commissioner else "sent straight back"
+            void.update({c: "only sent things back" for c in carriers})
+    return void
+
+
 def main():
     manager_file = load(ROOT / "data" / "managers.json")["managers"]
     by_username = {u.lower(): m["id"] for m in manager_file for u in m["sleeper_usernames"]}
@@ -59,6 +108,8 @@ def main():
         return name
 
     seasons, matchups, drafts, trades = [], [], [], []
+    used = {}                  # (draft year, round, original team) -> manager who made the pick
+    moves = []                 # every completed trade and commissioner move, to spot fake / reversed trades
     team_names = {m["id"]: [] for m in manager_file}
     current_team = {}
     seasons_played = {m["id"]: [] for m in manager_file}
@@ -237,6 +288,11 @@ def main():
             picks = load(folder / "drafts" / f"{draft['draft_id']}_picks.json") or []
             if not picks:
                 continue
+            slots = load(folder / "drafts" / f"{draft['draft_id']}_details.json").get("slot_to_roster_id") or {}
+            for p in picks:            # who really used each pick, by whose pick it was originally
+                owner = slots.get(str(p["draft_slot"]))
+                if owner:
+                    used[(str(draft["season"]), p["round"], roster_manager[owner])] = roster_manager[p["roster_id"]]
             drafts.append({
                 "season": label,
                 "kind": "startup" if index == 0 else "rookie",
@@ -253,6 +309,13 @@ def main():
         # --- trades ---
         for file in sorted((folder / "transactions").glob("week_*.json")):
             for t in load(file):
+                if t["type"] in ("trade", "commissioner") and t["status"] == "complete":
+                    adds, drops = t.get("adds") or {}, t.get("drops") or {}
+                    moves.append({"id": t["transaction_id"], "type": t["type"], "when": t["status_updated"],
+                                  "faab_senders": len({b["sender"] for b in (t.get("waiver_budget") or [])}),
+                                  "went": [(pid, roster_manager.get(drops.get(pid)), roster_manager[to]) for pid, to in adds.items()] + [
+                                      ((p["season"], p["round"], roster_manager[p["roster_id"]]), roster_manager[p["previous_owner_id"]],
+                                       roster_manager[p["owner_id"]]) for p in (t.get("draft_picks") or [])]})
                 if t["type"] != "trade" or t["status"] != "complete":
                     continue
                 sides = []
@@ -292,11 +355,16 @@ def main():
             m1, m2 = a["managers"]
             if first[m1] == second[m2] and first[m2] == second[m1]:
                 undone += [a, b]
-    trades = [t for t in trades if t not in undone]
+    void = void_trades([t for t in trades if t not in undone], moves, used)
+    undone_ids = {t["id"] for t in undone} | set(void)
+    for tid, why in void.items():
+        t = next(x for x in trades if x["id"] == tid)
+        print(f"  Not counted ({why}): {t['date']} {' / '.join(t['managers'])}")
+    trades = [t for t in trades if t["id"] not in undone_ids]
     # DAS GRIDS reads the raw transactions too, so it needs to know which trades were undone
     derived = ROOT / "data" / "derived"
     derived.mkdir(exist_ok=True)
-    (derived / "undone_trades.json").write_text(json.dumps(sorted(t["id"] for t in undone), indent=1), encoding="utf-8")
+    (derived / "undone_trades.json").write_text(json.dumps(sorted(undone_ids), indent=1), encoding="utf-8")
     for t in undone[::2]:
         got = "; ".join(f"{s['manager']} got {', '.join(s['receives_players']) or 'picks/FAAB only'}" for s in t["sides"])
         print(f"  Not counted (undone the same day): {t['date']} {got}")

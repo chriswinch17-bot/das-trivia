@@ -1,90 +1,5 @@
 [
  {
-  "id": "1016043332222500864",
-  "season": "2023-2024",
-  "date": "2023-10-06",
-  "managers": [
-   "joey",
-   "papo"
-  ],
-  "sides": [
-   {
-    "manager": "joey",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2023,
-      "round": 1,
-      "original_team": "papo"
-     },
-     {
-      "draft_year": 2023,
-      "round": 12,
-      "original_team": "papo"
-     },
-     {
-      "draft_year": 2023,
-      "round": 2,
-      "original_team": "papo"
-     },
-     {
-      "draft_year": 2023,
-      "round": 4,
-      "original_team": "papo"
-     },
-     {
-      "draft_year": 2023,
-      "round": 6,
-      "original_team": "papo"
-     },
-     {
-      "draft_year": 2023,
-      "round": 8,
-      "original_team": "papo"
-     }
-    ],
-    "receives_faab": 0
-   },
-   {
-    "manager": "papo",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2023,
-      "round": 1,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2023,
-      "round": 12,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2023,
-      "round": 2,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2023,
-      "round": 4,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2023,
-      "round": 6,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2023,
-      "round": 8,
-      "original_team": "joey"
-     }
-    ],
-    "receives_faab": 0
-   }
-  ]
- },
- {
   "id": "1018407198701457408",
   "season": "2023-2024",
   "date": "2023-10-13",
@@ -450,76 +365,6 @@
       "draft_year": 2024,
       "round": 1,
       "original_team": "joey"
-     }
-    ],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1030641429615370240",
-  "season": "2023-2024",
-  "date": "2023-11-15",
-  "managers": [
-   "shueiro",
-   "papo"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2024,
-      "round": 1,
-      "original_team": "papo"
-     }
-    ],
-    "receives_faab": 0
-   },
-   {
-    "manager": "papo",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2026,
-      "round": 1,
-      "original_team": "shueiro"
-     }
-    ],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1030690799056556032",
-  "season": "2023-2024",
-  "date": "2023-11-16",
-  "managers": [
-   "shueiro",
-   "papo"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2026,
-      "round": 1,
-      "original_team": "shueiro"
-     }
-    ],
-    "receives_faab": 0
-   },
-   {
-    "manager": "papo",
-    "receives_players": [],
-    "receives_picks": [
-     {
-      "draft_year": 2024,
-      "round": 1,
-      "original_team": "papo"
      }
     ],
     "receives_faab": 0
@@ -1224,101 +1069,6 @@
     ],
     "receives_picks": [],
     "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1058185689390616576",
-  "season": "2023-2024",
-  "date": "2024-01-30",
-  "managers": [
-   "shueiro",
-   "blandon"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [
-     "Amen Thompson",
-     "Bam Adebayo",
-     "Brandon Miller",
-     "Giannis Antetokounmpo",
-     "Jalen Williams",
-     "Jonathan Kuminga",
-     "Lauri Markkanen",
-     "Miles Bridges",
-     "Onyeka Okongwu",
-     "Tari Eason"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "blandon",
-    "receives_players": [
-     "Alperen Şengün"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1058187370442395648",
-  "season": "2023-2024",
-  "date": "2024-01-30",
-  "managers": [
-   "shueiro",
-   "blandon"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [
-     "Alperen Şengün"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "blandon",
-    "receives_players": [
-     "Amen Thompson",
-     "Bam Adebayo",
-     "Brandon Miller",
-     "Jalen Williams",
-     "Jonathan Kuminga",
-     "Lauri Markkanen",
-     "Miles Bridges",
-     "Tari Eason"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1058187905480450048",
-  "season": "2023-2024",
-  "date": "2024-01-30",
-  "managers": [
-   "shueiro",
-   "blandon"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 1
-   },
-   {
-    "manager": "blandon",
-    "receives_players": [
-     "Onyeka Okongwu"
-    ],
-    "receives_picks": [],
-    "receives_faab": 1
    }
   ]
  },
@@ -2551,56 +2301,6 @@
   ]
  },
  {
-  "id": "1122781158485475328",
-  "season": "2024-2025",
-  "date": "2024-07-27",
-  "managers": [
-   "winch",
-   "jacobo"
-  ],
-  "sides": [
-   {
-    "manager": "winch",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "jacobo",
-    "receives_players": [
-     "Bobby Portis Jr."
-    ],
-    "receives_picks": [],
-    "receives_faab": 32
-   }
-  ]
- },
- {
-  "id": "1122939763633381376",
-  "season": "2024-2025",
-  "date": "2024-07-27",
-  "managers": [
-   "winch",
-   "jacobo"
-  ],
-  "sides": [
-   {
-    "manager": "winch",
-    "receives_players": [
-     "Bobby Portis Jr."
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "jacobo",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 0
-   }
-  ]
- },
- {
   "id": "1124401045441859584",
   "season": "2024-2025",
   "date": "2024-07-31",
@@ -2924,36 +2624,6 @@
     "manager": "blandon",
     "receives_players": [
      "Nic Claxton"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1143458395597475840",
-  "season": "2024-2025",
-  "date": "2024-09-22",
-  "managers": [
-   "shueiro",
-   "papo"
-  ],
-  "sides": [
-   {
-    "manager": "shueiro",
-    "receives_players": [
-     "Brandon Ingram",
-     "Jaden McDaniels",
-     "Jimmy Butler III",
-     "Miles Bridges"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "papo",
-    "receives_players": [
-     "Bradley Beal"
     ],
     "receives_picks": [],
     "receives_faab": 0
@@ -3290,84 +2960,6 @@
       "draft_year": 2027,
       "round": 1,
       "original_team": "melo"
-     }
-    ],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1176414541050441728",
-  "season": "2024-2025",
-  "date": "2024-12-22",
-  "managers": [
-   "libguel",
-   "jacobo"
-  ],
-  "sides": [
-   {
-    "manager": "libguel",
-    "receives_players": [
-     "Shaedon Sharpe",
-     "Tyrese Haliburton"
-    ],
-    "receives_picks": [
-     {
-      "draft_year": 2026,
-      "round": 1,
-      "original_team": "winch"
-     }
-    ],
-    "receives_faab": 0
-   },
-   {
-    "manager": "jacobo",
-    "receives_players": [
-     "Anthony Edwards",
-     "Franz Wagner",
-     "Scottie Barnes"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1176416943137046528",
-  "season": "2024-2025",
-  "date": "2024-12-22",
-  "managers": [
-   "jacobo",
-   "ricky"
-  ],
-  "sides": [
-   {
-    "manager": "jacobo",
-    "receives_players": [
-     "Nikola Topić",
-     "Tidjane Salaün",
-     "Victor Wembanyama"
-    ],
-    "receives_picks": [],
-    "receives_faab": 0
-   },
-   {
-    "manager": "ricky",
-    "receives_players": [
-     "Anthony Edwards",
-     "Franz Wagner",
-     "Scottie Barnes"
-    ],
-    "receives_picks": [
-     {
-      "draft_year": 2025,
-      "round": 1,
-      "original_team": "joey"
-     },
-     {
-      "draft_year": 2025,
-      "round": 1,
-      "original_team": "winch"
      }
     ],
     "receives_faab": 0
@@ -4190,29 +3782,6 @@
   ]
  },
  {
-  "id": "1202900473762304000",
-  "season": "2024-2025",
-  "date": "2025-03-05",
-  "managers": [
-   "winch",
-   "jacobo"
-  ],
-  "sides": [
-   {
-    "manager": "winch",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 2
-   },
-   {
-    "manager": "jacobo",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 2
-   }
-  ]
- },
- {
   "id": "1212281113603481600",
   "season": "2024-2025",
   "date": "2025-03-31",
@@ -4733,29 +4302,6 @@
      }
     ],
     "receives_faab": 0
-   }
-  ]
- },
- {
-  "id": "1228082770656370688",
-  "season": "2025-2026",
-  "date": "2025-05-13",
-  "managers": [
-   "winch",
-   "jacobo"
-  ],
-  "sides": [
-   {
-    "manager": "winch",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 1
-   },
-   {
-    "manager": "jacobo",
-    "receives_players": [],
-    "receives_picks": [],
-    "receives_faab": 2
    }
   ]
  },

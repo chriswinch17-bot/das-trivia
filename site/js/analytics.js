@@ -493,6 +493,7 @@
     if (tab === "picks") flash($(`pk-${item}`));
     if (tab === "trophies") flash($(`tc-${item}`));
     if (tab === "cup") flash($(`cup-${item}`));
+    if (tab === "trees") return showTree(item);
     if (tab === "luck") { luckKey = item; setupLuck(); }
     if (tab === "recap") {
       const i = (data.recaps || []).findIndex((r) => String(r.week) === String(item));
@@ -580,6 +581,15 @@
       return { kicker: `Weekly Recap · week ${r.week}`, title: r.headline,
         lines: r.awards.slice(0, 5).map((a) => `${a.icon} ${short[a.key] || a.title}: ${nameOf(a.manager)}${a.player ? ` (${a.player})` : a.pts != null ? ` · ${num(a.pts, r.estimated)}` : ""}`),
         take: (r.awards.find((a) => a.key === "bum") || r.awards[0]).line, link: itemLink("recap", String(r.week)) };
+    }
+    if (kind === "trees") {
+      const t = treeOf(item);
+      const list = (xs, n) => xs.slice(0, n).join(", ") + (xs.length > n ? ` +${xs.length - n} more` : "");
+      return { kicker: `Trade Tree · ${fmtDate(t.date)}`, title: t.sides.map((s) => nameOf(s.m)).join(" ↔ "),
+        big: String(t.grew), bigLabel: t.grew === 1 ? "more trade grew from it" : "more trades grew from it",
+        lines: t.sides.flatMap((s) => [`${nameOf(s.m)} got ${list(s.got.map((a) => a.n), 3) || "waiver money"}`,
+          `➜ ${s.today.length ? `still has: ${list(s.today, 3)}` : "has nothing left from it"}`]),
+        take: t.line, link: itemLink("trees", t.id) };
     }
     if (kind === "luck") {
       const b = data.luck.boards.find((x) => x.key === item), n = b.teams.length;
@@ -1087,8 +1097,116 @@
     };
   }
 
+  /* ---------- Trade Trees: what every trade turned into (scripts/analytics_trees.py) ----------
+     Each trade is stored once; a branch carries on through "next", the later trade that asset was sent away in. */
+  let treeLimit = 12;
+  const treeOf = (id) => data.trees && data.trees.trades.find((t) => t.id === id);
+
+  const assetName = (a) => `${a.pick ? "🎟️ " : ""}${esc(a.n)}${a.as ? ` <em>→ ${esc(a.as)}</em>` : ""}`;
+
+  // one manager's branch: everything they got in this trade, and what each piece became
+  function treeBranch(t, mid, seen, depth) {
+    const side = t.sides.find((s) => s.m === mid);
+    const rows = side.got.map((a) => {
+      const fate = a.f === "kept" ? '<span class="tt-fate kept">🔒 still here</span>'
+        : a.f === "pending" ? '<span class="tt-fate pending">⏳ pick to come</span>'
+        : a.f === "dropped" ? `<span class="tt-fate dropped">✂️ dropped ${fmtDate(a.d)}</span>`
+        : a.f === "moved" ? '<span class="tt-fate">↪ left, no trade on record</span>' : "";
+      const score = a.pts ? `<b class="tt-pts">${pts(a.pts)} pts</b>` : "";
+      let hop = "";
+      if (a.f === "traded") {
+        const n = treeOf(a.next);
+        if (seen.has(a.next)) hop = `<p class="tt-same">🔁 Went to ${esc(nameOf(a.to))} in the ${fmtDate(a.d)} trade already shown in this tree</p>`;
+        else if (n) {
+          seen.add(a.next);
+          const extra = n.sides.flatMap((s) => s.got).filter((x) => x.from === mid && x.n !== a.n && x.n !== a.as).map((x) => x.n);
+          const back = n.sides.find((s) => s.m === mid);
+          const inner = back.got.length ? treeBranch(n, mid, seen, depth + 1)
+            : `<p class="tt-same">${back.faab ? `Got $${back.faab} of waiver money back` : "Got nothing back"}</p>`;
+          hop = `<details class="tt-hop"${depth < 1 ? " open" : ""}><summary>🔄 ${fmtDate(n.date)}: traded to ${esc(nameOf(a.to))}
+              ${extra.length ? `<small>together with ${extra.map(esc).join(", ")}</small>` : ""}</summary>
+            <p class="tt-got">${esc(nameOf(mid))} got back</p>${inner}</details>`;
+        }
+      }
+      return `<li class="tt-${a.f}"><div class="tt-asset"><span class="tt-name">${assetName(a)}</span>${score}${fate}</div>${hop}</li>`;
+    }).join("");
+    return `<ul class="tt-list">${rows}${side.faab && side.got.length ? `<li><div class="tt-asset"><span class="tt-name">💵 $${side.faab} waiver money</span></div></li>` : ""}</ul>`;
+  }
+
+  function treeBody(t) {
+    return t.sides.map((s) => `<section class="tt-side">
+        <h4>${esc(nameOf(s.m))} got</h4>
+        ${s.got.length ? treeBranch(t, s.m, new Set([t.id]), 0) : `<p class="tt-same">${s.faab ? `$${s.faab} waiver money` : "Nothing"}</p>`}
+        <p class="tt-today"><b>${s.trades ? `${s.trades} trade${s.trades === 1 ? "" : "s"} later` : "Today"}, what ${esc(nameOf(s.m))} still has:</b>
+          ${s.today.length ? s.today.map(esc).join(", ") : "nothing"}</p>
+      </section>`).join("");
+  }
+
+  function renderTrees() {
+    const who = $("tt-manager").value, sort = $("tt-sort").value, text = $("tt-search").value.trim().toLowerCase();
+    const plain = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const list = data.trees.trades.filter((t) => (!who || t.sides.some((s) => s.m === who)) &&
+      (!text || t.sides.some((s) => s.got.some((a) => plain(`${a.n} ${a.as || ""}`).includes(plain(text))))));
+    if (sort === "big") list.sort((a, b) => b.grew - a.grew || (a.date < b.date ? 1 : -1));
+    $("tt-count").textContent = `${list.length} trade${list.length === 1 ? "" : "s"}`;
+    const short = (s) => { const n = s.got.map((a) => a.n); return n.length ? n.slice(0, 2).join(", ") + (n.length > 2 ? ` +${n.length - 2}` : "") : "waiver money"; };
+    $("tt-list").innerHTML = list.slice(0, treeLimit).map((t) => `<article class="tt-card" id="tree-${t.id}">
+        <button type="button" class="tt-top" aria-expanded="false" data-t="${t.id}">
+          <span class="tt-main"><small>${fmtDate(t.date)}</small>${t.sides.map((s) => `<span><b>${esc(nameOf(s.m))}</b> got ${esc(short(s))}</span>`).join("")}</span>
+          <span class="tt-num"><b>${t.grew}</b><small>more trade${t.grew === 1 ? "" : "s"}</small></span></button>
+        <div class="tt-body" hidden></div></article>`).join("") || '<p class="an-note">No trades match.</p>';
+    $("tt-more").hidden = list.length <= treeLimit;
+    for (const b of $("tt-list").querySelectorAll(".tt-top")) b.onclick = () => toggleTree(b);
+  }
+
+  function toggleTree(b, open) {
+    const body = b.nextElementSibling, t = treeOf(b.dataset.t);
+    body.hidden = open ? false : !body.hidden;
+    b.setAttribute("aria-expanded", String(!body.hidden));
+    if (body.hidden || body.innerHTML) return;
+    body.innerHTML = `<p class="pr-take"><span class="face say" role="img" aria-label="EquipoGPT says"><img src="images/host.webp" alt=""></span><span>${esc(t.line)}</span>
+        <button type="button" class="share-btn" data-share="trees|${t.id}" aria-label="Share this trade tree">📤</button></p>
+      ${t.grew ? '<button type="button" class="tt-all">Open every branch</button>' : ""}${treeBody(t)}`;
+    const all = body.querySelector(".tt-all");
+    if (all) all.onclick = () => {
+      const on = all.textContent.startsWith("Open");
+      body.querySelectorAll("details").forEach((d) => { d.open = on; });
+      all.textContent = on ? "Close every branch" : "Open every branch";
+    };
+  }
+
+  function showTree(id) {
+    if (!treeOf(id)) return openTab("trees");
+    $("tt-manager").value = ""; $("tt-search").value = ""; $("tt-sort").value = "big";
+    const order = [...data.trees.trades].sort((a, b) => b.grew - a.grew || (a.date < b.date ? 1 : -1));
+    treeLimit = Math.max(12, order.findIndex((t) => t.id === id) + 1);
+    renderTrees();
+    openTab("trees");
+    const card = $(`tree-${id}`);
+    toggleTree(card.querySelector(".tt-top"), true);
+    card.scrollIntoView({ block: "start" });
+  }
+
+  function setupTrees() {
+    const K = data.trees;
+    if (!K) return;
+    const big = treeOf(K.biggest), long = treeOf(K.longest), J = K.journeyman;
+    const vs = (t) => t.sides.map((s) => esc(nameOf(s.m))).join(" ↔ ");
+    $("tt-heads").innerHTML = `
+      <button type="button" class="tt-head tt-open" data-tree="${big.id}"><small>🌳 Biggest tree</small><b>${big.grew} more trades</b><span>${vs(big)}, ${fmtDate(big.date)}</span></button>
+      <button type="button" class="tt-head tt-open" data-tree="${long.id}"><small>🔗 Longest chain</small><b>${long.deep} trades deep</b><span>${vs(long)}, ${fmtDate(long.date)}</span></button>
+      <button type="button" class="tt-head" id="tt-journey"><small>🧳 Most traded player</small><b>${esc(J.player)}, ${J.times} times</b><span>${J.stops.map((m) => esc(nameOf(m))).join(" → ")}</span></button>`;
+    $("tt-journey").onclick = () => { $("tt-search").value = J.player; $("tt-sort").value = "new"; treeLimit = 12; renderTrees(); $("tt-search").scrollIntoView({ block: "center", behavior: "smooth" }); };
+    $("tt-manager").innerHTML = `<option value="">All managers</option>` +
+      data.managers.slice().sort((a, b) => a.name.localeCompare(b.name)).map((m) => `<option value="${m.manager}">${esc(m.name)}</option>`).join("");
+    for (const id of ["tt-manager", "tt-sort"]) $(id).onchange = () => { treeLimit = 12; renderTrees(); };
+    $("tt-search").oninput = () => { treeLimit = 12; renderTrees(); };
+    $("tt-more").onclick = () => { treeLimit += 12; renderTrees(); };
+    renderTrees();
+  }
+
   /* ---------- tabs ---------- */
-  const TABS = ["power", "cup", "recap", "luck", "seasons", "trades", "managers", "trophies", "rivals", "picks", "lockin", "ask"];
+  const TABS = ["power", "cup", "recap", "luck", "seasons", "trades", "trees", "managers", "trophies", "rivals", "picks", "lockin", "ask"];
   function openTab(name) {
     if (!TABS.includes(name)) name = "power";
     for (const b of $("an-tabs").querySelectorAll("button")) {
@@ -1136,6 +1254,7 @@
       ? `<div class="tr-share" aria-hidden="true"><span style="width:${(t.sides[0].share * 100).toFixed(1)}%"></span></div>` : "";
     return `<article class="tr-card${t.status === "graded" ? "" : " ungraded"}" id="trade-${t.id}">
       <header><span>${fmtDate(t.date)} · ${esc(t.season)}</span>${STATUS[t.status] ? `<span class="tr-status">${STATUS[t.status]}</span>` : ""}
+        ${treeOf(t.id) ? `<button type="button" class="tt-open" data-tree="${t.id}">🌳 Tree</button>` : ""}
         <button type="button" class="share-btn" data-share="trades|${t.id}" aria-label="Share this trade">📤</button></header>
       <div class="tr-sides">${sides}</div>
       ${share}
@@ -1293,6 +1412,7 @@
     setupLockin();
     setupRecap();
     setupTrophies();
+    setupTrees();
     setupCup();
     $("ask-form").onsubmit = (event) => {   // the owner's joke: every question hits the paywall
       event.preventDefault();
@@ -1307,6 +1427,8 @@
     renderChanges();
     setupShareSheet();
     document.addEventListener("click", (e) => {
+      const tree = e.target.closest(".tt-open");
+      if (tree) { showTree(tree.dataset.tree); return; }
       const b = e.target.closest(".share-btn");
       if (!b) return;
       e.preventDefault(); e.stopPropagation();

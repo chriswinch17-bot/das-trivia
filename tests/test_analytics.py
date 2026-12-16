@@ -186,6 +186,32 @@ class MatchupOdds(unittest.TestCase):
         self.assertEqual(sum(v["games"] for v in m["calibration"].values()), m["games"])
 
 
+class TradeTrees(unittest.TestCase):
+    def setUp(self):
+        self.trades = {t["id"]: t for t in A["trees"]["trades"]}
+
+    def test_fake_trades_are_left_out(self):
+        undone = set(json.loads((SITE.parent.parent / "data" / "derived" / "undone_trades.json").read_text(encoding="utf-8")))
+        fakes = {"1058185689390616576": "Giannis for Sengun, reversed", "1176414541050441728": "Edwards / Haliburton, reversed",
+                 "1176416943137046528": "Wembanyama, reversed", "1143458395597475840": "Butler for Beal, reversed",
+                 "1202900473762304000": "$2 for $2"}
+        listed = {t["id"] for t in A["trades"]}
+        for tid, what in fakes.items():
+            self.assertIn(tid, undone, what)
+        self.assertFalse(undone & (listed | set(self.trades)))
+
+    def test_every_branch_leads_somewhere_later(self):
+        for t in self.trades.values():
+            for s in t["sides"]:
+                for a in s["got"]:
+                    self.assertIn(a["f"], {"kept", "dropped", "traded", "pending", "moved"})
+                    if a["f"] == "traded":
+                        n = self.trades[a["next"]]
+                        self.assertGreaterEqual(n["date"], t["date"])
+                        self.assertIn(s["m"], {x["m"] for x in n["sides"]})
+                        self.assertIn(a.get("as") or a["n"], {x["n"] for x in n["sides"] if x["m"] == a["to"] for x in x["got"]})
+
+
 class DasLuck(unittest.TestCase):
     def test_every_board_is_ranked_and_balances(self):
         self.assertEqual([b["key"] for b in A["luck"]["boards"]], ["all"] + [s["season"] for s in reversed(SEASONS)])

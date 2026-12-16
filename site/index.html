@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=118">
+  <link rel="stylesheet" href="css/style.css?v=119">
 </head>
 <body>
   <!-- Load-in clip: EquipoGPT flies to EquipoLLC, then the site appears by itself (js/intro.js) -->
@@ -70,6 +70,7 @@
         <button type="button" data-tab="luck" class="tab-luck">🍀 Das Luck<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="seasons">Season by Season</button>
         <button type="button" data-tab="trades">Trade Report Cards</button>
+        <button type="button" data-tab="trees">🌳 Trade Trees<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="managers">Managers</button>
         <button type="button" data-tab="trophies">🏆 Trophy Case<span class="new-tag">NEW</span></button>
         <button type="button" data-tab="rivals">⚔️ Rivalries</button>
@@ -174,6 +175,29 @@
         <button type="button" class="btn ghost" id="tr-more" hidden>Show more trades</button>
       </section>
 
+      <section class="an-block" data-panel="trees">
+        <h2 class="an-title">Trade <i>Trees</i></h2>
+        <p class="an-note">What every trade turned into. Pick a trade and follow each player and pick: kept, cut, drafted, or traded again for something else.</p>
+        <details class="an-how">
+          <summary>How the trees work</summary>
+          <p>Each branch follows one manager. When they trade a piece away, the branch carries on with what they got back, until
+            everything is still on the team 🔒, dropped ✂️ or a future pick ⏳. Points are what a player scored in that manager's
+            starting lineup.</p>
+          <p>If a later trade had other pieces in it too, they are named ("together with") and the whole return is shown.
+            Fake trades are left out: anything reversed by the commissioner, sent straight back, or where only waiver money
+            changed hands both ways.</p>
+        </details>
+        <div class="tt-heads" id="tt-heads"></div>
+        <div class="tr-filters">
+          <input id="tt-search" type="search" placeholder="Search a player…" aria-label="Search a player" autocomplete="off">
+          <select id="tt-manager" aria-label="Manager"></select>
+          <select id="tt-sort" aria-label="Sort"><option value="big">Biggest trees</option><option value="new">Newest first</option></select>
+        </div>
+        <p class="an-note small" id="tt-count"></p>
+        <div class="tt-cards" id="tt-list"></div>
+        <button type="button" class="btn ghost" id="tt-more" hidden>Show more trades</button>
+      </section>
+
       <section class="an-block" data-panel="managers">
         <h2 class="an-title">Manager <i>Profiles</i></h2>
         <div class="hist-chips" id="mg-chips"></div>
@@ -265,6 +289,6 @@
 
   </main>
 
-  <script src="js/analytics.js?v=118"></script>
+  <script src="js/analytics.js?v=119"></script>
 </body>
 </html>

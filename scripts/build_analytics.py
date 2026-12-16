@@ -28,6 +28,7 @@ import analytics_model
 import analytics_more
 import analytics_odds
 import analytics_recap
+import analytics_trees
 import analytics_cup
 from daily import eastern_now
 from pathlib import Path
@@ -316,6 +317,8 @@ def main():
         load(ROOT / "data" / "managers.json")["managers"], seasons, matchups, load(SITE / "trades.json"), history,
         lambda season, mid: names_by_season.get((season, mid), managers[mid]["name"]))
 
+    trees = analytics_trees.build_trees(lg, load(SITE / "trades.json"), names)
+
     out = {
         "season": label, "through_week": weeks[-1] if weeks else 0,
         "weights": WEIGHTS, "teams": len(ids),
@@ -323,7 +326,7 @@ def main():
         "history": {"seasons": [s["season"] for s in seasons], "teams": history},
         "trades": trades, "traders": traders, "managers": profiles, "rivalries": rivalries,
         "ledger": ledger, "odds": {k: odds[k] for k in ("league_id", "roster_manager", "model") if k in odds}, "lockin": analytics_lockin.build(managers_file, team_now),
-        "recaps": recaps, "trophies": trophies, "cup": cup, "luck": luck,
+        "recaps": recaps, "trophies": trophies, "cup": cup, "luck": luck, "trees": trees,
         "sources": ["site/data/matchups.json", "site/data/seasons.json", f"data/raw/sleeper/{folder.name}/matchups"],
     }
     # --- what changed since yesterday's last build ---

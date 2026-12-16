@@ -896,3 +896,47 @@ html.intro-on, html.intro-on body { overflow: hidden; }
 .lu-table td { padding: 5px 6px; border-top: 1px solid #1a2238; }
 .lu .should.same b { color: var(--text); }
 .lu-table tr.pos, .lu-table tr.neg { color: var(--text); }
+
+/* ---------- Trade Trees (owner, 2026-12-16) ---------- */
+.tr-filters input { flex: 1 1 100%; min-width: 0; padding: 9px 10px; border-radius: 10px; background: rgba(4, 8, 20, .85); color: var(--text);
+  border: 1px solid var(--card-edge); font: inherit; font-size: 16px; }
+.tt-heads { display: grid; gap: 8px; margin: 10px 0 14px; }
+@media (min-width: 640px) { .tt-heads { grid-template-columns: repeat(3, 1fr); } }
+.tt-head { all: unset; box-sizing: border-box; cursor: pointer; padding: 10px 12px; border-radius: 12px; background: rgba(10, 18, 40, .78); border: 1px solid var(--card-edge); }
+.tt-head:hover { border-color: var(--orange); } .tt-head:focus-visible { outline: 2px solid var(--orange); }
+.tt-head small, .tt-head span { display: block; font-size: 12px; color: var(--muted); }
+.tt-head b { display: block; font-family: var(--head); font-size: 20px; line-height: 1.2; }
+.tr-card .tt-open { all: unset; cursor: pointer; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid #2fbf71; color: #9ff0c0; font-weight: 700; }
+.tt-cards { display: grid; gap: 8px; } .tt-cards > * { min-width: 0; }
+#tt-more { width: 100%; margin-top: 10px; }
+.tt-card { border-radius: 14px; background: rgba(10, 18, 40, .78); border: 1px solid var(--card-edge); scroll-margin-top: 74px; }
+.tt-top { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 10px 12px; }
+.tt-top:focus-visible { outline: 2px solid var(--orange); outline-offset: -2px; }
+.tt-main { flex: 1; min-width: 0; font-size: 14px; } .tt-main > * { display: block; } .tt-main small { font-size: 12px; color: var(--muted); }
+.tt-num { flex: none; width: 66px; text-align: center; } .tt-num b { display: block; font-family: var(--head); font-size: 26px; line-height: 1; color: #3ddc7f; }
+.tt-num small { font-size: 10px; color: var(--muted); }
+.tt-body { padding: 0 10px 12px; }
+.tt-all { all: unset; cursor: pointer; margin: 8px 0; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--card-edge); font-size: 13px; font-weight: 600; }
+.tt-side { margin-top: 10px; padding: 10px; border-radius: 12px; background: rgba(4, 8, 20, .7); }
+.tt-side h4 { margin: 0 0 6px; font-family: var(--head); font-size: 18px; text-transform: uppercase; color: #22e3ff; }
+.tt-list { list-style: none; margin: 0; padding: 0 0 0 4px; }
+.tt-list > li { position: relative; padding: 4px 0 4px 12px; border-left: 2px solid #2b6b4a; }
+.tt-list > li::before { content: ""; position: absolute; left: 0; top: 15px; width: 8px; height: 2px; background: #2b6b4a; }
+.tt-list > li:last-child { border-left-color: transparent; }
+.tt-list > li:last-child::after { content: ""; position: absolute; left: -2px; top: 0; height: 17px; width: 2px; background: #2b6b4a; }
+.tt-asset { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 14px; }
+.tt-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; } .tt-name em { font-style: normal; color: #b5f6ff; }
+.tt-traded > .tt-asset .tt-name { color: #a9b4cc; }
+.tt-pts { font-size: 12px; color: #f5c542; font-variant-numeric: tabular-nums; }
+.tt-fate { font-size: 12px; color: var(--muted); } .tt-fate.kept { color: #3ddc7f; font-weight: 700; } .tt-fate.pending { color: #b5f6ff; }
+.tt-dropped .tt-name { color: #8a93a8; }
+.tt-hop summary { cursor: pointer; font-size: 13px; color: #d5dbea; padding: 4px 0; } .tt-hop summary small { display: block; padding-left: 16px; color: var(--muted); }
+.tt-got { margin: 2px 0; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); }
+.tt-same { margin: 3px 0; font-size: 12px; color: var(--muted); }
+.tt-today { margin: 10px 0 0; padding: 8px 10px; border-radius: 10px; background: rgba(61, 220, 127, .08); border: 1px solid rgba(61, 220, 127, .35); font-size: 13px; }
+.tt-today b { display: block; color: #9ff0c0; }
+/* very deep branches: tighter steps so names still fit on a phone */
+.tt-list .tt-list .tt-list .tt-list .tt-list { padding-left: 0; }
+.tt-list .tt-list .tt-list .tt-list .tt-list > li { padding-left: 7px; }
+.tt-list .tt-list .tt-list .tt-list .tt-list > li::before { width: 5px; }
+.tt-list .tt-list .tt-list .tt-list .tt-list .tt-list .tt-list .tt-list .tt-list { margin-left: -9px; }
