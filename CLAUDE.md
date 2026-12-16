@@ -159,7 +159,8 @@ The owner has essentially no coding or web development experience.
   EquipoGPT line per cut (no line repeats in a season), share card. Tests: `DasCup` in tests/test_analytics.py.
 - **Das Luck** (`tab=luck`, green clover tab, `scripts/analytics_luck.py`; owner, 2026-12-15): all teams ranked luckiest to
   unluckiest, one board per season plus an all-seasons total. Luck = real wins minus earned wins (share of the other 11 teams
-  outscored each week), the same number as Fraud Watch. Regular season only. Tap a team: lucky wins (won with a bottom-half
+  outscored each week), the same number as Fraud Watch. Every team shows its real record and the one it
+  "should be" (earned wins rounded to whole games, no ties; owner asked 2026-12-15). Regular season only. Tap a team: lucky wins (won with a bottom-half
   score), times robbed (lost with a top-half score), luckiest win / worst robbery, luck per season. Top 3 luckiest and
   unluckiest finished seasons below. Link to one board: `?tab=luck&item=2025-2026`. Tests: `DasLuck`.
 - **Weekly Recap** (`tab=recap`, `scripts/analytics_recap.py` build_recaps; owner, 2026-12-07: "cut throat and outright

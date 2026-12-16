@@ -4,6 +4,7 @@ Same yardstick as the Luck number and Fraud Watch in the Power Rankings:
   earned wins  each week, the share of the other 11 teams you outscored (beat 8 of 11 = 0.73 of a win), added up
   luck         real wins (a tie is half) minus earned wins
 One board per season plus an all-time total. Regular season only (matchups.json holds nothing else).
+  should-be    the record the scoring deserved: earned wins rounded to whole games, the rest losses
   lucky win    won with a bottom-half score that week
   robbed       lost with a top-half score that week
 The example games skip estimated weeks and games whose official winner had fewer points (stat corrections).
@@ -110,6 +111,7 @@ def board(rows, ids, names, teams, turn):
         out.append({
             "manager": mid, "name": names[mid], "team": teams.get(mid) or names[mid],
             "record": record_text(count("W"), count("L"), count("T")),
+            "should": record_text(int(earned + 0.5), len(mine) - int(earned + 0.5), 0),
             "wins": real, "earned": round(earned, 1), "luck": round(real - earned, 1) + 0.0, "exact_luck": real - earned,
             "lucky_wins": sum(r["result"] == "W" and r["earned"] < 0.5 for r in mine),
             "robbed": sum(r["result"] == "L" and r["earned"] > 0.5 for r in mine),
@@ -138,13 +140,14 @@ def build_luck(matchups, seasons, ids, names, team_now):
         if mine:
             boards.append({"key": s["season"], "final": s["status"] == "complete", "weeks": len({r["week"] for r in mine}),
                            "teams": board(mine, ids, names, {t["manager"]: t["team_name"] for t in s["standings"]}, len(boards) + 1)})
-    by_season = {(b["key"], t["manager"]): t["luck"] for b in boards for t in b["teams"]}
+    by_season = {(b["key"], t["manager"]): t for b in boards for t in b["teams"]}
     total = {"key": "all", "final": False, "weeks": len({(r["season"], r["week"]) for r in rows}),
              "teams": board(rows, ids, names, team_now, 0)}
     for t in total["teams"]:
-        t["seasons"] = [{"season": b["key"], "luck": by_season[(b["key"], t["manager"])]} for b in boards if (b["key"], t["manager"]) in by_season]
+        t["seasons"] = [{"season": b["key"], **{k: by_season[(b["key"], t["manager"])][k] for k in ("luck", "record", "should")}}
+                        for b in boards if (b["key"], t["manager"]) in by_season]
     # the most extreme single seasons, finished seasons only
-    single = sorted(({"season": b["key"], "manager": t["manager"], "name": t["name"], "team": t["team"], "record": t["record"],
+    single = sorted(({"season": b["key"], "manager": t["manager"], "name": t["name"], "team": t["team"], "record": t["record"], "should": t["should"],
                       "earned": t["earned"], "luck": t["luck"]} for b in boards if b["final"] for t in b["teams"]),
                     key=lambda t: -t["luck"])
     return {"boards": [total] + boards[::-1], "luckiest": single[:3], "unluckiest": single[::-1][:3],

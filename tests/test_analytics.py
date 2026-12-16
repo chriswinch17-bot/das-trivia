@@ -201,6 +201,13 @@ class DasLuck(unittest.TestCase):
             for t in s["standings"]:
                 self.assertEqual(rec[t["manager"]], f"{t['wins']}-{t['losses']}" + (f"-{t['ties']}" if t["ties"] else ""))
 
+    def test_should_be_records_cover_the_same_games(self):
+        for b in A["luck"]["boards"]:
+            for t in b["teams"]:
+                w, l = map(int, t["should"].split("-"))
+                self.assertEqual(w + l, sum(map(int, t["record"].split("-"))))
+                self.assertAlmostEqual(w, t["earned"], delta=0.56)
+
     def test_this_season_matches_the_power_rankings(self):
         now = next(b for b in A["luck"]["boards"] if b["key"] == A["season"])
         luck = {t["manager"]: t["luck"] for t in now["teams"]}

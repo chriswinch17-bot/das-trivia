@@ -583,7 +583,7 @@
     }
     if (kind === "luck") {
       const b = data.luck.boards.find((x) => x.key === item), n = b.teams.length;
-      const row = (t) => `${t.rank}. ${t.name}: ${luckText(t.luck)} (${t.record}, earned ${t.earned})`;
+      const row = (t) => `${t.rank}. ${t.name}: ${luckText(t.luck)} (${t.record}, should be ${t.should})`;
       return { kicker: `Das Luck · ${luckLabel(b)}`, title: `Luckiest: ${b.teams[0].name}. Unluckiest: ${b.teams[n - 1].name}.`,
         lines: [...b.teams.slice(0, 3).map((t) => `🍀 ${row(t)}`), ...b.teams.slice(-3).map((t) => `💀 ${row(t)}`)],
         take: b.teams[n - 1].line, link: itemLink("luck", b.key) };
@@ -1058,7 +1058,7 @@
         <button type="button" class="lu-top" aria-expanded="false">
           <span class="lu-rank">${t.rank === 1 ? "🍀" : t.rank === n ? "💀" : t.rank}</span>
           <span class="lu-main"><span class="lu-name">${esc(t.team)} <span class="pr-mgr">(${esc(t.name)})</span></span>
-            <span class="lu-meta">${esc(t.record)} for real · earned ${t.earned.toFixed(1)}</span>
+            <span class="lu-recs"><span><small>Record</small><b>${esc(t.record)}</b></span><span class="lu-arrow" aria-hidden="true">→</span><span class="should${t.should === t.record ? " same" : ""}"><small>Should be</small><b>${esc(t.should)}</b></span></span>
             <span class="lu-bar" aria-hidden="true"><i style="${t.luck >= 0 ? "left" : "right"}:50%;width:${(Math.abs(t.luck) / most * 50).toFixed(1)}%"></i></span></span>
           <span class="lu-num"><b>${luckText(t.luck)}</b><small>wins</small></span>
         </button>
@@ -1067,10 +1067,11 @@
           <dl class="lu-stats"><div><dt>🍀 Lucky wins</dt><dd>${t.lucky_wins}</dd></div><div><dt>😤 Times robbed</dt><dd>${t.robbed}</dd></div></dl>
           ${t.gift ? game(t.gift, "<b>🎁 Luckiest win:</b>") : ""}
           ${t.heist ? game(t.heist, "<b>🔪 Worst robbery:</b>") : ""}
-          ${t.seasons ? `<div class="lu-seasons">${t.seasons.map((s) => `<span class="${luckTone(s.luck)}"><small>${shortSeason(s.season)}</small><b>${luckText(s.luck)}</b></span>`).join("")}</div>` : ""}
+          ${t.seasons ? `<table class="lu-table"><thead><tr><th>Season</th><th>Record</th><th>Should be</th><th>Luck</th></tr></thead><tbody>${t.seasons.map((s) =>
+            `<tr class="${luckTone(s.luck)}"><td>${shortSeason(s.season)}</td><td>${esc(s.record)}</td><td>${esc(s.should)}</td><td><b>${luckText(s.luck)}</b></td></tr>`).join("")}</tbody></table>` : ""}
         </div></li>`).join("");
     const single = (list, icon, title) => `<div class="lu-ex"><h4>${icon} ${title}</h4><ol>${list.map((t) =>
-      `<li><span><b>${esc(t.team)}</b> (${esc(t.name)})<small>${esc(t.season)} · went ${esc(t.record)}, earned ${t.earned.toFixed(1)}</small></span><em class="${luckTone(t.luck)}">${luckText(t.luck)}</em></li>`).join("")}</ol></div>`;
+      `<li><span><b>${esc(t.team)}</b> (${esc(t.name)})<small>${esc(t.season)} · went ${esc(t.record)}, should be ${esc(t.should)}</small></span><em class="${luckTone(t.luck)}">${luckText(t.luck)}</em></li>`).join("")}</ol></div>`;
     box.innerHTML = `<div class="seg lu-pick" role="group" aria-label="Season">${K.boards.map((x) =>
         `<button type="button" data-k="${x.key}" class="${x === b ? "on" : ""}">${x.key === "all" ? "All" : shortSeason(x.key)}</button>`).join("")}</div>
       <div class="lu-head"><p>${all ? `<b>All seasons added up</b>, ${esc(K.boards[K.boards.length - 1].key)} to now` : `<b>${esc(b.key)}</b>${b.final ? "" : `, through week ${b.weeks}`}`}. Luckiest at the top. Tap a team for the evidence.</p>
