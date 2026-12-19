@@ -78,9 +78,9 @@
  },
  "season": "2026",
  "season_type": "regular",
+ "shard": 358,
  "sport": "nba",
  "last_message_id": "1439692414695542784",
- "shard": 358,
  "last_author_avatar": null,
  "last_author_display_name": "sys",
  "last_author_id": "166666666666666666",
@@ -92,6 +92,8 @@
  "draft_id": "1375319805531291648",
  "last_read_id": null,
  "previous_league_id": "1212546169230602240",
+ "bracket_id": null,
+ "bracket_overrides_id": null,
  "roster_positions": [
   "PG",
   "SG",
@@ -109,8 +111,6 @@
   "BN",
   "BN"
  ],
- "bracket_id": null,
- "bracket_overrides_id": null,
  "group_id": null,
  "loser_bracket_id": null,
  "loser_bracket_overrides_id": null,
