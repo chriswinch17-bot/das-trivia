@@ -1,0 +1,25 @@
+[
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
+  "created": 1797856222450,
+  "settings": null,
+  "leg": 10,
+  "draft_picks": [],
+  "creator": "741014999002152960",
+  "transaction_id": "1440717055031541760",
+  "adds": null,
+  "consenter_ids": [
+   6
+  ],
+  "drops": {
+   "2010": 6
+  },
+  "roster_ids": [
+   6
+  ],
+  "status_updated": 1797856222450,
+  "waiver_budget": []
+ }
+]
