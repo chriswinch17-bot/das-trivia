@@ -54,8 +54,8 @@
   "daily_waivers_last_ran": 21
  },
  "avatar": "7ce9f97322fa539a3dff86b3a900c509",
- "company_id": null,
  "league_id": "1344343390740819968",
+ "company_id": null,
  "shard": 358,
  "season": "2026",
  "season_type": "regular",
@@ -92,7 +92,6 @@
  "draft_id": "1375319805531291648",
  "last_read_id": null,
  "previous_league_id": "1212546169230602240",
- "group_id": null,
  "roster_positions": [
   "PG",
   "SG",
@@ -112,6 +111,7 @@
  ],
  "bracket_id": null,
  "bracket_overrides_id": null,
+ "group_id": null,
  "loser_bracket_id": null,
  "loser_bracket_overrides_id": null,
  "total_rosters": 12
