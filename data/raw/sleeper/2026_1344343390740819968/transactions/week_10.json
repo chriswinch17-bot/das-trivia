@@ -10,12 +10,12 @@
   "creator": "980153965616685056",
   "transaction_id": "1441327840552300544",
   "adds": null,
-  "drops": {
-   "1759": 12
-  },
   "consenter_ids": [
    12
   ],
+  "drops": {
+   "1759": 12
+  },
   "roster_ids": [
    12
   ],
@@ -35,10 +35,10 @@
   "adds": {
    "2475": 6
   },
-  "drops": null,
   "consenter_ids": [
    6
   ],
+  "drops": null,
   "roster_ids": [
    6
   ],
@@ -58,10 +58,10 @@
   "adds": {
    "1972": 6
   },
-  "drops": null,
   "consenter_ids": [
    6
   ],
+  "drops": null,
   "roster_ids": [
    6
   ],
@@ -81,10 +81,10 @@
   "adds": {
    "2397": 6
   },
-  "drops": null,
   "consenter_ids": [
    6
   ],
+  "drops": null,
   "roster_ids": [
    6
   ],
@@ -102,12 +102,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1441175950753566720",
   "adds": null,
-  "drops": {
-   "2341": 6
-  },
   "consenter_ids": [
    6
   ],
+  "drops": {
+   "2341": 6
+  },
   "roster_ids": [
    6
   ],
@@ -127,10 +127,10 @@
   "adds": {
    "1999": 5
   },
-  "drops": null,
   "consenter_ids": [
    5
   ],
+  "drops": null,
   "roster_ids": [
    5
   ],
@@ -150,12 +150,12 @@
   "adds": {
    "1759": 12
   },
-  "drops": {
-   "1779": 12
-  },
   "consenter_ids": [
    12
   ],
+  "drops": {
+   "1779": 12
+  },
   "roster_ids": [
    12
   ],
@@ -173,12 +173,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1440717055031541760",
   "adds": null,
-  "drops": {
-   "2010": 6
-  },
   "consenter_ids": [
    6
   ],
+  "drops": {
+   "2010": 6
+  },
   "roster_ids": [
    6
   ],
