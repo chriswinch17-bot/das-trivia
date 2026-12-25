@@ -41042,16 +41042,98 @@
   }
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-25",
   "home": {
+   "on_court": [
+    "1975",
+    "1967",
+    "2322",
+    "1831",
+    "1803"
+   ],
+   "points": 80,
    "record": "15-15",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 18,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 24,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 19,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 19,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "1975",
+    "1967",
+    "1831",
+    "1613",
+    "1803"
+   ],
    "team": "NYK"
   },
   "week": 10,
   "game_id": "1392938578354376704",
   "away": {
+   "on_court": [
+    "2577",
+    "4754",
+    "2722",
+    "2494",
+    "2146"
+   ],
+   "points": 85,
    "record": "26-6",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 21,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 33,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 14,
+     "sequence": 3,
+     "type": "quarter"
+    },
+    {
+     "number": 4,
+     "points": 17,
+     "sequence": 4,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2577",
+    "4754",
+    "2722",
+    "2494",
+    "2146"
+   ],
    "team": "SAS"
   }
  },
