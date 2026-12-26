@@ -44222,16 +44222,74 @@
   }
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2026-12-26",
   "home": {
+   "on_court": [
+    "4738",
+    "2715",
+    "1945",
+    "4972",
+    "2733"
+   ],
+   "points": 39,
    "record": "11-20",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 36,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 3,
+     "sequence": 2,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2565",
+    "4739",
+    "4866",
+    "1945",
+    "2733"
+   ],
    "team": "WAS"
   },
   "week": 10,
   "game_id": "1393724051041550336",
   "away": {
+   "on_court": [
+    "4855",
+    "2181",
+    "2622",
+    "2620",
+    "2728"
+   ],
+   "points": 23,
    "record": "17-13",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 22,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 1,
+     "sequence": 2,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2613",
+    "4855",
+    "2181",
+    "2040",
+    "2728"
+   ],
    "team": "POR"
   }
  },
