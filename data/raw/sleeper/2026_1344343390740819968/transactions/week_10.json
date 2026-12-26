@@ -3,6 +3,29 @@
   "status": "complete",
   "type": "free_agent",
   "metadata": null,
+  "created": 1798258817189,
+  "settings": null,
+  "leg": 10,
+  "draft_picks": [],
+  "creator": "944885363049463808",
+  "transaction_id": "1442405659755704320",
+  "adds": null,
+  "drops": {
+   "2482": 3
+  },
+  "consenter_ids": [
+   3
+  ],
+  "roster_ids": [
+   3
+  ],
+  "status_updated": 1798258817189,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
+  "type": "free_agent",
+  "metadata": null,
   "created": 1798227261663,
   "settings": null,
   "leg": 10,
@@ -12,10 +35,10 @@
   "adds": {
    "2492": 6
   },
+  "drops": null,
   "consenter_ids": [
    6
   ],
-  "drops": null,
   "roster_ids": [
    6
   ],
@@ -35,12 +58,12 @@
   "adds": {
    "1691": 12
   },
-  "consenter_ids": [
-   12
-  ],
   "drops": {
    "2416": 12
   },
+  "consenter_ids": [
+   12
+  ],
   "roster_ids": [
    12
   ],
@@ -58,12 +81,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1442181846518468608",
   "adds": null,
-  "consenter_ids": [
-   6
-  ],
   "drops": {
    "2475": 6
   },
+  "consenter_ids": [
+   6
+  ],
   "roster_ids": [
    6
   ],
@@ -81,12 +104,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1442181826486505472",
   "adds": null,
-  "consenter_ids": [
-   6
-  ],
   "drops": {
    "1972": 6
   },
+  "consenter_ids": [
+   6
+  ],
   "roster_ids": [
    6
   ],
@@ -106,10 +129,10 @@
   "adds": {
    "2416": 12
   },
+  "drops": null,
   "consenter_ids": [
    12
   ],
-  "drops": null,
   "roster_ids": [
    12
   ],
@@ -134,10 +157,10 @@
   "adds": {
    "4928": 1
   },
+  "drops": null,
   "consenter_ids": [
    1
   ],
-  "drops": null,
   "roster_ids": [
    1
   ],
@@ -162,12 +185,12 @@
   "adds": {
    "1999": 5
   },
-  "consenter_ids": [
-   5
-  ],
   "drops": {
    "4757": 5
   },
+  "consenter_ids": [
+   5
+  ],
   "roster_ids": [
    5
   ],
@@ -192,10 +215,10 @@
   "adds": {
    "4739": 5
   },
+  "drops": null,
   "consenter_ids": [
    5
   ],
-  "drops": null,
   "roster_ids": [
    5
   ],
@@ -213,12 +236,12 @@
   "creator": "723039017997791232",
   "transaction_id": "1441477185121574912",
   "adds": null,
-  "consenter_ids": [
-   5
-  ],
   "drops": {
    "1999": 5
   },
+  "consenter_ids": [
+   5
+  ],
   "roster_ids": [
    5
   ],
@@ -236,12 +259,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1441457667859038208",
   "adds": null,
-  "consenter_ids": [
-   6
-  ],
   "drops": {
    "2397": 6
   },
+  "consenter_ids": [
+   6
+  ],
   "roster_ids": [
    6
   ],
@@ -259,12 +282,12 @@
   "creator": "980153965616685056",
   "transaction_id": "1441327840552300544",
   "adds": null,
-  "consenter_ids": [
-   12
-  ],
   "drops": {
    "1759": 12
   },
+  "consenter_ids": [
+   12
+  ],
   "roster_ids": [
    12
   ],
@@ -284,10 +307,10 @@
   "adds": {
    "2475": 6
   },
+  "drops": null,
   "consenter_ids": [
    6
   ],
-  "drops": null,
   "roster_ids": [
    6
   ],
@@ -307,10 +330,10 @@
   "adds": {
    "1972": 6
   },
+  "drops": null,
   "consenter_ids": [
    6
   ],
-  "drops": null,
   "roster_ids": [
    6
   ],
@@ -330,10 +353,10 @@
   "adds": {
    "2397": 6
   },
+  "drops": null,
   "consenter_ids": [
    6
   ],
-  "drops": null,
   "roster_ids": [
    6
   ],
@@ -351,12 +374,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1441175950753566720",
   "adds": null,
-  "consenter_ids": [
-   6
-  ],
   "drops": {
    "2341": 6
   },
+  "consenter_ids": [
+   6
+  ],
   "roster_ids": [
    6
   ],
@@ -376,10 +399,10 @@
   "adds": {
    "1999": 5
   },
+  "drops": null,
   "consenter_ids": [
    5
   ],
-  "drops": null,
   "roster_ids": [
    5
   ],
@@ -399,12 +422,12 @@
   "adds": {
    "1759": 12
   },
-  "consenter_ids": [
-   12
-  ],
   "drops": {
    "1779": 12
   },
+  "consenter_ids": [
+   12
+  ],
   "roster_ids": [
    12
   ],
@@ -422,12 +445,12 @@
   "creator": "741014999002152960",
   "transaction_id": "1440717055031541760",
   "adds": null,
-  "consenter_ids": [
-   6
-  ],
   "drops": {
    "2010": 6
   },
+  "consenter_ids": [
+   6
+  ],
   "roster_ids": [
    6
   ],
