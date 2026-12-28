@@ -6,7 +6,7 @@
   "metadata": {
    "p_nick_2074": "Untouchable",
    "p_nick_1887": "-0.5 FT",
-   "record": "LLWLLLLLL",
+   "record": "LLWLLLLLLL",
    "p_nick_1265": "Portland?",
    "p_nick_2259": "Big 1",
    "p_nick_1583": "I\u2019m back",
@@ -30,7 +30,7 @@
    "p_nick_2480": "Future",
    "p_nick_1254": "schrooklyn",
    "p_nick_1698": "KD without the rings",
-   "streak": "6L",
+   "streak": "7L",
    "p_nick_1809": "Big 3",
    "p_nick_2029": "BJ",
    "p_nick_1974": "Right Cheek",
@@ -85,12 +85,12 @@
   ],
   "roster_id": 1,
   "settings": {
-   "fpts": 3421,
-   "fpts_against": 4038,
+   "fpts": 3787,
+   "fpts_against": 4476,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 8,
-   "ppts": 3774,
+   "losses": 9,
+   "ppts": 4180,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -124,7 +124,7 @@
   "metadata": {
    "p_nick_2304": "Better than Paolo",
    "p_nick_2007": "So ass it hurts",
-   "record": "WWLWWWLTW",
+   "record": "WWLWWWLTWW",
    "p_nick_1265": "Blazers Legend",
    "p_nick_2259": "\ud83d\udc7d",
    "p_nick_1879": "Half glass half amazing",
@@ -148,7 +148,7 @@
    "p_nick_2640": "Kyrie lite",
    "p_nick_2715": "Bub",
    "p_nick_4737": "BJ Edgecum",
-   "streak": "1W",
+   "streak": "2W",
    "p_nick_2040": "Inmate #62055",
    "p_nick_1934": "The Grey Area \u2122\ufe0f",
    "p_nick_2573": "WHOtmore",
@@ -198,23 +198,23 @@
   ],
   "roster_id": 2,
   "settings": {
-   "fpts": 4537,
-   "fpts_against": 4316,
+   "fpts": 5049,
+   "fpts_against": 4720,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 2,
-   "ppts": 4741,
+   "ppts": 5267,
    "ppts_decimal": 0,
    "ties": 1,
    "total_moves": 0,
    "waiver_budget_used": 161,
    "waiver_position": 9,
-   "wins": 6
+   "wins": 7
   },
   "starters": [
-   "4871",
+   "0",
    "1747",
-   "4883",
+   "2146",
    "4737",
    "2259",
    "2032",
@@ -224,11 +224,11 @@
    "1739"
   ],
   "taxi": [
-   "2716",
    "4756",
    "4868",
+   "4871",
    "4875",
-   "4895"
+   "4883"
   ]
  },
  {
@@ -264,8 +264,8 @@
    "p_nick_2587": "Bum",
    "p_nick_2608": "Bum",
    "p_nick_4742": "Oui oui",
-   "record": "LWWLLLWWW",
-   "streak": "3W"
+   "record": "LWWLLLWWWW",
+   "streak": "4W"
   },
   "owner_id": "944885363049463808",
   "player_map": null,
@@ -289,43 +289,45 @@
    "2766",
    "2768",
    "4742",
-   "4777"
+   "4777",
+   "4787"
   ],
   "reserve": [
-   "1308"
+   "1308",
+   "1716"
   ],
   "roster_id": 3,
   "settings": {
-   "fpts": 3912,
-   "fpts_against": 3981,
+   "fpts": 4350,
+   "fpts_against": 4347,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 4,
-   "ppts": 4293,
+   "ppts": 4767,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 47,
    "waiver_position": 3,
-   "wins": 5
+   "wins": 6
   },
   "starters": [
    "2179",
    "1648",
-   "1698",
+   "2494",
    "1526",
    "1822",
    "2054",
    "1350",
    "1585",
    "1697",
-   "1716"
+   "2255"
   ],
   "taxi": [
-   "2764",
    "2766",
    "2768",
-   "4742"
+   "4742",
+   "4777"
   ]
  },
  {
@@ -334,7 +336,7 @@
   "league_id": "1344343390740819968",
   "metadata": {
    "p_nick_2313": "SLOB Wizard\ud83e\uddd9\u200d\u2642\ufe0f",
-   "record": "WWLWLLWLL",
+   "record": "WWLWLLWLLW",
    "p_nick_1282": "Kelly Keeeeeper",
    "p_nick_1546": "New and Improved Ja",
    "p_nick_2589": "Juju",
@@ -351,7 +353,7 @@
    "p_nick_1924": "JJJ",
    "p_nick_2284": "Triple-Double Avenger 2",
    "p_nick_1054": "H2N Fanatic",
-   "streak": "2L",
+   "streak": "1W",
    "p_nick_1082": "Kung-Fu Master",
    "p_nick_1799": "Unserious Hooper",
    "p_nick_1841": "Saved My Season",
@@ -407,18 +409,18 @@
   ],
   "roster_id": 4,
   "settings": {
-   "fpts": 3948,
-   "fpts_against": 3960,
+   "fpts": 4453,
+   "fpts_against": 4452,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 5,
-   "ppts": 4307,
+   "ppts": 4812,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 10,
    "waiver_position": 4,
-   "wins": 4
+   "wins": 5
   },
   "starters": [
    "2313",
@@ -445,7 +447,7 @@
   "keepers": null,
   "league_id": "1344343390740819968",
   "metadata": {
-   "record": "LWWLWWLWL",
+   "record": "LWWLWWLWLW",
    "p_nick_2308": "Plays like he got mayonaisse up his ass",
    "allow_pn_player_injury_status": "on",
    "allow_pn_scoring": "on",
@@ -466,7 +468,7 @@
    "p_nick_2305": "Jesuit",
    "allow_pn_inactive_starters": "on",
    "p_nick_4746": "Treblinka",
-   "streak": "1L",
+   "streak": "1W",
    "p_nick_2482": "\ud83e\udd84",
    "p_nick_1128": "\ud83d\udc0a",
    "p_nick_2583": "Fleeced",
@@ -513,18 +515,18 @@
   ],
   "roster_id": 5,
   "settings": {
-   "fpts": 4207,
-   "fpts_against": 4014,
+   "fpts": 4750,
+   "fpts_against": 4324,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 4,
-   "ppts": 4467,
+   "ppts": 5014,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 91,
    "waiver_position": 12,
-   "wins": 5
+   "wins": 6
   },
   "starters": [
    "2564",
@@ -551,7 +553,7 @@
   "keepers": null,
   "league_id": "1344343390740819968",
   "metadata": {
-   "record": "WLLWLWLLL",
+   "record": "WLLWLWLLLL",
    "p_nick_2728": "Hakeem ",
    "p_nick_2119": "Im home ",
    "p_nick_1525": "Dame Package ",
@@ -575,7 +577,7 @@
    "p_nick_1924": "Loan player from Vic",
    "p_nick_1254": "Winch come get me  ",
    "p_nick_1698": "Sleepy B",
-   "streak": "3L",
+   "streak": "4L",
    "p_nick_2611": "Andre 3000",
    "p_nick_1809": "Kinda young \ud83e\udd37\u200d\u2642\ufe0f",
    "p_nick_1974": "Kareem ",
@@ -631,12 +633,12 @@
   ],
   "roster_id": 6,
   "settings": {
-   "fpts": 3937,
-   "fpts_against": 4016,
+   "fpts": 4247,
+   "fpts_against": 4559,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 6,
-   "ppts": 4194,
+   "losses": 7,
+   "ppts": 4588,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -671,7 +673,7 @@
   "metadata": {
    "p_nick_2720": "Lionel",
    "p_nick_1380": "Old Giannis",
-   "record": "LLLLWLWWL",
+   "record": "LLLLWLWWLW",
    "p_nick_1637": "Stormin Norman",
    "p_nick_1525": "Maple Jordan",
    "p_nick_1716": "Spicy P \ud83c\udf36\ufe0f\ud83c\udf36\ufe0f\ud83c\udf36\ufe0f",
@@ -694,7 +696,7 @@
    "p_nick_1845": "\ud83d\udd77\ufe0f",
    "p_nick_2744": "FURPHH",
    "p_nick_1698": "Sleepy Eyed Sniper",
-   "streak": "1L",
+   "streak": "1W",
    "p_nick_1809": "Up for trade",
    "p_nick_1799": "Ass",
    "p_nick_2712": "Sleeper",
@@ -742,18 +744,18 @@
   ],
   "roster_id": 7,
   "settings": {
-   "fpts": 4200,
-   "fpts_against": 4233,
+   "fpts": 4691,
+   "fpts_against": 4696,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 6,
-   "ppts": 4449,
+   "ppts": 4967,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 13,
    "waiver_position": 5,
-   "wins": 3
+   "wins": 4
   },
   "starters": [
    "1265",
@@ -802,8 +804,8 @@
    "p_nick_2565": "Shouldve been a soccer player ",
    "p_nick_2597": "New David Lee\u2026 maybe not",
    "p_nick_2644": "Dudes real name is Leaky?",
-   "record": "WLWLWWWWL",
-   "streak": "1L"
+   "record": "WLWLWWWWLL",
+   "streak": "2L"
   },
   "owner_id": "979794682534297600",
   "player_map": null,
@@ -835,12 +837,12 @@
   ],
   "roster_id": 8,
   "settings": {
-   "fpts": 3880,
-   "fpts_against": 3694,
+   "fpts": 4284,
+   "fpts_against": 4206,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 3,
-   "ppts": 4201,
+   "losses": 4,
+   "ppts": 4716,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -873,7 +875,7 @@
   "metadata": {
    "p_nick_1736": "ass",
    "p_nick_1887": "Bagless",
-   "record": "WWWWWWWWW",
+   "record": "WWWWWWWWWL",
    "p_nick_2012": "Mr. Poole",
    "p_nick_2440": "Novas",
    "p_nick_1964": "ass",
@@ -890,7 +892,7 @@
    "p_nick_1972": "ass",
    "p_nick_4746": "\ud83e\udd4f\ud83e\udd4f",
    "p_nick_1698": "Mr. Ingram",
-   "streak": "9W",
+   "streak": "1L",
    "p_nick_2220": "whoah oOhhOohh",
    "p_nick_2654": "ass",
    "p_nick_2161": "Haliban\u2708\ufe0f",
@@ -911,12 +913,12 @@
    "1074",
    "1831",
    "1970",
+   "2017",
    "2161",
    "2302",
    "2463",
    "2474",
    "2566",
-   "2721",
    "2728",
    "2835",
    "4740",
@@ -933,16 +935,16 @@
   ],
   "reserve": [
    "2161",
-   "4740"
+   "2474"
   ],
   "roster_id": 9,
   "settings": {
-   "fpts": 4773,
-   "fpts_against": 3820,
+   "fpts": 5265,
+   "fpts_against": 4325,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 0,
-   "ppts": 5007,
+   "losses": 1,
+   "ppts": 5537,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -956,14 +958,14 @@
    "4760",
    "2566",
    "4866",
-   "4792",
+   "4758",
    "2302",
    "1970",
    "2728",
-   "2835"
+   "2017"
   ],
   "taxi": [
-   "2721",
+   "4740",
    "4793",
    "4862",
    "4882",
@@ -997,8 +999,8 @@
    "p_nick_2578": "\ud83d\ude29",
    "p_nick_2581": "\ud83e\udde8",
    "p_nick_2591": "\ud83d\udef8",
-   "record": "LLLLWLWLW",
-   "streak": "1W"
+   "record": "LLLLWLWLWL",
+   "streak": "1L"
   },
   "owner_id": "979807557940293632",
   "player_map": null,
@@ -1029,12 +1031,12 @@
   ],
   "roster_id": 10,
   "settings": {
-   "fpts": 3469,
-   "fpts_against": 3694,
+   "fpts": 3932,
+   "fpts_against": 4185,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 6,
-   "ppts": 3983,
+   "losses": 7,
+   "ppts": 4490,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -1094,8 +1096,8 @@
    "p_nick_2618": "BreakOut Star",
    "p_nick_2748": "Who",
    "p_nick_4783": "Future",
-   "record": "WLWWLLLLW",
-   "streak": "1W"
+   "record": "WLWWLLLLWL",
+   "streak": "1L"
   },
   "owner_id": "979825730563469312",
   "player_map": null,
@@ -1129,12 +1131,12 @@
   ],
   "roster_id": 11,
   "settings": {
-   "fpts": 3481,
-   "fpts_against": 3828,
+   "fpts": 3826,
+   "fpts_against": 4277,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
-   "losses": 5,
-   "ppts": 4046,
+   "losses": 6,
+   "ppts": 4451,
    "ppts_decimal": 0,
    "ties": 0,
    "total_moves": 0,
@@ -1171,7 +1173,7 @@
    "p_nick_1752": "Finnish Rambo",
    "p_nick_1380": "King \ud83e\udd34\ud83c\udfff",
    "p_nick_2450": "Post draft cut",
-   "record": "LWLWLWLTW",
+   "record": "LWLWLWLTWW",
    "p_nick_1892": "Learning Chinese soon",
    "p_nick_4748": "Cedbrick",
    "p_nick_2009": "\u03b3\u03ac\u03b9\u03b4\u03b1\u03c1\u03bf\u03c2 (ass but in greek)",
@@ -1202,7 +1204,7 @@
    "p_nick_1924": "Good Bam",
    "p_nick_1254": "Champion chode",
    "p_nick_4764": "Niqquer",
-   "streak": "1W",
+   "streak": "2W",
    "p_nick_1749": "Trade to Pedro",
    "p_nick_4736": "Essenguel",
    "p_nick_1690": "Cardiac Caris",
@@ -1259,18 +1261,18 @@
   ],
   "roster_id": 12,
   "settings": {
-   "fpts": 4070,
-   "fpts_against": 4241,
+   "fpts": 4519,
+   "fpts_against": 4586,
    "fpts_against_decimal": 0,
    "fpts_decimal": 0,
    "losses": 4,
-   "ppts": 4288,
+   "ppts": 4785,
    "ppts_decimal": 0,
    "ties": 1,
    "total_moves": 0,
    "waiver_budget_used": 83,
    "waiver_position": 6,
-   "wins": 4
+   "wins": 5
   },
   "starters": [
    "4754",
@@ -1278,11 +1280,11 @@
    "2285",
    "2752",
    "2568",
-   "4748",
+   "2722",
    "2136",
-   "2447",
-   "2574",
-   "2722"
+   "4748",
+   "4873",
+   "2009"
   ],
   "taxi": [
    "2836",
