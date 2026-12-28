@@ -1,6 +1,95 @@
 [
  {
   "status": "complete",
+  "type": "waiver",
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "created": 1798440754557,
+  "settings": {
+   "priority": 0,
+   "seq": 2,
+   "waiver_bid": 0
+  },
+  "leg": 10,
+  "draft_picks": [],
+  "creator": "862193547003187200",
+  "transaction_id": "1443168760390246400",
+  "adds": {
+   "2488": 2
+  },
+  "consenter_ids": [
+   2
+  ],
+  "drops": {
+   "2716": 2
+  },
+  "roster_ids": [
+   2
+  ],
+  "status_updated": 1798470548220,
+  "waiver_budget": []
+ },
+ {
+  "status": "failed",
+  "type": "waiver",
+  "metadata": {
+   "notes": "Unfortunately, your roster will have too many players after this transaction."
+  },
+  "created": 1798440736267,
+  "settings": {
+   "priority": 1,
+   "seq": 3,
+   "waiver_bid": 0
+  },
+  "leg": 10,
+  "draft_picks": [],
+  "creator": "862193547003187200",
+  "transaction_id": "1443168683676401664",
+  "adds": {
+   "4878": 2
+  },
+  "consenter_ids": [
+   2
+  ],
+  "drops": null,
+  "roster_ids": [
+   2
+  ],
+  "status_updated": 1798470548220,
+  "waiver_budget": []
+ },
+ {
+  "status": "failed",
+  "type": "waiver",
+  "metadata": {
+   "notes": "This player was claimed by another owner."
+  },
+  "created": 1798440069903,
+  "settings": {
+   "priority": 2,
+   "seq": 1,
+   "waiver_bid": 0
+  },
+  "leg": 10,
+  "draft_picks": [],
+  "creator": "862193547003187200",
+  "transaction_id": "1443165888743211008",
+  "adds": {
+   "2721": 2
+  },
+  "consenter_ids": [
+   2
+  ],
+  "drops": null,
+  "roster_ids": [
+   2
+  ],
+  "status_updated": 1798490933797,
+  "waiver_budget": []
+ },
+ {
+  "status": "complete",
   "type": "free_agent",
   "metadata": null,
   "created": 1798422415200,
