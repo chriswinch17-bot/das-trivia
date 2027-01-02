@@ -49310,16 +49310,86 @@
   }
  },
  {
-  "status": "pre_game",
+  "status": "in_game",
   "date": "2027-01-02",
   "home": {
+   "on_court": [
+    "2568",
+    "2474",
+    "2036",
+    "1254",
+    "1959"
+   ],
+   "points": 58,
    "record": "14-19",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 24,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 25,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 9,
+     "sequence": 3,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2568",
+    "2474",
+    "2036",
+    "1254",
+    "1959"
+   ],
    "team": "CHA"
   },
   "week": 11,
   "game_id": "1393724093353689088",
   "away": {
+   "on_court": [
+    "2139",
+    "1240",
+    "2454",
+    "1845",
+    "2259"
+   ],
+   "points": 60,
    "record": "16-18",
+   "scoring": [
+    {
+     "number": 1,
+     "points": 23,
+     "sequence": 1,
+     "type": "quarter"
+    },
+    {
+     "number": 2,
+     "points": 34,
+     "sequence": 2,
+     "type": "quarter"
+    },
+    {
+     "number": 3,
+     "points": 3,
+     "sequence": 3,
+     "type": "quarter"
+    }
+   ],
+   "starters": [
+    "2139",
+    "1240",
+    "2454",
+    "1845",
+    "2259"
+   ],
    "team": "CLE"
   }
  },
